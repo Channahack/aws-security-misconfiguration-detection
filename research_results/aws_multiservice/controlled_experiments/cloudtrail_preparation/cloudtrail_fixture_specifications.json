@@ -1,0 +1,432 @@
+{
+  "label": "CLOUDTRAIL FIXTURE SPECIFICATIONS. Constructed sections. Not a live AWS read.",
+  "cases": [
+    {
+      "case_id": "EXP-CT-A",
+      "title": "No configured trails and a complete account list",
+      "section_mode": "account",
+      "account_level_complete": true,
+      "section_errors": [],
+      "trails": [],
+      "scope_description": "Account list completed and returned no trails."
+    },
+    {
+      "case_id": "EXP-CT-B",
+      "title": "No trails returned and the account list is incomplete",
+      "section_mode": "account",
+      "account_level_complete": false,
+      "section_errors": [],
+      "trails": [],
+      "scope_description": "An empty incomplete list is not evidence of absence."
+    },
+    {
+      "case_id": "EXP-CT-C",
+      "title": "Single-region trail with logging and validation enabled",
+      "section_mode": "account",
+      "account_level_complete": true,
+      "section_errors": [],
+      "trails": [
+        {
+          "name": "london-single",
+          "home_region": "eu-west-2",
+          "is_multi_region": false,
+          "log_file_validation_enabled": true,
+          "is_logging": true,
+          "status_error": null,
+          "identity_error": null,
+          "status_skipped": null
+        }
+      ],
+      "scope_description": ""
+    },
+    {
+      "case_id": "EXP-CT-D",
+      "title": "Multi-region trail with logging and validation enabled",
+      "section_mode": "account",
+      "account_level_complete": true,
+      "section_errors": [],
+      "trails": [
+        {
+          "name": "london-multi",
+          "home_region": "eu-west-2",
+          "is_multi_region": true,
+          "log_file_validation_enabled": true,
+          "is_logging": true,
+          "status_error": null,
+          "identity_error": null,
+          "status_skipped": null
+        }
+      ],
+      "scope_description": ""
+    },
+    {
+      "case_id": "EXP-CT-E",
+      "title": "Multi-region trail with logging disabled and validation enabled",
+      "section_mode": "account",
+      "account_level_complete": true,
+      "section_errors": [],
+      "trails": [
+        {
+          "name": "london-stopped",
+          "home_region": "eu-west-2",
+          "is_multi_region": true,
+          "log_file_validation_enabled": true,
+          "is_logging": false,
+          "status_error": null,
+          "identity_error": null,
+          "status_skipped": null
+        }
+      ],
+      "scope_description": ""
+    },
+    {
+      "case_id": "EXP-CT-F",
+      "title": "Multi-region logging trail with validation disabled",
+      "section_mode": "account",
+      "account_level_complete": true,
+      "section_errors": [],
+      "trails": [
+        {
+          "name": "london-unvalidated",
+          "home_region": "eu-west-2",
+          "is_multi_region": true,
+          "log_file_validation_enabled": false,
+          "is_logging": true,
+          "status_error": null,
+          "identity_error": null,
+          "status_skipped": null
+        }
+      ],
+      "scope_description": ""
+    },
+    {
+      "case_id": "EXP-CT-G",
+      "title": "Multi-region logging trail with validation not returned",
+      "section_mode": "account",
+      "account_level_complete": true,
+      "section_errors": [],
+      "trails": [
+        {
+          "name": "london-unknown-validation",
+          "home_region": "eu-west-2",
+          "is_multi_region": true,
+          "log_file_validation_enabled": null,
+          "is_logging": true,
+          "status_error": null,
+          "identity_error": null,
+          "status_skipped": null
+        }
+      ],
+      "scope_description": ""
+    },
+    {
+      "case_id": "EXP-CT-H",
+      "title": "Multiple trails with mixed logging states",
+      "section_mode": "account",
+      "account_level_complete": true,
+      "section_errors": [],
+      "trails": [
+        {
+          "name": "alpha",
+          "home_region": "eu-west-2",
+          "is_multi_region": true,
+          "log_file_validation_enabled": true,
+          "is_logging": true,
+          "status_error": null,
+          "identity_error": null,
+          "status_skipped": null
+        },
+        {
+          "name": "beta",
+          "home_region": "eu-west-2",
+          "is_multi_region": false,
+          "log_file_validation_enabled": true,
+          "is_logging": false,
+          "status_error": null,
+          "identity_error": null,
+          "status_skipped": null
+        }
+      ],
+      "scope_description": ""
+    },
+    {
+      "case_id": "EXP-CT-I",
+      "title": "Multiple trails with mixed validation states",
+      "section_mode": "account",
+      "account_level_complete": true,
+      "section_errors": [],
+      "trails": [
+        {
+          "name": "alpha",
+          "home_region": "eu-west-2",
+          "is_multi_region": true,
+          "log_file_validation_enabled": true,
+          "is_logging": true,
+          "status_error": null,
+          "identity_error": null,
+          "status_skipped": null
+        },
+        {
+          "name": "beta",
+          "home_region": "eu-west-2",
+          "is_multi_region": true,
+          "log_file_validation_enabled": false,
+          "is_logging": true,
+          "status_error": null,
+          "identity_error": null,
+          "status_skipped": null
+        }
+      ],
+      "scope_description": ""
+    },
+    {
+      "case_id": "EXP-CT-J",
+      "title": "Cross-region trail whose logging status is not read",
+      "section_mode": "account",
+      "account_level_complete": true,
+      "section_errors": [],
+      "trails": [
+        {
+          "name": "foreign-multi",
+          "home_region": "us-east-1",
+          "is_multi_region": true,
+          "log_file_validation_enabled": true,
+          "is_logging": null,
+          "status_error": null,
+          "identity_error": null,
+          "status_skipped": "home_region_outside_authorised_regions"
+        }
+      ],
+      "scope_description": ""
+    },
+    {
+      "case_id": "EXP-CT-J2",
+      "title": "Unread cross-region trail beside a local single-region logging trail",
+      "section_mode": "account",
+      "account_level_complete": true,
+      "section_errors": [],
+      "trails": [
+        {
+          "name": "foreign-multi",
+          "home_region": "us-east-1",
+          "is_multi_region": true,
+          "log_file_validation_enabled": true,
+          "is_logging": null,
+          "status_error": null,
+          "identity_error": null,
+          "status_skipped": "home_region_outside_authorised_regions"
+        },
+        {
+          "name": "london-single",
+          "home_region": "eu-west-2",
+          "is_multi_region": false,
+          "log_file_validation_enabled": true,
+          "is_logging": true,
+          "status_error": null,
+          "identity_error": null,
+          "status_skipped": null
+        }
+      ],
+      "scope_description": ""
+    },
+    {
+      "case_id": "EXP-CT-K",
+      "title": "DescribeTrails returns AccessDenied",
+      "section_mode": "account",
+      "account_level_complete": false,
+      "section_errors": [
+        {
+          "code": "AccessDeniedException",
+          "class": "access_denied",
+          "operation": "describe_trails",
+          "message": "Access denied.",
+          "resource": null
+        }
+      ],
+      "trails": [],
+      "scope_description": "The account list failed."
+    },
+    {
+      "case_id": "EXP-CT-L",
+      "title": "GetTrailStatus returns AccessDenied",
+      "section_mode": "account",
+      "account_level_complete": true,
+      "section_errors": [],
+      "trails": [
+        {
+          "name": "status-denied",
+          "home_region": "eu-west-2",
+          "is_multi_region": true,
+          "log_file_validation_enabled": false,
+          "is_logging": null,
+          "status_error": {
+            "code": "AccessDeniedException",
+            "class": "access_denied",
+            "operation": "get_trail_status",
+            "message": "Access denied.",
+            "resource": "status-denied"
+          },
+          "identity_error": null,
+          "status_skipped": null
+        }
+      ],
+      "scope_description": ""
+    },
+    {
+      "case_id": "EXP-CT-M",
+      "title": "GetTrailStatus returns an API error",
+      "section_mode": "account",
+      "account_level_complete": true,
+      "section_errors": [],
+      "trails": [
+        {
+          "name": "status-failed",
+          "home_region": "eu-west-2",
+          "is_multi_region": true,
+          "log_file_validation_enabled": true,
+          "is_logging": null,
+          "status_error": {
+            "code": "InternalError",
+            "class": "api_error",
+            "operation": "get_trail_status",
+            "message": "Service error.",
+            "resource": "status-failed"
+          },
+          "identity_error": null,
+          "status_skipped": null
+        }
+      ],
+      "scope_description": ""
+    },
+    {
+      "case_id": "EXP-CT-N",
+      "title": "Trail configuration fields were not returned",
+      "section_mode": "account",
+      "account_level_complete": true,
+      "section_errors": [],
+      "trails": [
+        {
+          "name": "incomplete-fields",
+          "home_region": "eu-west-2",
+          "is_multi_region": null,
+          "log_file_validation_enabled": null,
+          "is_logging": null,
+          "status_error": null,
+          "identity_error": null,
+          "status_skipped": null
+        }
+      ],
+      "scope_description": ""
+    },
+    {
+      "case_id": "EXP-CT-O",
+      "title": "Combined logging, region and validation gaps",
+      "section_mode": "account",
+      "account_level_complete": true,
+      "section_errors": [],
+      "trails": [
+        {
+          "name": "combined",
+          "home_region": "eu-west-2",
+          "is_multi_region": false,
+          "log_file_validation_enabled": false,
+          "is_logging": false,
+          "status_error": null,
+          "identity_error": null,
+          "status_skipped": null
+        }
+      ],
+      "scope_description": ""
+    },
+    {
+      "case_id": "EXP-CT-P",
+      "title": "Named scope with no trails",
+      "section_mode": "named",
+      "account_level_complete": false,
+      "section_errors": [],
+      "trails": [],
+      "scope_description": "A named subset cannot prove account absence."
+    },
+    {
+      "case_id": "EXP-CT-Q",
+      "title": "Named trail identity call returns AccessDenied",
+      "section_mode": "account",
+      "account_level_complete": true,
+      "section_errors": [],
+      "trails": [
+        {
+          "name": "denied-trail",
+          "home_region": "eu-west-2",
+          "is_multi_region": null,
+          "log_file_validation_enabled": null,
+          "is_logging": null,
+          "status_error": null,
+          "identity_error": {
+            "code": "AccessDeniedException",
+            "class": "access_denied",
+            "operation": "get_trail",
+            "message": "Access denied.",
+            "resource": "denied-trail"
+          },
+          "status_skipped": null
+        }
+      ],
+      "scope_description": ""
+    },
+    {
+      "case_id": "EXP-CT-R",
+      "title": "CloudTrail collection was not authorised",
+      "section_mode": "none",
+      "account_level_complete": false,
+      "section_errors": [],
+      "trails": [],
+      "scope_description": ""
+    },
+    {
+      "case_id": "EXP-CT-S",
+      "title": "Named subset that contains one logging multi-region trail",
+      "section_mode": "named",
+      "account_level_complete": false,
+      "section_errors": [],
+      "trails": [
+        {
+          "name": "partial-multi",
+          "home_region": "eu-west-2",
+          "is_multi_region": true,
+          "log_file_validation_enabled": true,
+          "is_logging": true,
+          "status_error": null,
+          "identity_error": null,
+          "status_skipped": null
+        }
+      ],
+      "scope_description": ""
+    },
+    {
+      "case_id": "EXP-CT-T",
+      "title": "Status error whose class is not an API failure",
+      "section_mode": "account",
+      "account_level_complete": true,
+      "section_errors": [],
+      "trails": [
+        {
+          "name": "odd-status",
+          "home_region": "eu-west-2",
+          "is_multi_region": true,
+          "log_file_validation_enabled": true,
+          "is_logging": null,
+          "status_error": {
+            "code": "MalformedResponse",
+            "class": "unclassified",
+            "operation": "get_trail_status",
+            "message": "The status class is not an API failure class.",
+            "resource": "odd-status"
+          },
+          "identity_error": null,
+          "status_skipped": null
+        }
+      ],
+      "scope_description": ""
+    }
+  ]
+}

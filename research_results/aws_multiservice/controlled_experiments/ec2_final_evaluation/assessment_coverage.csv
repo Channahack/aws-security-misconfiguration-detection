@@ -1,0 +1,5 @@
+evidence_class,assessments,binary_included,excluded,exclusion_reason,exclusion_count
+live_aws,3,3,0,,0
+offline_fixture,82,58,24,UNKNOWN,10
+offline_fixture,82,58,24,ERROR,10
+offline_fixture,82,58,24,NOT_APPLICABLE,4

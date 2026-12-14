@@ -1,0 +1,48 @@
+{
+  "pytest": {
+    "command": "python -m pytest -q --tb=line",
+    "passed": 270,
+    "failed": 0,
+    "duration_seconds": 15.16,
+    "baseline_before_this_integration": 247
+  },
+  "protected_checks": {
+    "approved_interface_unchanged": true,
+    "iam_live_result_sha256": "1a6367dd9871c58fada2ae8f3b3973ca6a250ef8f78b13eeb2367c98bc5bd6d2",
+    "iam_live_result_bytes": 5447,
+    "supervisor_zip_sha256": "180eea8c9116dedaa7e32577a4631b6b032285ce7baf2dd8348cdcce1cb58189",
+    "supervisor_zip_bytes": 14737512,
+    "approval_flags_are_false": true,
+    "aws_api_calls_made": 0
+  },
+  "screenshots_copied": [
+    "overview_default.png",
+    "findings_iam_live_binary.png",
+    "combined_methodology.png",
+    "objectives.png",
+    "iam_overview_gradient.png",
+    "iam_overview_exploratory.png",
+    "rule_catalogue_iam002.png",
+    "model_evaluation.png",
+    "model_comparison.png",
+    "detection_time.png",
+    "risk_heuristics_multiservice.png",
+    "risk_v2_evidence.png",
+    "risk_v2_iam_scores.png",
+    "service_assessment_iam.png",
+    "service_assessment_iam_coverage.png",
+    "service_assessment_exclusions.png",
+    "iam_risk.png",
+    "explainable_ai.png",
+    "iam_methodology.png",
+    "viewport_1366x768.png",
+    "viewport_1920x1080.png",
+    "viewport_2560x1440.png",
+    "findings_1366.png",
+    "findings_not_applicable.png",
+    "findings_not_applicable_detail.png"
+  ],
+  "screenshots_excluded": [
+    "policy_explorer.png was captured in the browser and is not archived because the stored synthetic policy JSON contains a 12-digit account identifier."
+  ]
+}

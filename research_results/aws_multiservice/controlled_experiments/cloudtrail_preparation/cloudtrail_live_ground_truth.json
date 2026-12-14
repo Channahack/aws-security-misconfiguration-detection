@@ -1,0 +1,98 @@
+{
+  "experiment_id": "EXP-CT-LIVE",
+  "observation_status": "observed",
+  "evidence_basis": "Operator-reported MFA session for dissertation-scanner, the saved manual AWS CLI ListTrails transcript, and the Europe (London) console screenshot. Expected statuses were assigned from that transcript and the written rules. They were not taken from a Boto3 detector run. This registration does not record that the preparation environment executed the AWS commands.",
+  "region": "eu-west-2",
+  "console_region_label": "Europe (London)",
+  "screenshot": "evidence/CloudTrail/EXP_CT_LIVE_01_Trail_Inventory.png",
+  "screenshot_sha256": "a0560931d92546fe844b2249c769285b35ec7f1221b74f4e8f58e386fd608018",
+  "screenshot_original_retained": "evidence/CloudTrailCloudTrail/EXP_CT_LIVE_01_Trail_Inventory.png",
+  "screenshot_original_sha256": "a0560931d92546fe844b2249c769285b35ec7f1221b74f4e8f58e386fd608018",
+  "supervisor_redacted_screenshot": "evidence/CloudTrail/EXP_CT_LIVE_01_Trail_Inventory_redacted.png",
+  "account_identifier_visible_in_original": true,
+  "console_statement": "No trails to display.",
+  "regional_observation": {
+    "visible_configured_trails": 0,
+    "visible_active_logging_trails": 0,
+    "visible_multi_region_trails": 0
+  },
+  "account_list_complete": true,
+  "configured_trail_count": 0,
+  "completeness": "The saved ListTrails transcript is a finished account inventory with an empty Trails array and no NextToken. The London console screenshot remains separate regional evidence and agrees that no trail was displayed in eu-west-2. The CLI transcript and the later Boto3 read share dissertation-scanner and ListTrails. This is not fully independent validation.",
+  "operator_inventory_supplied": true,
+  "derived_from_detector": false,
+  "cli_expected_outcomes_registered_manually": true,
+  "ground_truth_ready": true,
+  "ready_for_execution": false,
+  "authentication_observation": {
+    "identity": "dissertation-scanner",
+    "temporary_access_key_format_verified": true,
+    "session_token_present": true,
+    "region": "eu-west-2",
+    "session_expiration": "2026-12-10T04:39:21+00:00",
+    "credentials_stored": false
+  },
+  "cli_inventory": {
+    "status": "complete",
+    "collection_method": "manual_aws_cli",
+    "identity": "dissertation-scanner",
+    "authentication": "mfa_temporary_credentials",
+    "profile_available": "dissertation-base",
+    "region": "eu-west-2",
+    "operation": "list-trails",
+    "command": "aws cloudtrail list-trails --region eu-west-2 --output json --no-cli-pager",
+    "pagination_limiting_arguments_used": false,
+    "pagination": "complete",
+    "next_token_present": false,
+    "configured_trail_count": 0,
+    "collected_before_detector": true,
+    "same_identity_as_detector": true,
+    "same_api_as_detector": true,
+    "fully_independent_validation": false,
+    "cloudshell_available": false,
+    "separate_operator_profile_available": false,
+    "transcript": "evidence/CloudTrail/EXP_CT_LIVE_02_Account_Inventory.json",
+    "transcript_sha256": "d1862edd7f71605a1ba34705a367c9cdf3cb325adc274927ca64cf2b13fa6303",
+    "transcript_encoding_note": "The saved file begins with a UTF-8 BOM. Parsed without that mark, the document is an object whose only member is an empty Trails array."
+  },
+  "detector_evidence": {
+    "source": "boto3",
+    "identity": "dissertation-scanner",
+    "executed": false
+  },
+  "previous_assessment_is_not_evidence": true,
+  "trails": [],
+  "expected_assessments": [
+    {
+      "rule_id": "CT-001",
+      "resource_id": "account",
+      "status": "FAIL",
+      "metrics": "binary",
+      "finding_class": "control_gap",
+      "priority_score": 31,
+      "priority_band": "Medium",
+      "rationale": "The finished ListTrails transcript contains no trail. CT-001 fails once for the account when that complete list is empty. The failure is a missing configured trail, not a claim that CloudTrail event history is empty. The label was assigned from the transcript and the written rule before any Boto3 run."
+    },
+    {
+      "rule_id": "CT-002",
+      "resource_id": "account",
+      "status": "FAIL",
+      "metrics": "binary",
+      "finding_class": "control_gap",
+      "priority_score": 21,
+      "priority_band": "Low",
+      "rationale": "A complete empty account list contains no logging multi-region trail. CT-002 fails for that absence. The label was assigned from the transcript and the written rule before any Boto3 run."
+    },
+    {
+      "rule_id": "CT-003",
+      "resource_id": "account",
+      "status": "NOT_APPLICABLE",
+      "metrics": "excluded",
+      "finding_class": "none",
+      "priority_score": null,
+      "priority_band": null,
+      "rationale": "Log file validation applies to a trail. The finished account list contains no trail, so CT-003 is not applicable. Absence remains CT-001. This row is excluded from the binary matrix and has no priority score."
+    }
+  ],
+  "notes": "The operator reported a renewed MFA session for dissertation-scanner in eu-west-2, with a temporary access-key format and a session token, expiring at 2026-12-10T04:39:21+00:00. No credential material is stored here. The manual list-trails command returned an empty Trails array and no NextToken. Ground truth is ready for a later comparison. operator_approved and live_execution_authorised remain false, so the live detector is not authorised."
+}

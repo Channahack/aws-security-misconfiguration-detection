@@ -1,0 +1,117 @@
+﻿{
+    "PolicyVersion": {
+        "Document": {
+            "Version": "2012-10-17",
+            "Statement": [
+                {
+                    "Sid": "IAMSecurityInspection",
+                    "Effect": "Allow",
+                    "Action": [
+                        "iam:ListUsers",
+                        "iam:GetUser",
+                        "iam:ListRoles",
+                        "iam:GetRole",
+                        "iam:ListPolicies",
+                        "iam:GetPolicy",
+                        "iam:GetLoginProfile",
+                        "iam:GetPolicyVersion",
+                        "iam:ListPolicyVersions",
+                        "iam:ListAttachedUserPolicies",
+                        "iam:ListAttachedRolePolicies",
+                        "iam:ListUserPolicies",
+                        "iam:ListRolePolicies",
+                        "iam:GetUserPolicy",
+                        "iam:GetRolePolicy",
+                        "iam:ListMFADevices",
+                        "iam:ListAccessKeys",
+                        "iam:GetAccessKeyLastUsed",
+                        "iam:GetAccountSummary",
+                        "iam:GetAccountPasswordPolicy",
+                        "iam:ListGroupsForUser",
+                        "iam:ListAttachedGroupPolicies",
+                        "iam:ListGroupPolicies",
+                        "iam:GetGroupPolicy"
+                    ],
+                    "Resource": "*",
+                    "Condition": {
+                        "Bool": {
+                            "aws:MultiFactorAuthPresent": "true"
+                        }
+                    }
+                },
+                {
+                    "Sid": "S3SecurityInspection",
+                    "Effect": "Allow",
+                    "Action": [
+                        "s3:ListAllMyBuckets",
+                        "s3:GetBucketLocation",
+                        "s3:GetBucketPublicAccessBlock",
+                        "s3:GetAccountPublicAccessBlock",
+                        "s3:GetBucketPolicy",
+                        "s3:GetBucketPolicyStatus",
+                        "s3:GetBucketAcl",
+                        "s3:GetEncryptionConfiguration",
+                        "s3:GetBucketVersioning",
+                        "s3:GetBucketLogging",
+                        "s3:GetBucketOwnershipControls"
+                    ],
+                    "Resource": "*",
+                    "Condition": {
+                        "Bool": {
+                            "aws:MultiFactorAuthPresent": "true"
+                        }
+                    }
+                },
+                {
+                    "Sid": "EC2AndNetworkSecurityInspection",
+                    "Effect": "Allow",
+                    "Action": [
+                        "ec2:DescribeInstances",
+                        "ec2:DescribeVolumes",
+                        "ec2:DescribeSecurityGroups",
+                        "ec2:DescribeSecurityGroupRules",
+                        "ec2:DescribeVpcs",
+                        "ec2:DescribeSubnets",
+                        "ec2:DescribeNetworkAcls",
+                        "ec2:DescribeRouteTables",
+                        "ec2:DescribeInternetGateways",
+                        "ec2:DescribeNetworkInterfaces",
+                        "ec2:GetEbsEncryptionByDefault"
+                    ],
+                    "Resource": "*",
+                    "Condition": {
+                        "Bool": {
+                            "aws:MultiFactorAuthPresent": "true"
+                        },
+                        "StringEquals": {
+                            "aws:RequestedRegion": "eu-west-2"
+                        }
+                    }
+                },
+                {
+                    "Sid": "CloudTrailSecurityInspection",
+                    "Effect": "Allow",
+                    "Action": [
+                        "cloudtrail:ListTrails",
+                        "cloudtrail:DescribeTrails",
+                        "cloudtrail:GetTrail",
+                        "cloudtrail:GetTrailStatus",
+                        "cloudtrail:GetEventSelectors"
+                    ],
+                    "Resource": "*",
+                    "Condition": {
+                        "Bool": {
+                            "aws:MultiFactorAuthPresent": "true"
+                        },
+                        "StringEquals": {
+                            "aws:RequestedRegion": "eu-west-2"
+                        }
+                    }
+                }
+            ]
+        },
+        "VersionId": "v2",
+        "IsDefaultVersion": true,
+        "CreateDate": "2026-12-06T02:05:17+00:00"
+    }
+}

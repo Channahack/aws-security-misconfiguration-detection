@@ -1,0 +1,9 @@
+evidence_class,ground_truth,scanner,count,cell
+live_baseline,FAIL,FAIL,0,TP
+live_baseline,FAIL,PASS,0,FN
+live_baseline,PASS,FAIL,0,FP
+live_baseline,PASS,PASS,3,TN
+offline_fixtures,FAIL,FAIL,5,TP
+offline_fixtures,FAIL,PASS,0,FN
+offline_fixtures,PASS,FAIL,0,FP
+offline_fixtures,PASS,PASS,7,TN

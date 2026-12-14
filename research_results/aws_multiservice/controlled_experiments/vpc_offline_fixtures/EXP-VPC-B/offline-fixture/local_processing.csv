@@ -1,0 +1,5 @@
+stage,elapsed_ms,aws_call_count
+fixture_construction,0.003,0
+rule_evaluation,0.022,0
+risk_scoring,0.026,0
+end_to_end_local,0.057,0

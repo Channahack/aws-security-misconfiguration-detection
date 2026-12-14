@@ -1,0 +1,5 @@
+service,assessments,binary_assessments,excluded_assessments,true_positives,true_negatives,false_positives,false_negatives,accuracy,precision,recall,f1_score,specificity,false_positive_rate,false_negative_rate,assessment_coverage,sample_note
+S3,9,9,0,2,7,0,0,1.000 (9/9),1.000 (2/2),1.000 (2/2),1.000,1.000 (7/7),0.000 (0/7),0.000 (0/2),1.000 (9/9),Nine repeated assessments of one bucket across three versioning states.
+VPC,3,3,0,0,3,0,0,1.000 (3/3),undefined,undefined,undefined,1.000 (3/3),0.000 (0/3),undefined,1.000 (3/3),One live read of one closed security group.
+EC2,3,3,0,0,3,0,0,1.000 (3/3),undefined,undefined,undefined,1.000 (3/3),0.000 (0/3),undefined,1.000 (3/3),One live read of one secure instance baseline.
+CloudTrail,3,2,1,2,0,0,0,1.000 (2/2),1.000 (2/2),1.000 (2/2),1.000,undefined,undefined,0.000 (0/2),0.667 (2/3),One account inventory at one time. Specificity and the false-positive rate are undefined.

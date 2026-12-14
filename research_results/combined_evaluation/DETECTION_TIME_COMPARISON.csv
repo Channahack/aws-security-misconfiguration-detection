@@ -1,0 +1,9 @@
+evidence_class,workload,experiment,authentication_ms,collection_ms,verification_ms,rule_evaluation_ms,risk_scoring_ms,residual_ms,end_to_end_or_mean_ms,interpretation
+live_aws,S3 disabled versioning,EXP-S3-A,442.958,1059.878,not recorded,0.053,0.045,25.906,1528.840,One saved live observation. Not a controlled speed comparison across services.
+live_aws,S3 enabled versioning,EXP-S3-B,424.394,1021.289,not recorded,0.056,0.040,27.796,1473.575,One saved live observation. Not a controlled speed comparison across services.
+live_aws,S3 suspended versioning,EXP-S3-C,478.899,2404.504,not recorded,0.055,0.045,26.379,2909.882,One saved live observation. Not a controlled speed comparison across services.
+live_aws,VPC secure baseline,EXP-VPC-A,423.805,479.592,63.452,0.049,0.049,45.327,1012.274,One saved live observation. Not a controlled speed comparison across services.
+live_aws,EC2 secure baseline,EXP-EC2-A,638.409,588.203,357.179,0.056,0.054,49.685,1633.586,One saved live observation. Not a controlled speed comparison across services.
+live_aws,CloudTrail empty inventory,EXP-CT-LIVE,420.008,348.956,0.003,0.060,0.064,4.997,774.088,One saved live observation. Not a controlled speed comparison across services.
+local_iam_inference,Random Forest single synthetic profile,saved detection-time benchmark,not applicable,not applicable,not applicable,not applicable,not applicable,not applicable,8.800,Local pipeline predict mean. Not an AWS API duration and not comparable with a live collection.
+local_feature_flag_rule,"Feature-flag baseline, single synthetic profile",saved detection-time benchmark,not applicable,not applicable,not applicable,0.394,not applicable,not applicable,0.394,Local feature-flag baseline. Not IAM-001 to IAM-003 and not a live AWS call.

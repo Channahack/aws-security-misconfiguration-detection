@@ -1,0 +1,70 @@
+case_id,rule_id,resource_id,expected_status,actual_status,classification,metrics_inclusion,exclusion_reason
+EXP-CT-A,CT-001,account,FAIL,FAIL,TP,binary,
+EXP-CT-A,CT-002,account,FAIL,FAIL,TP,binary,
+EXP-CT-A,CT-003,account,NOT_APPLICABLE,NOT_APPLICABLE,,excluded,NOT_APPLICABLE is excluded from the binary confusion matrix
+EXP-CT-B,CT-001,authorised-scope,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-CT-B,CT-002,authorised-scope,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-CT-B,CT-003,authorised-scope,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-CT-C,CT-001,london-single,PASS,PASS,TN,binary,
+EXP-CT-C,CT-002,account,FAIL,FAIL,TP,binary,
+EXP-CT-C,CT-003,london-single,PASS,PASS,TN,binary,
+EXP-CT-D,CT-001,london-multi,PASS,PASS,TN,binary,
+EXP-CT-D,CT-002,account,PASS,PASS,TN,binary,
+EXP-CT-D,CT-003,london-multi,PASS,PASS,TN,binary,
+EXP-CT-E,CT-001,london-stopped,FAIL,FAIL,TP,binary,
+EXP-CT-E,CT-002,account,FAIL,FAIL,TP,binary,
+EXP-CT-E,CT-003,london-stopped,PASS,PASS,TN,binary,
+EXP-CT-F,CT-001,london-unvalidated,PASS,PASS,TN,binary,
+EXP-CT-F,CT-002,account,PASS,PASS,TN,binary,
+EXP-CT-F,CT-003,london-unvalidated,FAIL,FAIL,TP,binary,
+EXP-CT-G,CT-001,london-unknown-validation,PASS,PASS,TN,binary,
+EXP-CT-G,CT-002,account,PASS,PASS,TN,binary,
+EXP-CT-G,CT-003,london-unknown-validation,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-CT-H,CT-001,alpha,PASS,PASS,TN,binary,
+EXP-CT-H,CT-003,alpha,PASS,PASS,TN,binary,
+EXP-CT-H,CT-001,beta,FAIL,FAIL,TP,binary,
+EXP-CT-H,CT-003,beta,PASS,PASS,TN,binary,
+EXP-CT-H,CT-002,account,PASS,PASS,TN,binary,
+EXP-CT-I,CT-001,alpha,PASS,PASS,TN,binary,
+EXP-CT-I,CT-003,alpha,PASS,PASS,TN,binary,
+EXP-CT-I,CT-001,beta,PASS,PASS,TN,binary,
+EXP-CT-I,CT-003,beta,FAIL,FAIL,TP,binary,
+EXP-CT-I,CT-002,account,PASS,PASS,TN,binary,
+EXP-CT-J,CT-001,foreign-multi,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-CT-J,CT-003,foreign-multi,PASS,PASS,TN,binary,
+EXP-CT-J,CT-002,account,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-CT-J2,CT-001,foreign-multi,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-CT-J2,CT-003,foreign-multi,PASS,PASS,TN,binary,
+EXP-CT-J2,CT-001,london-single,PASS,PASS,TN,binary,
+EXP-CT-J2,CT-003,london-single,PASS,PASS,TN,binary,
+EXP-CT-J2,CT-002,account,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-CT-K,CT-001,authorised-scope,ERROR,ERROR,,excluded,ERROR is excluded from the binary confusion matrix
+EXP-CT-K,CT-002,authorised-scope,ERROR,ERROR,,excluded,ERROR is excluded from the binary confusion matrix
+EXP-CT-K,CT-003,authorised-scope,ERROR,ERROR,,excluded,ERROR is excluded from the binary confusion matrix
+EXP-CT-L,CT-001,status-denied,ERROR,ERROR,,excluded,ERROR is excluded from the binary confusion matrix
+EXP-CT-L,CT-003,status-denied,FAIL,FAIL,TP,binary,
+EXP-CT-L,CT-002,account,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-CT-M,CT-001,status-failed,ERROR,ERROR,,excluded,ERROR is excluded from the binary confusion matrix
+EXP-CT-M,CT-003,status-failed,PASS,PASS,TN,binary,
+EXP-CT-M,CT-002,account,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-CT-N,CT-001,incomplete-fields,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-CT-N,CT-003,incomplete-fields,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-CT-N,CT-002,account,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-CT-O,CT-001,combined,FAIL,FAIL,TP,binary,
+EXP-CT-O,CT-002,account,FAIL,FAIL,TP,binary,
+EXP-CT-O,CT-003,combined,FAIL,FAIL,TP,binary,
+EXP-CT-P,CT-001,authorised-scope,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-CT-P,CT-002,authorised-scope,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-CT-P,CT-003,authorised-scope,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-CT-Q,CT-001,denied-trail,ERROR,ERROR,,excluded,ERROR is excluded from the binary confusion matrix
+EXP-CT-Q,CT-003,denied-trail,ERROR,ERROR,,excluded,ERROR is excluded from the binary confusion matrix
+EXP-CT-Q,CT-002,account,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-CT-R,CT-001,authorised-scope,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-CT-R,CT-002,authorised-scope,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-CT-R,CT-003,authorised-scope,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-CT-S,CT-001,partial-multi,PASS,PASS,TN,binary,
+EXP-CT-S,CT-002,account,PASS,PASS,TN,binary,
+EXP-CT-S,CT-003,partial-multi,PASS,PASS,TN,binary,
+EXP-CT-T,CT-001,odd-status,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-CT-T,CT-003,odd-status,PASS,PASS,TN,binary,
+EXP-CT-T,CT-002,account,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix

@@ -1,0 +1,8 @@
+{
+  "evidence_label": "OFFLINE VPC FIXTURE EVIDENCE. Not a live AWS read. Not S3 experiment evidence. Not the preserved EXP-VPC-A baseline.",
+  "aws_call_count": 0,
+  "installed_on_aws": false,
+  "isolation_api_called": false,
+  "live_baseline_isolation_reused": false,
+  "note": "DescribeNetworkInterfaces was not called for this fixture. The preserved live baseline remains the only API isolation result, and it describes the closed group only."
+}

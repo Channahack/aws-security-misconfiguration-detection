@@ -1,0 +1,4 @@
+exclusion_reason,count
+ERROR is excluded from the binary confusion matrix,7
+NOT_APPLICABLE is excluded from the binary confusion matrix,1
+UNKNOWN is excluded from the binary confusion matrix,22

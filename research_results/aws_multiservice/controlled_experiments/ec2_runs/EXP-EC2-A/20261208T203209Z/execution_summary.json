@@ -1,0 +1,70 @@
+{
+  "executed": true,
+  "evidence_label": "CONTROLLED EC2 EXPERIMENT EVIDENCE. Not an offline fixture. Not S3 evidence. Not VPC evidence.",
+  "experiment_id": "EXP-EC2-A",
+  "valid_for_accuracy": true,
+  "invalid_reason": "",
+  "outcomes": [
+    {
+      "case_id": "EXP-EC2-A",
+      "rule_id": "EC2-001",
+      "resource_id": "i-0e1a4f1e57494a259",
+      "assessment_status": "PASS",
+      "finding_class": "none",
+      "exposure": "none",
+      "priority_score": null,
+      "priority_band": "not_scored",
+      "priority_cap_applied": "",
+      "components": {}
+    },
+    {
+      "case_id": "EXP-EC2-A",
+      "rule_id": "EC2-002",
+      "resource_id": "vol-088ff2cfa994d8432",
+      "assessment_status": "PASS",
+      "finding_class": "none",
+      "exposure": "none",
+      "priority_score": null,
+      "priority_band": "not_scored",
+      "priority_cap_applied": "",
+      "components": {}
+    },
+    {
+      "case_id": "EXP-EC2-A",
+      "rule_id": "EC2-003",
+      "resource_id": "i-0e1a4f1e57494a259",
+      "assessment_status": "PASS",
+      "finding_class": "none",
+      "exposure": "none",
+      "priority_score": null,
+      "priority_band": "not_scored",
+      "priority_cap_applied": "",
+      "components": {}
+    }
+  ],
+  "aws_call_count": 6,
+  "identity": {
+    "status": "authenticated",
+    "user_name": "dissertation-scanner",
+    "account_matched": true
+  },
+  "started_at": "2026-12-08T20:32:09Z",
+  "finished_at": "2026-12-08T20:32:11Z",
+  "authentication_ms": 638.409,
+  "collection_ms": 588.203,
+  "verification_ms": 357.179,
+  "evaluation_ms": 0.056,
+  "scoring_ms": 0.054,
+  "end_to_end_ms": 1633.586,
+  "protocol_deviation": "The selected subnet has an internet gateway route. Public IPv4 assignment is disabled at instance launch. The scanner records that route as an operator-documented condition.",
+  "historical_vpc_run": "research_results/aws_multiservice/controlled_experiments/vpc_runs/EXP-VPC-A/20261207T231209Z",
+  "historical_evidence_modified": false,
+  "offline_fixtures_combined": false,
+  "not_verified_by_scanner": [
+    "Amazon Linux 2023 image name. ec2:DescribeImages is not called.",
+    "CPU credit specification Standard. ec2:DescribeInstanceCreditSpecifications is not called.",
+    "Absence of user data. ec2:DescribeInstanceAttribute is not called.",
+    "KMS alias aws/ebs. kms:DescribeKey and kms:ListAliases are not called. DescribeVolumes KmsKeyId is recorded when it is present.",
+    "The subnet route table. ec2:DescribeRouteTables is not called. The internet-gateway route is operator-documented."
+  ]
+}

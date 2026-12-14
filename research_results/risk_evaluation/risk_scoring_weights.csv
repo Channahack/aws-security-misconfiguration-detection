@@ -1,0 +1,14 @@
+record_type,factor,column,condition,weight,application,also_a_model_input,documented_rationale
+weight,Full administrator access,has_full_admin,equals 1,30,once per profile,True,Illustrative notebook weight. The risk-engine module states that the weights are not a validated AWS severity scale. No fitted coefficient or external severity mapping is stored for this factor.
+weight,Public principal,has_public_principal,equals 1,25,once per profile,True,Illustrative notebook weight for Principal '*'. No separate justification for the value 25 is recorded beyond the factor description in the risk engine.
+weight,PassRole wildcard,has_passrole_wildcard,equals 1,20,once per profile,True,Illustrative notebook weight for iam:PassRole on Resource '*'. The numeric value is not derived from incident data in this project.
+weight,Privilege escalation actions,priv_esc_action_count,greater than 0,20,"once per profile, not once per action",True,Illustrative notebook weight. A count of 3 receives the same 20 points as a count of 1. The model receives the raw count; the heuristic collapses it to a binary contribution.
+weight,Wildcard resource,has_wildcard_resource,equals 1,10,once per profile,True,"Illustrative notebook weight. The feature extractor sets this flag when any statement uses Resource '*', including an explicit Deny. The weight does not distinguish Allow from Deny."
+weight,Wildcard action,has_wildcard_action,equals 1,10,once per profile,True,"Illustrative notebook weight. The feature extractor sets this flag for Action '*' or a service-wide ':*' action without reading Effect, so a Deny of s3:* also sets it."
+weight,MFA disabled,mfa_enabled,equals 0,10,once per profile,True,Illustrative notebook weight on the account-context MFA flag. The statement-level feature has_mfa_condition is not part of this score.
+weight,Production environment,is_prod,equals 1,5,once per profile,True,Illustrative impact adjustment for a production profile. It is not a vulnerability flag. The model also receives the environment category.
+cap,Score cap,,sum of triggered weights,100,upper bound applied after the sum,False,"The eight weights sum to 130. calculate_iam_risk clips the sum at 100. A fully loaded profile is stored as 100, not 130."
+band,Low,,0 to 19 inclusive,,severity label,False,Notebook band. Not an independently validated severity threshold.
+band,Medium,,20 to 39 inclusive,,severity label,False,Notebook band. Not an independently validated severity threshold.
+band,High,,40 to 69 inclusive,,severity label,False,Notebook band. Not an independently validated severity threshold.
+band,Critical,,70 to 100 inclusive,,severity label,False,Notebook band. Not an independently validated severity threshold.

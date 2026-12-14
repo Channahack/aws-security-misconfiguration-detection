@@ -1,0 +1,13 @@
+Redacted transcript of the customer-managed policy page.
+The original image is unchanged under evidence/IAM/ and is not copied here because the policy ARN contains an account identifier.
+
+This page is the policy document view. It is not a user-level inventory of attached policies.
+
+Policy name: DissertationSecurityReadOnly
+Description: MFA-protected read-only AWS security configuration inspection for the MSc dissertation covering IAM, S3, EC2, VPC and CloudTrail.
+Created: 2026-12-05T00:05:00Z
+Edited: 2026-12-06T02:05:00Z
+Permissions summary: CloudTrail, EC2, IAM and S3, each limited to List and Read, resource All resources.
+IAM and S3 request condition: aws:MultiFactorAuthPresent Bool true.
+EC2 and CloudTrail conditions: multiple, including the MFA condition shown in the saved policy JSON.
+The policy ARN is omitted.

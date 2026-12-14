@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="639.36pt" height="269.424pt" viewBox="0 0 639.36 269.424" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-07T01:20:58.199762</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 269.424 
+L 639.36 269.424 
+L 639.36 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 43.44768 177.352013 
+L 145.94112 177.352013 
+Q 158.44032 177.352013 158.44032 174.291725 
+L 158.44032 79.830835 
+Q 158.44032 76.770547 145.94112 76.770547 
+L 43.44768 76.770547 
+Q 30.94848 76.770547 30.94848 79.830835 
+L 30.94848 174.291725 
+Q 30.94848 177.352013 43.44768 177.352013 
+z
+" clip-path="url(#p34ed63f65f)" style="fill: #8c2f39; stroke: #1b3a4b; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 193.43808 177.352013 
+L 295.93152 177.352013 
+Q 308.43072 177.352013 308.43072 174.291725 
+L 308.43072 79.830835 
+Q 308.43072 76.770547 295.93152 76.770547 
+L 193.43808 76.770547 
+Q 180.93888 76.770547 180.93888 79.830835 
+L 180.93888 174.291725 
+Q 180.93888 177.352013 193.43808 177.352013 
+z
+" clip-path="url(#p34ed63f65f)" style="fill: #1f7a6b; stroke: #1b3a4b; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 343.42848 177.352013 
+L 445.92192 177.352013 
+Q 458.42112 177.352013 458.42112 174.291725 
+L 458.42112 79.830835 
+Q 458.42112 76.770547 445.92192 76.770547 
+L 343.42848 76.770547 
+Q 330.92928 76.770547 330.92928 79.830835 
+L 330.92928 174.291725 
+Q 330.92928 177.352013 343.42848 177.352013 
+z
+" clip-path="url(#p34ed63f65f)" style="fill: #8c2f39; stroke: #1b3a4b; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 493.41888 177.352013 
+L 595.91232 177.352013 
+Q 608.41152 177.352013 608.41152 174.291725 
+L 608.41152 79.830835 
+Q 608.41152 76.770547 595.91232 76.770547 
+L 493.41888 76.770547 
+Q 480.91968 76.770547 480.91968 79.830835 
+L 480.91968 174.291725 
+Q 480.91968 177.352013 493.41888 177.352013 
+z
+" clip-path="url(#p34ed63f65f)" style="fill: #5c6b73; stroke: #1b3a4b; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 152.941099 127.06128 
+Q 169.690955 127.06128 184.875563 127.06128 
+" clip-path="url(#p34ed63f65f)" style="fill: none; stroke: #c4a35a; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 180.075563 124.66128 
+L 184.875563 127.06128 
+L 180.075563 129.46128 
+z
+" clip-path="url(#p34ed63f65f)" style="fill: #c4a35a; stroke: #c4a35a; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 302.931499 127.06128 
+Q 319.681355 127.06128 334.865963 127.06128 
+" clip-path="url(#p34ed63f65f)" style="fill: none; stroke: #c4a35a; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 330.065963 124.66128 
+L 334.865963 127.06128 
+L 330.065963 129.46128 
+z
+" clip-path="url(#p34ed63f65f)" style="fill: #c4a35a; stroke: #c4a35a; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 452.921899 127.06128 
+Q 469.671755 127.06128 484.856363 127.06128 
+" clip-path="url(#p34ed63f65f)" style="fill: none; stroke: #c4a35a; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 480.056363 124.66128 
+L 484.856363 127.06128 
+L 480.056363 129.46128 
+z
+" clip-path="url(#p34ed63f65f)" style="fill: #c4a35a; stroke: #c4a35a; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(75.346275 112.942647)">EXP-S3-A</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(52.67983 123.669249)">Versioning Disabled</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(54.21315 135.144249)">S3-003 control gap</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(65.444439 147.367647)">score 18  Low</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(225.385816 118.680147)">EXP-S3-B</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(203.958511 129.406749)">Versioning Enabled</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(207.444839 140.881749)">No scored finding</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(375.173012 112.942647)">EXP-S3-C</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(347.500864 123.669249)">Versioning Suspended</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(354.19395 135.144249)">S3-003 control gap</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(365.425239 147.367647)">score 18  Low</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(510.538764 117.931749)">Screenshot only</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(503.939311 129.406749)">Versioning Enabled</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(511.297123 141.574366)">Not an API scan</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1b3a4b" x="319.68" y="42.90336" transform="rotate(-0 319.68 42.90336)">Versioning state and risk-finding transition</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #5c6b73" x="319.68" y="221.42016" transform="rotate(-0 319.68 221.42016)">The first three nodes are scanner results. The fourth node is a console screenshot and was not verified by an AWS API call.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p34ed63f65f">
+   <rect x="7.2" y="7.2" width="624.96" height="255.024"/>
+  </clipPath>
+ </defs>
+</svg>

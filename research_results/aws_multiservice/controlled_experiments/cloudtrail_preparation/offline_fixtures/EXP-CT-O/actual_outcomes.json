@@ -1,0 +1,50 @@
+{
+  "evidence_label": "OFFLINE CLOUDTRAIL FIXTURE EVIDENCE. Not a live AWS read. Not IAM, S3, VPC or EC2 evidence.",
+  "outcomes": [
+    {
+      "case_id": "EXP-CT-O",
+      "rule_id": "CT-001",
+      "resource_id": "combined",
+      "assessment_status": "FAIL",
+      "finding_class": "control_gap",
+      "exposure": "none",
+      "priority_score": 31,
+      "priority_band": "Medium",
+      "priority_cap_applied": "",
+      "components": {
+        "impact_trail_absent": 25,
+        "resource_audit": 6
+      }
+    },
+    {
+      "case_id": "EXP-CT-O",
+      "rule_id": "CT-002",
+      "resource_id": "account",
+      "assessment_status": "FAIL",
+      "finding_class": "control_gap",
+      "exposure": "none",
+      "priority_score": 21,
+      "priority_band": "Low",
+      "priority_cap_applied": "",
+      "components": {
+        "impact_trail_region": 15,
+        "resource_audit": 6
+      }
+    },
+    {
+      "case_id": "EXP-CT-O",
+      "rule_id": "CT-003",
+      "resource_id": "combined",
+      "assessment_status": "FAIL",
+      "finding_class": "control_gap",
+      "exposure": "none",
+      "priority_score": 18,
+      "priority_band": "Low",
+      "priority_cap_applied": "",
+      "components": {
+        "impact_trail_validation": 12,
+        "resource_audit": 6
+      }
+    }
+  ]
+}

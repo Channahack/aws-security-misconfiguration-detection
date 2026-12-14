@@ -1,0 +1,896 @@
+{
+  "label": "OFFLINE IAM FIXTURE SPECIFICATIONS. Synthetic configuration. Not live AWS evidence and not the machine-learning dataset.",
+  "as_of": "2026-06-01T00:00:00+00:00",
+  "default_access_key_max_age_days": 90,
+  "cases": [
+    {
+      "case_id": "EXP-IAM-A",
+      "title": "Console with MFA, one restricted inline allow, and a 30-day active key",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "access_key_max_age_days": 90.0,
+        "evidence_source": "offline_iam_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "fixture-console-mfa",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [
+              {
+                "serial_number": "synthetic-mfa-device"
+              }
+            ],
+            "mfa_error": null,
+            "access_keys": [
+              {
+                "access_key_id": "synthetic-key-recent",
+                "status": "Active",
+                "create_date": "2026-05-02T00:00:00+00:00",
+                "last_used": null
+              }
+            ],
+            "access_keys_error": null,
+            "policies": [
+              {
+                "policy_name": "read-one-object",
+                "policy_arn": null,
+                "source": "user_inline",
+                "group_name": null,
+                "document": {
+                  "Version": "2012-10-17",
+                  "Statement": [
+                    {
+                      "Effect": "Allow",
+                      "Action": "s3:GetObject",
+                      "Resource": "arn:aws:s3:::synthetic-bucket/object"
+                    }
+                  ]
+                },
+                "document_error": null
+              }
+            ],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named IAM scope. Not a live account."
+      }
+    },
+    {
+      "case_id": "EXP-IAM-B",
+      "title": "Console without MFA, an AdministratorAccess policy name, and an old active key",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "access_key_max_age_days": 90.0,
+        "evidence_source": "offline_iam_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "fixture-no-mfa",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [],
+            "mfa_error": null,
+            "access_keys": [
+              {
+                "access_key_id": "synthetic-key-old",
+                "status": "Active",
+                "create_date": "2025-12-01T00:00:00+00:00",
+                "last_used": null
+              }
+            ],
+            "access_keys_error": null,
+            "policies": [
+              {
+                "policy_name": "AdministratorAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/AdministratorAccess",
+                "source": "user_managed",
+                "group_name": null,
+                "document": null,
+                "document_error": null
+              }
+            ],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named IAM scope. Not a live account."
+      }
+    },
+    {
+      "case_id": "EXP-IAM-C",
+      "title": "No console login profile, an attached restricted policy, and an inactive old key",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "access_key_max_age_days": 90.0,
+        "evidence_source": "offline_iam_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "fixture-no-console",
+            "console_access": false,
+            "console_error": null,
+            "mfa_devices": [],
+            "mfa_error": null,
+            "access_keys": [
+              {
+                "access_key_id": "synthetic-key-inactive",
+                "status": "Inactive",
+                "create_date": "2025-12-01T00:00:00+00:00",
+                "last_used": null
+              }
+            ],
+            "access_keys_error": null,
+            "policies": [
+              {
+                "policy_name": "read-one-object",
+                "policy_arn": "arn:aws:iam::aws:policy/synthetic-read-one-object",
+                "source": "user_managed",
+                "group_name": null,
+                "document": {
+                  "Version": "2012-10-17",
+                  "Statement": [
+                    {
+                      "Effect": "Allow",
+                      "Action": "s3:GetObject",
+                      "Resource": "arn:aws:s3:::synthetic-bucket/object"
+                    }
+                  ]
+                },
+                "document_error": null
+              }
+            ],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named IAM scope. Not a live account."
+      }
+    },
+    {
+      "case_id": "EXP-IAM-D",
+      "title": "Inline Allow on action star and resource star, with no access keys",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "access_key_max_age_days": 90.0,
+        "evidence_source": "offline_iam_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "fixture-inline-star",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [
+              {
+                "serial_number": "synthetic-mfa-device"
+              }
+            ],
+            "mfa_error": null,
+            "access_keys": [],
+            "access_keys_error": null,
+            "policies": [
+              {
+                "policy_name": "inline-star",
+                "policy_arn": null,
+                "source": "user_inline",
+                "group_name": null,
+                "document": {
+                  "Version": "2012-10-17",
+                  "Statement": [
+                    {
+                      "Effect": "Allow",
+                      "Action": "*",
+                      "Resource": "*"
+                    }
+                  ]
+                },
+                "document_error": null
+              }
+            ],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named IAM scope. Not a live account."
+      }
+    },
+    {
+      "case_id": "EXP-IAM-E",
+      "title": "Group inline iam star, and an active key exactly 90 days old",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "access_key_max_age_days": 90.0,
+        "evidence_source": "offline_iam_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "fixture-group-iam",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [
+              {
+                "serial_number": "synthetic-mfa-device"
+              }
+            ],
+            "mfa_error": null,
+            "access_keys": [
+              {
+                "access_key_id": "synthetic-key-exact-90",
+                "status": "Active",
+                "create_date": "2026-03-03T00:00:00+00:00",
+                "last_used": null
+              }
+            ],
+            "access_keys_error": null,
+            "policies": [
+              {
+                "policy_name": "group-inline-admin",
+                "policy_arn": null,
+                "source": "group_inline",
+                "group_name": "synthetic-admins",
+                "document": {
+                  "Version": "2012-10-17",
+                  "Statement": [
+                    {
+                      "Effect": "Allow",
+                      "Action": "iam:*",
+                      "Resource": "*"
+                    }
+                  ]
+                },
+                "document_error": null
+              }
+            ],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named IAM scope. Not a live account."
+      }
+    },
+    {
+      "case_id": "EXP-IAM-F",
+      "title": "A Deny star does not create an indicator, and an active key is one second over 90 days",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "access_key_max_age_days": 90.0,
+        "evidence_source": "offline_iam_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "fixture-deny-star",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [
+              {
+                "serial_number": "synthetic-mfa-device"
+              }
+            ],
+            "mfa_error": null,
+            "access_keys": [
+              {
+                "access_key_id": "synthetic-key-over-90",
+                "status": "Active",
+                "create_date": "2026-03-02T23:59:59+00:00",
+                "last_used": null
+              }
+            ],
+            "access_keys_error": null,
+            "policies": [
+              {
+                "policy_name": "deny-and-read",
+                "policy_arn": null,
+                "source": "user_inline",
+                "group_name": null,
+                "document": {
+                  "Version": "2012-10-17",
+                  "Statement": [
+                    {
+                      "Effect": "Deny",
+                      "Action": "*",
+                      "Resource": "*"
+                    },
+                    {
+                      "Effect": "Allow",
+                      "Action": "s3:GetObject",
+                      "Resource": "arn:aws:s3:::synthetic-bucket/object"
+                    }
+                  ]
+                },
+                "document_error": null
+              }
+            ],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named IAM scope. Not a live account."
+      }
+    },
+    {
+      "case_id": "EXP-IAM-G",
+      "title": "An attached document contains iam star among other actions, with one recent and one old active key",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "access_key_max_age_days": 90.0,
+        "evidence_source": "offline_iam_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "fixture-attached-star",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [
+              {
+                "serial_number": "synthetic-mfa-device"
+              }
+            ],
+            "mfa_error": null,
+            "access_keys": [
+              {
+                "access_key_id": "synthetic-key-recent",
+                "status": "Active",
+                "create_date": "2026-05-02T00:00:00+00:00",
+                "last_used": null
+              },
+              {
+                "access_key_id": "synthetic-key-old",
+                "status": "Active",
+                "create_date": "2025-12-01T00:00:00+00:00",
+                "last_used": null
+              }
+            ],
+            "access_keys_error": null,
+            "policies": [
+              {
+                "policy_name": "synthetic-broad",
+                "policy_arn": "arn:aws:iam::aws:policy/synthetic-broad",
+                "source": "user_managed",
+                "group_name": null,
+                "document": {
+                  "Version": "2012-10-17",
+                  "Statement": [
+                    {
+                      "Effect": "Allow",
+                      "Action": [
+                        "iam:*",
+                        "s3:GetObject"
+                      ],
+                      "Resource": "*"
+                    }
+                  ]
+                },
+                "document_error": null
+              }
+            ],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named IAM scope. Not a live account."
+      }
+    },
+    {
+      "case_id": "EXP-IAM-H",
+      "title": "Console, policy and access-key fields were not collected",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "access_key_max_age_days": 90.0,
+        "evidence_source": "offline_iam_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "fixture-missing",
+            "console_access": null,
+            "console_error": null,
+            "mfa_devices": null,
+            "mfa_error": null,
+            "access_keys": null,
+            "access_keys_error": null,
+            "policies": null,
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named IAM scope. Not a live account."
+      }
+    },
+    {
+      "case_id": "EXP-IAM-I",
+      "title": "GetLoginProfile, policy collection and ListAccessKeys each return AccessDenied",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "access_key_max_age_days": 90.0,
+        "evidence_source": "offline_iam_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "fixture-field-denied",
+            "console_access": null,
+            "console_error": {
+              "code": "AccessDenied",
+              "class": "access_denied",
+              "operation": "GetLoginProfile",
+              "message": "synthetic access denied",
+              "resource": "synthetic"
+            },
+            "mfa_devices": null,
+            "mfa_error": null,
+            "access_keys": null,
+            "access_keys_error": {
+              "code": "AccessDenied",
+              "class": "access_denied",
+              "operation": "ListAccessKeys",
+              "message": "synthetic access denied",
+              "resource": "synthetic"
+            },
+            "policies": [],
+            "policies_error": {
+              "code": "AccessDenied",
+              "class": "access_denied",
+              "operation": "ListAttachedUserPolicies",
+              "message": "synthetic access denied",
+              "resource": "synthetic"
+            },
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named IAM scope. Not a live account."
+      }
+    },
+    {
+      "case_id": "EXP-IAM-J",
+      "title": "GetUser returns AccessDenied for the named user",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "access_key_max_age_days": 90.0,
+        "evidence_source": "offline_iam_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "fixture-identity-denied",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [
+              {
+                "serial_number": "synthetic-mfa-device"
+              }
+            ],
+            "mfa_error": null,
+            "access_keys": [],
+            "access_keys_error": null,
+            "policies": null,
+            "policies_error": null,
+            "identity_error": {
+              "code": "AccessDenied",
+              "class": "access_denied",
+              "operation": "GetUser",
+              "message": "synthetic access denied",
+              "resource": "synthetic"
+            }
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named IAM scope. Not a live account."
+      }
+    },
+    {
+      "case_id": "EXP-IAM-K",
+      "title": "The IAM section collection fails with AccessDenied before any user is returned",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "access_key_max_age_days": 90.0,
+        "evidence_source": "offline_iam_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [],
+        "errors": [
+          {
+            "code": "AccessDenied",
+            "class": "access_denied",
+            "operation": "GetUser",
+            "message": "synthetic access denied",
+            "resource": "synthetic"
+          }
+        ],
+        "scope_description": "Synthetic named IAM scope. Not a live account."
+      }
+    },
+    {
+      "case_id": "EXP-IAM-L",
+      "title": "An uninterpretable inline document, with an active key exactly at a 30-day configured threshold",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "access_key_max_age_days": 30.0,
+        "evidence_source": "offline_iam_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "fixture-unreadable",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [
+              {
+                "serial_number": "synthetic-mfa-device"
+              }
+            ],
+            "mfa_error": null,
+            "access_keys": [
+              {
+                "access_key_id": "synthetic-key-exact-30",
+                "status": "Active",
+                "create_date": "2026-05-02T00:00:00+00:00",
+                "last_used": null
+              }
+            ],
+            "access_keys_error": null,
+            "policies": [
+              {
+                "policy_name": "broken",
+                "policy_arn": null,
+                "source": "user_inline",
+                "group_name": null,
+                "document": "not-a-document",
+                "document_error": null
+              }
+            ],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named IAM scope. Not a live account."
+      }
+    },
+    {
+      "case_id": "EXP-IAM-M",
+      "title": "s3 star on resource star is outside IAM-002, with no console profile and no keys",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "access_key_max_age_days": 90.0,
+        "evidence_source": "offline_iam_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "fixture-s3-star",
+            "console_access": false,
+            "console_error": null,
+            "mfa_devices": [],
+            "mfa_error": null,
+            "access_keys": [],
+            "access_keys_error": null,
+            "policies": [
+              {
+                "policy_name": "s3-admin",
+                "policy_arn": null,
+                "source": "user_inline",
+                "group_name": null,
+                "document": {
+                  "Version": "2012-10-17",
+                  "Statement": [
+                    {
+                      "Effect": "Allow",
+                      "Action": "s3:*",
+                      "Resource": "*"
+                    }
+                  ]
+                },
+                "document_error": null
+              }
+            ],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named IAM scope. Not a live account."
+      }
+    },
+    {
+      "case_id": "EXP-IAM-N",
+      "title": "NotAction is ignored, console access has no MFA, and the only key is inactive",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "access_key_max_age_days": 90.0,
+        "evidence_source": "offline_iam_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "fixture-notaction",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [],
+            "mfa_error": null,
+            "access_keys": [
+              {
+                "access_key_id": "synthetic-key-inactive",
+                "status": "Inactive",
+                "create_date": "2025-12-01T00:00:00+00:00",
+                "last_used": null
+              }
+            ],
+            "access_keys_error": null,
+            "policies": [
+              {
+                "policy_name": "not-action",
+                "policy_arn": null,
+                "source": "user_inline",
+                "group_name": null,
+                "document": {
+                  "Version": "2012-10-17",
+                  "Statement": [
+                    {
+                      "Effect": "Allow",
+                      "NotAction": "iam:CreateUser",
+                      "Resource": "*"
+                    }
+                  ]
+                },
+                "document_error": null
+              }
+            ],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named IAM scope. Not a live account."
+      }
+    },
+    {
+      "case_id": "EXP-IAM-O",
+      "title": "IAM collection was not authorised",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "access_key_max_age_days": 90.0,
+        "evidence_source": "offline_iam_fixture"
+      },
+      "section": {
+        "scope_mode": "none",
+        "account_level_complete": false,
+        "resources": [],
+        "errors": [],
+        "scope_description": "IAM collection was not authorised."
+      }
+    },
+    {
+      "case_id": "EXP-IAM-P",
+      "title": "The named scope contains no user",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "access_key_max_age_days": 90.0,
+        "evidence_source": "offline_iam_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [],
+        "errors": [],
+        "scope_description": "Synthetic named IAM scope. Not a live account."
+      }
+    },
+    {
+      "case_id": "EXP-IAM-Q",
+      "title": "Configured threshold of 30 days, with an active key one second older than 30 days",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "access_key_max_age_days": 30.0,
+        "evidence_source": "offline_iam_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "fixture-threshold-30",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [
+              {
+                "serial_number": "synthetic-mfa-device"
+              }
+            ],
+            "mfa_error": null,
+            "access_keys": [
+              {
+                "access_key_id": "synthetic-key-over-30",
+                "status": "Active",
+                "create_date": "2026-05-01T23:59:59+00:00",
+                "last_used": null
+              }
+            ],
+            "access_keys_error": null,
+            "policies": [
+              {
+                "policy_name": "read-one-object",
+                "policy_arn": null,
+                "source": "user_inline",
+                "group_name": null,
+                "document": {
+                  "Version": "2012-10-17",
+                  "Statement": [
+                    {
+                      "Effect": "Allow",
+                      "Action": "s3:GetObject",
+                      "Resource": "arn:aws:s3:::synthetic-bucket/object"
+                    }
+                  ]
+                },
+                "document_error": null
+              }
+            ],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named IAM scope. Not a live account."
+      }
+    },
+    {
+      "case_id": "EXP-IAM-R",
+      "title": "MFA configuration was not collected for a console user, and an active key has no create date",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "access_key_max_age_days": 90.0,
+        "evidence_source": "offline_iam_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "fixture-partial",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": null,
+            "mfa_error": null,
+            "access_keys": [
+              {
+                "access_key_id": "synthetic-key-undated",
+                "status": "Active",
+                "create_date": null,
+                "last_used": null
+              }
+            ],
+            "access_keys_error": null,
+            "policies": [
+              {
+                "policy_name": "read-one-object",
+                "policy_arn": null,
+                "source": "user_inline",
+                "group_name": null,
+                "document": {
+                  "Version": "2012-10-17",
+                  "Statement": [
+                    {
+                      "Effect": "Allow",
+                      "Action": "s3:GetObject",
+                      "Resource": "arn:aws:s3:::synthetic-bucket/object"
+                    }
+                  ]
+                },
+                "document_error": null
+              }
+            ],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named IAM scope. Not a live account."
+      }
+    },
+    {
+      "case_id": "EXP-IAM-S",
+      "title": "ListMFADevices returns AccessDenied after a login profile was confirmed",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "access_key_max_age_days": 90.0,
+        "evidence_source": "offline_iam_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "fixture-mfa-denied",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": null,
+            "mfa_error": {
+              "code": "AccessDenied",
+              "class": "access_denied",
+              "operation": "ListMFADevices",
+              "message": "synthetic access denied",
+              "resource": "synthetic"
+            },
+            "access_keys": [
+              {
+                "access_key_id": "synthetic-key-recent",
+                "status": "Active",
+                "create_date": "2026-05-02T00:00:00+00:00",
+                "last_used": null
+              }
+            ],
+            "access_keys_error": null,
+            "policies": [
+              {
+                "policy_name": "read-one-object",
+                "policy_arn": null,
+                "source": "user_inline",
+                "group_name": null,
+                "document": {
+                  "Version": "2012-10-17",
+                  "Statement": [
+                    {
+                      "Effect": "Allow",
+                      "Action": "s3:GetObject",
+                      "Resource": "arn:aws:s3:::synthetic-bucket/object"
+                    }
+                  ]
+                },
+                "document_error": null
+              }
+            ],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named IAM scope. Not a live account."
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Redacted transcript of the IAM user summary screenshot.
+The original image is unchanged under evidence/IAM/ and is not copied here because it shows an account identifier and an access-key identifier.
+
+User: dissertation-scanner
+Console access: Disabled
+Console password: Not enabled
+Last console sign-in: not shown
+User created: 2026-12-04T23:54:00Z
+Access key count shown: 1
+Access key status shown: Active
+The relative phrases "Used today" and "5 days old" are not an observation clock.

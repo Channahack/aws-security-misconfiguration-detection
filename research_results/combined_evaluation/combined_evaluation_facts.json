@@ -1,0 +1,63 @@
+{
+  "aws_calls_made_by_this_script": 0,
+  "models_retrained": false,
+  "historical_files_modified": false,
+  "dashboard_modified": false,
+  "approval_flags_false": [
+    {
+      "scope": "s3_experiment_scope.json",
+      "flag": "operator_approved",
+      "value": "false"
+    },
+    {
+      "scope": "vpc_experiment_scope.json",
+      "flag": "operator_approved",
+      "value": "false"
+    },
+    {
+      "scope": "ec2_experiment_scope.json",
+      "flag": "operator_approved",
+      "value": "false"
+    },
+    {
+      "scope": "ec2_experiment_scope.json",
+      "flag": "live_execution_authorised",
+      "value": "false"
+    },
+    {
+      "scope": "cloudtrail_experiment_scope.json",
+      "flag": "operator_approved",
+      "value": "false"
+    },
+    {
+      "scope": "cloudtrail_experiment_scope.json",
+      "flag": "live_execution_authorised",
+      "value": "false"
+    },
+    {
+      "scope": "proposed_live_scope.json",
+      "flag": "operator_approved",
+      "value": "false"
+    },
+    {
+      "scope": "timing_benchmark_scope.json",
+      "flag": "operator_approved",
+      "value": "false"
+    }
+  ],
+  "pooled_aws_accuracy": null,
+  "selected_model": "Random Forest",
+  "selection_basis": "training cross-validation F1",
+  "highest_held_out_f1_model": "Gradient Boosting",
+  "dataset_rows": 1000,
+  "training_rows": 800,
+  "held_out_rows": 200,
+  "held_out_compliant": 140,
+  "held_out_misconfigured": 60,
+  "iam_publication_hash_mismatches": 16,
+  "organisation_manifest_mismatches": 0,
+  "protected_rows_matched": 779,
+  "regression_test_functions_collected_by_source_scan": 210,
+  "regression_tests_are_detection_accuracy": false,
+  "ethics_file_located": false
+}

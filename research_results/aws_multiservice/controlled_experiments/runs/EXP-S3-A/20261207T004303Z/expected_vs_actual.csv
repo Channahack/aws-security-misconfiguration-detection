@@ -1,0 +1,4 @@
+experiment_id,rule_id,expected_status,actual_status,versioning_expected,versioning_observed,match,classification,exclusion_reason
+EXP-S3-A,S3-001,PASS,PASS,Disabled,Disabled,yes,TN,
+EXP-S3-A,S3-002,PASS,PASS,Disabled,Disabled,yes,TN,
+EXP-S3-A,S3-003,FAIL,FAIL,Disabled,Disabled,yes,TP,

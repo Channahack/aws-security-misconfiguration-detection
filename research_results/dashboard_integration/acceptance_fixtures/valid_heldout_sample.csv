@@ -1,0 +1,4 @@
+profile_id,entity_name,entity_type,environment,num_statements,num_allow,num_deny,has_wildcard_action,has_wildcard_resource,has_full_admin,has_public_principal,has_passrole_wildcard,priv_esc_action_count,has_mfa_condition,has_ip_condition,has_encryption_condition,num_conditions,uses_notaction,total_action_count,cross_account_trust,mfa_enabled,access_key_age_days,is_prod,vulnerabilities,label,partition
+2d4c44b5-a152-41de-971d-e968dacfd3e0,ml-prod-role-5230,role,prod,1,1,0,0,0,0,0,0,0,0,1,0,1,0,3,0,0,276,1,,0,held_out_test
+570da35e-9912-48da-b86d-96f57115f219,billing-staging-user-9374,user,staging,3,2,1,1,1,0,0,0,0,0,0,0,1,0,5,0,1,284,0,,0,held_out_test
+567b42bd-4c3b-4101-81c6-1a279def0caf,billing-dev-role-7839,role,dev,4,4,0,0,1,0,0,1,2,0,0,0,0,0,6,1,1,82,0,cross_account_no_externalid|passrole_wildcard|wildcard_resource,1,held_out_test

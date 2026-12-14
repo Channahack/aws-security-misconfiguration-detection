@@ -1,0 +1,14 @@
+scope,metric,value,numerator,denominator,definition,positive_class,negative_class,sample_note
+pooled,true_positives,2,2,1,Scanner FAIL and ground truth FAIL,FAIL,PASS,Nine repeated assessments of one bucket across three versioning states. Not nine independent resources.
+pooled,true_negatives,7,7,1,Scanner PASS and ground truth PASS,FAIL,PASS,Nine repeated assessments of one bucket across three versioning states. Not nine independent resources.
+pooled,false_positives,0,0,1,Scanner FAIL and ground truth PASS,FAIL,PASS,Nine repeated assessments of one bucket across three versioning states. Not nine independent resources.
+pooled,false_negatives,0,0,1,Scanner PASS and ground truth FAIL,FAIL,PASS,Nine repeated assessments of one bucket across three versioning states. Not nine independent resources.
+pooled,accuracy,1.000,9,9,(TP + TN) / all comparable assessments,FAIL,PASS,Nine repeated assessments of one bucket across three versioning states. Not nine independent resources.
+pooled,precision,1.000,2,2,TP / (TP + FP). Undefined when no positive prediction was made.,FAIL,PASS,Nine repeated assessments of one bucket across three versioning states. Not nine independent resources.
+pooled,recall,1.000,2,2,TP / (TP + FN). Undefined when the ground truth has no positive case.,FAIL,PASS,Nine repeated assessments of one bucket across three versioning states. Not nine independent resources.
+pooled,f1_score,1.000,,,Harmonic mean of precision and recall. Undefined when either rate is undefined or both are zero.,FAIL,PASS,Nine repeated assessments of one bucket across three versioning states. Not nine independent resources.
+pooled,specificity,1.000,7,7,TN / (TN + FP).,FAIL,PASS,Nine repeated assessments of one bucket across three versioning states. Not nine independent resources.
+pooled,false_positive_rate,0.000,0,7,FP / (FP + TN).,FAIL,PASS,Nine repeated assessments of one bucket across three versioning states. Not nine independent resources.
+pooled,false_negative_rate,0.000,0,2,FN / (FN + TP). Undefined when the ground truth has no positive case.,FAIL,PASS,Nine repeated assessments of one bucket across three versioning states. Not nine independent resources.
+pooled,assessment_coverage,1.000,9,9,Comparable repeated assessments divided by the nine pre-registered assessments of one bucket.,FAIL,PASS,Nine repeated assessments of one bucket across three versioning states. Not nine independent resources.
+pooled,agreement,1.000,9,9,Assessments whose expected and actual labels match.,FAIL,PASS,Nine repeated assessments of one bucket across three versioning states. Not nine independent resources.

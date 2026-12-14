@@ -1,0 +1,13 @@
+{
+  "region": "eu-west-2",
+  "scanner_user": "dissertation-scanner",
+  "operator_approved": false,
+  "live_execution_authorised": false,
+  "authorised_live_identity": "dissertation-scanner",
+  "offline_only_rules_for_cells_that_require_new_resources": [
+    "IAM-001",
+    "IAM-002",
+    "IAM-003"
+  ],
+  "notes": "This file does not authorise a live IAM read. Approval flags stay false. The only identity that may be read later is the existing dissertation-scanner user. No login profile, MFA device, access key, or policy may be created or changed for the experiment. FAIL and boundary cells that are not already present on that user stay offline. The machine-learning dataset is not an input."
+}

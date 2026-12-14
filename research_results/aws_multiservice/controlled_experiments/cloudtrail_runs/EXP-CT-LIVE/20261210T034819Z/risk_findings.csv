@@ -1,0 +1,3 @@
+case_id,rule_id,resource_id,finding_class,priority_score,priority_band,exposure
+EXP-CT-LIVE,CT-001,account,control_gap,31,Medium,none
+EXP-CT-LIVE,CT-002,account,control_gap,21,Low,none

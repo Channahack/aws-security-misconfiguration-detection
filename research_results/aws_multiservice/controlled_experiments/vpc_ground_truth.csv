@@ -1,0 +1,16 @@
+experiment_id,observation_status,inbound_state,rule_id,expected_outcome,expected_finding_class,expected_priority_score,expected_priority_band,configuration_source,local_screenshot,note
+EXP-VPC-A,observed,none,VPC-001,PASS,,,not_scored,console_screenshot_details_count,research_results/aws_multiservice/evidence/VPC/EXP_VPC_A_01_Baseline_Created.png,Details panel shows inbound rules count 0. The inbound rule table is not the selected tab.
+EXP-VPC-A,observed,none,VPC-002,PASS,,,not_scored,console_screenshot_details_count,research_results/aws_multiservice/evidence/VPC/EXP_VPC_A_01_Baseline_Created.png,No inbound rule is shown by the count of 0. RDP was not separately tested.
+EXP-VPC-A,observed,none,VPC-003,PASS,,,not_scored,console_screenshot_details_count,research_results/aws_multiservice/evidence/VPC/EXP_VPC_A_01_Baseline_Created.png,No all-traffic rule is shown by the inbound count of 0. Outbound count is also 0.
+EXP-VPC-B,planned,ssh_world,VPC-001,FAIL,misconfiguration,73,High,offline_configuration_fixture,,Offline fixture: TCP 22 from a world CIDR. Do not install it on the live group. Expected score is the unchanged formula.
+EXP-VPC-B,planned,ssh_world,VPC-002,PASS,,,not_scored,offline_configuration_fixture,,Offline fixture. TCP 22 does not include port 3389 under the audited rule.
+EXP-VPC-B,planned,ssh_world,VPC-003,PASS,,,not_scored,offline_configuration_fixture,,Offline fixture. A single SSH port is not all ports under the audited rule.
+EXP-VPC-C,planned,rdp_world,VPC-001,PASS,,,not_scored,offline_configuration_fixture,,Offline fixture. TCP 3389 does not include port 22 under the audited rule.
+EXP-VPC-C,planned,rdp_world,VPC-002,FAIL,misconfiguration,73,High,offline_configuration_fixture,,Offline fixture: TCP 3389 from a world CIDR. Do not install it on the live group.
+EXP-VPC-C,planned,rdp_world,VPC-003,PASS,,,not_scored,offline_configuration_fixture,,Offline fixture. A single RDP port is not all ports under the audited rule.
+EXP-VPC-D,planned,all_traffic_world,VPC-001,FAIL,misconfiguration,73,High,offline_configuration_fixture,,Offline fixture: protocol -1 from a world CIDR. The audited SSH rule matches protocol -1.
+EXP-VPC-D,planned,all_traffic_world,VPC-002,FAIL,misconfiguration,73,High,offline_configuration_fixture,,Offline fixture: protocol -1. The audited RDP rule matches protocol -1.
+EXP-VPC-D,planned,all_traffic_world,VPC-003,FAIL,misconfiguration,83,Critical,offline_configuration_fixture,,Offline fixture: protocol -1. Expected score 83 is Critical on the unchanged multi-service scale.
+EXP-VPC-E,planned,none,VPC-001,PASS,,,not_scored,offline_configuration_fixture,,Offline repeat of the zero-inbound fixture. The live group is already closed, so no restoration change is required.
+EXP-VPC-E,planned,none,VPC-002,PASS,,,not_scored,offline_configuration_fixture,,Offline repeat of the zero-inbound fixture.
+EXP-VPC-E,planned,none,VPC-003,PASS,,,not_scored,offline_configuration_fixture,,Offline repeat of the zero-inbound fixture. Outbound rules stay at zero.

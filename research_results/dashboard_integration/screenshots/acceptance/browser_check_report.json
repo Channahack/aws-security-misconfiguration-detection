@@ -1,0 +1,82 @@
+{
+  "pages": {
+    "/": {
+      "traceback": false,
+      "research_mode": true
+    },
+    "/service-assessment": {
+      "traceback": false,
+      "research_mode": true
+    },
+    "/rule-catalogue": {
+      "traceback": false,
+      "research_mode": true
+    },
+    "/experimental-findings": {
+      "traceback": false,
+      "research_mode": true
+    },
+    "/risk-heuristics": {
+      "traceback": false,
+      "research_mode": true
+    },
+    "/combined-evaluation": {
+      "traceback": false,
+      "research_mode": true
+    },
+    "/detection-time": {
+      "traceback": false,
+      "research_mode": true
+    },
+    "/iam-overview": {
+      "traceback": false,
+      "research_mode": true
+    },
+    "/model-evaluation": {
+      "traceback": false,
+      "research_mode": true
+    },
+    "/model-comparison": {
+      "traceback": false,
+      "research_mode": true
+    },
+    "/iam-scanner": {
+      "traceback": false,
+      "research_mode": true
+    },
+    "/iam-risk": {
+      "traceback": false,
+      "research_mode": true
+    },
+    "/policy-explorer": {
+      "traceback": false,
+      "research_mode": true
+    },
+    "/explainable-ai": {
+      "traceback": false,
+      "research_mode": true
+    },
+    "/methodology": {
+      "traceback": false,
+      "research_mode": true
+    },
+    "/objective-traceability": {
+      "traceback": false,
+      "research_mode": true
+    }
+  },
+  "upload": {
+    "valid": {
+      "rows": true,
+      "misconfigured_profile": true,
+      "compliant_profile": true,
+      "score": true
+    },
+    "missing_column": true,
+    "invalid": true
+  },
+  "download": {
+    "path": "E:\\desertation'\\research_results\\dashboard_integration\\screenshots\\acceptance\\filtered_experimental_findings.csv",
+    "name": "filtered_experimental_findings.csv"
+  }
+}

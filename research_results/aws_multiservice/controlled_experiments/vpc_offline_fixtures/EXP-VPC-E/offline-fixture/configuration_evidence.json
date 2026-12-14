@@ -1,0 +1,14 @@
+{
+  "evidence_label": "OFFLINE VPC FIXTURE EVIDENCE. Not a live AWS read. Not S3 experiment evidence. Not the preserved EXP-VPC-A baseline.",
+  "configuration_source": "offline_configuration_fixture",
+  "installed_on_aws": false,
+  "security_group_id": "sg-02abcab7b91af7dd5",
+  "security_group_name": "dissertation-vpc-security-lab",
+  "vpc_id": "vpc-07a1eb52264a86536",
+  "region": "eu-west-2",
+  "inbound_state_observed": "none",
+  "inbound_rule_count": 0,
+  "inbound_rules": [],
+  "outbound_rule_count": 0,
+  "identifier_note": "The group id is the identifier the rules would assess. The fixture was not read from that group and was not installed on it."
+}

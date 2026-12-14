@@ -1,0 +1,58 @@
+...............................F..F............F................F..FF... [ 26%]
+...................F..................F....F.....F......F............... [ 53%]
+...............F.........................................F.............. [ 80%]
+........................................F.F...........                   [100%]
+================================== FAILURES ===================================
+E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\evidence\\CloudTrail\\EXP_CT_LIVE_01_Trail_Inventory.png'
+C:\Users\basav\AppData\Local\Programs\Python\Python312\Lib\pathlib.py:1013: FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\evidence\\CloudTrail\\EXP_CT_LIVE_01_Trail_Inventory.png'
+E   AssertionError: assert False
+     +  where False = is_file()
+     +    where is_file = WindowsPath('C:/Users/basav/AppData/Local/Temp/dissertation_final_nw_bfbx9/evidence/CloudTrail/EXP_CT_LIVE_01_Trail_Inventory.png').is_file
+C:\Users\basav\AppData\Local\Temp\dissertation_final_nw_bfbx9\tests\aws_security\test_cloudtrail_experiment.py:213: AssertionError: assert False
+E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\backups\\pre_aws_multiservice_20261206\\protected_hashes_before.csv'
+C:\Users\basav\AppData\Local\Programs\Python\Python312\Lib\pathlib.py:1013: FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\backups\\pre_aws_multiservice_20261206\\protected_hashes_before.csv'
+E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\backups\\iam_rule_preparation_20261210T054301Z\\pre_experiment_sha256.csv'
+C:\Users\basav\AppData\Local\Programs\Python\Python312\Lib\pathlib.py:1013: FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\backups\\iam_rule_preparation_20261210T054301Z\\pre_experiment_sha256.csv'
+E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\backups\\iam_rule_preparation_20261210T054301Z\\pre_experiment_sha256.csv'
+C:\Users\basav\AppData\Local\Programs\Python\Python312\Lib\pathlib.py:1013: FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\backups\\iam_rule_preparation_20261210T054301Z\\pre_experiment_sha256.csv'
+E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\supervisor_package\\dashboard.zip'
+C:\Users\basav\AppData\Local\Programs\Python\Python312\Lib\pathlib.py:1013: FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\supervisor_package\\dashboard.zip'
+E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\backups\\pre_aws_multiservice_20261206\\protected_hashes_before.csv'
+C:\Users\basav\AppData\Local\Programs\Python\Python312\Lib\pathlib.py:1013: FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\backups\\pre_aws_multiservice_20261206\\protected_hashes_before.csv'
+E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\.ipynb_checkpoints\\01_IAM_Data_Exploration-checkpoint.ipynb'
+C:\Users\basav\AppData\Local\Programs\Python\Python312\Lib\pathlib.py:1013: FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\.ipynb_checkpoints\\01_IAM_Data_Exploration-checkpoint.ipynb'
+E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\backups\\iam_rule_preparation_20261210T054301Z\\pre_experiment_sha256.csv'
+C:\Users\basav\AppData\Local\Programs\Python\Python312\Lib\pathlib.py:1013: FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\backups\\iam_rule_preparation_20261210T054301Z\\pre_experiment_sha256.csv'
+E   AssertionError: assert '4d2e65acc19f...043811815d357' == 'a81e5468cc0a...6d8f0bf14e0a8'
+      
+      - a81e5468cc0a87a743b08d86b63964b05c6f0b3686428e018726d8f0bf14e0a8
+      + 4d2e65acc19f4647f897d7436eb7642ec3859aaaa284c42e44a043811815d357
+C:\Users\basav\AppData\Local\Temp\dissertation_final_nw_bfbx9\tests\aws_security\test_iam_live_runner.py:70: AssertionError: assert '4d2e65acc19f...043811815d357' == 'a81e5468cc0a...6d8f0bf14e0a8'
+E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\backups\\iam_rule_preparation_20261210T054301Z\\pre_experiment_sha256.csv'
+C:\Users\basav\AppData\Local\Programs\Python\Python312\Lib\pathlib.py:1013: FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\backups\\iam_rule_preparation_20261210T054301Z\\pre_experiment_sha256.csv'
+E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\backups\\pre_aws_multiservice_20261206\\protected_hashes_before.csv'
+C:\Users\basav\AppData\Local\Programs\Python\Python312\Lib\pathlib.py:1013: FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\backups\\pre_aws_multiservice_20261206\\protected_hashes_before.csv'
+E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\backups\\pre_aws_multiservice_20261206\\protected_hashes_before.csv'
+C:\Users\basav\AppData\Local\Programs\Python\Python312\Lib\pathlib.py:1013: FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\backups\\pre_aws_multiservice_20261206\\protected_hashes_before.csv'
+E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\backups\\pre_aws_multiservice_20261206\\protected_hashes_before.csv'
+C:\Users\basav\AppData\Local\Programs\Python\Python312\Lib\pathlib.py:1013: FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\backups\\pre_aws_multiservice_20261206\\protected_hashes_before.csv'
+E   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\backups\\dashboard_before_multiservice_20261210T041500Z\\pre_integration_sha256.csv'
+C:\Users\basav\AppData\Local\Programs\Python\Python312\Lib\pathlib.py:1013: FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\basav\\AppData\\Local\\Temp\\dissertation_final_nw_bfbx9\\backups\\dashboard_before_multiservice_20261210T041500Z\\pre_integration_sha256.csv'
+=========================== short test summary info ===========================
+FAILED tests/aws_security/test_cloudtrail_account_inventory.py::test_manual_cli_registration_rejects_partial_pagination_and_detector_labels
+FAILED tests/aws_security/test_cloudtrail_experiment.py::test_checked_in_scope_and_ground_truth_stay_closed
+FAILED tests/aws_security/test_cloudtrail_experiment.py::test_protected_manifests_still_match_after_cloudtrail_preparation
+FAILED tests/aws_security/test_combined_evaluation_v2.py::test_source_integrity_and_historical_packages
+FAILED tests/aws_security/test_combined_evaluation_v2.py::test_outputs_figures_and_second_run_are_reproducible
+FAILED tests/aws_security/test_combined_evaluation_v2.py::test_protected_dashboard_and_supervisor_package_remain_unchanged
+FAILED tests/aws_security/test_ec2_experiment.py::test_protected_research_and_completed_vpc_evaluation_hashes_match
+FAILED tests/aws_security/test_ec2_experiment.py::test_ec2_completed_evaluation_preserves_evidence_and_stays_closed
+FAILED tests/aws_security/test_iam_experiment.py::test_pre_experiment_hashes_still_match
+FAILED tests/aws_security/test_iam_live_runner.py::test_original_evidence_hashes_are_unchanged
+FAILED tests/aws_security/test_iam_live_runner.py::test_protected_manifests_still_match
+FAILED tests/aws_security/test_rule_engine.py::test_protected_research_hashes_are_unchanged
+FAILED tests/aws_security/test_vpc_experiment.py::test_original_research_and_completed_s3_outputs_are_unchanged
+FAILED tests/test_research_dashboard.py::test_only_the_dashboard_interface_files_differ_from_the_locked_manifests
+FAILED tests/test_research_dashboard.py::test_archived_pre_integration_copies_match_their_original_hashes
+15 failed, 255 passed in 11.77s
+

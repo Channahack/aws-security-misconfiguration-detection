@@ -1,0 +1,435 @@
+{
+  "evidence_label": "ACTUAL LIVE AWS VALIDATION EVIDENCE",
+  "scanner_evidence_label": "LIVE READ-ONLY VALIDATION. Account identifiers are redacted.",
+  "source_file": "research_results/aws_multiservice/live_validation_evidence.json",
+  "archive_file": "research_results/aws_multiservice/archive/live_validation_evidence_20261207T000304Z.json",
+  "sha256": "6aae0110854639f6726297a50c5fd7b03fcd45f1f3e407acd19970047330bd5a",
+  "bytes": 4820,
+  "archived_at_utc": "20261207T000304Z",
+  "region": "eu-west-2",
+  "identity_status": "authenticated",
+  "scanner_user": "dissertation-scanner",
+  "account_matched": true,
+  "executed": true,
+  "end_to_end_execution_time_ms": null,
+  "detection_accuracy": null,
+  "api_calls": {
+    "total": 16,
+    "successful": 15,
+    "expected_not_found": 1,
+    "unexpected_errors": 0,
+    "permission_errors": 0,
+    "duration_ms": {
+      "minimum": "72.361",
+      "maximum": "634.693",
+      "mean": "222.45175",
+      "median": "145.5985",
+      "sum": "3559.228",
+      "median_lower": "145.504",
+      "median_upper": "145.693",
+      "unit": "milliseconds",
+      "rounding_note": "Values are the scanner's recorded elapsed_ms figures, already rounded to 3 decimal places. Mean and median are exact ratios of those recorded figures."
+    }
+  },
+  "inventory_wrappers_ms": {
+    "s3_list_buckets_api_ms": "285.777",
+    "s3_inventory_wrapper_ms": "285.794",
+    "s3_wrapper_minus_api_ms": "0.017",
+    "ec2_describe_instances_api_ms": "343.576",
+    "ec2_inventory_wrapper_ms": "343.591",
+    "ec2_wrapper_minus_api_ms": "0.015",
+    "note": "The inventory timers wrap the same successful list calls. They are not additional API calls and they are not end-to-end scanner time."
+  },
+  "rule_outcome_counts": {
+    "PASS": 5,
+    "FAIL": 2,
+    "NOT_APPLICABLE": 2,
+    "NOT_EVALUATED": 6,
+    "UNKNOWN": 0,
+    "ERROR": 0
+  },
+  "applicable_rules": [
+    "IAM-002",
+    "IAM-003",
+    "VPC-001",
+    "VPC-002",
+    "VPC-003",
+    "CT-001",
+    "CT-002"
+  ],
+  "not_applicable_rules": [
+    "IAM-001",
+    "CT-003"
+  ],
+  "not_evaluated_absent_resources": [
+    "S3-001",
+    "S3-002",
+    "S3-003",
+    "EC2-001",
+    "EC2-002",
+    "EC2-003"
+  ],
+  "rules": [
+    {
+      "rule_id": "IAM-001",
+      "service": "IAM",
+      "resource_type": "AWS::IAM::User",
+      "evaluation_state": "evaluated",
+      "assessment_status": "NOT_APPLICABLE",
+      "finding_class": "none",
+      "resource": "dissertation-scanner",
+      "outcome_category": "NOT_APPLICABLE",
+      "applicability": "not_applicable",
+      "analysis_note": "Scanner finding recorded in the live evidence."
+    },
+    {
+      "rule_id": "IAM-002",
+      "service": "IAM",
+      "resource_type": "AWS::IAM::User",
+      "evaluation_state": "evaluated",
+      "assessment_status": "PASS",
+      "finding_class": "none",
+      "resource": "dissertation-scanner",
+      "outcome_category": "PASS",
+      "applicability": "applicable",
+      "analysis_note": "Scanner finding recorded in the live evidence."
+    },
+    {
+      "rule_id": "IAM-003",
+      "service": "IAM",
+      "resource_type": "AWS::IAM::AccessKey",
+      "evaluation_state": "evaluated",
+      "assessment_status": "PASS",
+      "finding_class": "none",
+      "resource": "access-key",
+      "outcome_category": "PASS",
+      "applicability": "applicable",
+      "analysis_note": "Scanner finding recorded in the live evidence."
+    },
+    {
+      "rule_id": "S3-001",
+      "service": "S3",
+      "resource_type": "AWS::S3::Bucket",
+      "evaluation_state": "not_evaluated_absent_resources",
+      "assessment_status": "",
+      "finding_class": "",
+      "resource": "",
+      "outcome_category": "NOT_EVALUATED",
+      "applicability": "not_evaluated",
+      "analysis_note": "S3 ListBuckets succeeded and the bucket count was 0. Bucket configuration rules were not run. NOT_EVALUATED is an analysis label, not a scanner assessment status."
+    },
+    {
+      "rule_id": "S3-002",
+      "service": "S3",
+      "resource_type": "AWS::S3::Bucket",
+      "evaluation_state": "not_evaluated_absent_resources",
+      "assessment_status": "",
+      "finding_class": "",
+      "resource": "",
+      "outcome_category": "NOT_EVALUATED",
+      "applicability": "not_evaluated",
+      "analysis_note": "S3 ListBuckets succeeded and the bucket count was 0. Bucket configuration rules were not run. NOT_EVALUATED is an analysis label, not a scanner assessment status."
+    },
+    {
+      "rule_id": "S3-003",
+      "service": "S3",
+      "resource_type": "AWS::S3::Bucket",
+      "evaluation_state": "not_evaluated_absent_resources",
+      "assessment_status": "",
+      "finding_class": "",
+      "resource": "",
+      "outcome_category": "NOT_EVALUATED",
+      "applicability": "not_evaluated",
+      "analysis_note": "S3 ListBuckets succeeded and the bucket count was 0. Bucket configuration rules were not run. NOT_EVALUATED is an analysis label, not a scanner assessment status."
+    },
+    {
+      "rule_id": "EC2-001",
+      "service": "EC2",
+      "resource_type": "AWS::EC2::Instance",
+      "evaluation_state": "not_evaluated_absent_resources",
+      "assessment_status": "",
+      "finding_class": "",
+      "resource": "",
+      "outcome_category": "NOT_EVALUATED",
+      "applicability": "not_evaluated",
+      "analysis_note": "EC2 DescribeInstances in eu-west-2 succeeded and the instance count was 0. Instance rules were not run. NOT_EVALUATED is an analysis label, not a scanner assessment status."
+    },
+    {
+      "rule_id": "EC2-002",
+      "service": "EC2",
+      "resource_type": "AWS::EC2::Volume",
+      "evaluation_state": "not_evaluated_absent_resources",
+      "assessment_status": "",
+      "finding_class": "",
+      "resource": "",
+      "outcome_category": "NOT_EVALUATED",
+      "applicability": "not_evaluated",
+      "analysis_note": "EC2 DescribeInstances in eu-west-2 succeeded and the instance count was 0. Instance rules were not run. NOT_EVALUATED is an analysis label, not a scanner assessment status."
+    },
+    {
+      "rule_id": "EC2-003",
+      "service": "EC2",
+      "resource_type": "AWS::EC2::Instance",
+      "evaluation_state": "not_evaluated_absent_resources",
+      "assessment_status": "",
+      "finding_class": "",
+      "resource": "",
+      "outcome_category": "NOT_EVALUATED",
+      "applicability": "not_evaluated",
+      "analysis_note": "EC2 DescribeInstances in eu-west-2 succeeded and the instance count was 0. Instance rules were not run. NOT_EVALUATED is an analysis label, not a scanner assessment status."
+    },
+    {
+      "rule_id": "VPC-001",
+      "service": "VPC",
+      "resource_type": "AWS::EC2::SecurityGroup",
+      "evaluation_state": "evaluated",
+      "assessment_status": "PASS",
+      "finding_class": "none",
+      "resource": "default-security-group",
+      "outcome_category": "PASS",
+      "applicability": "applicable",
+      "analysis_note": "Scanner finding recorded in the live evidence."
+    },
+    {
+      "rule_id": "VPC-002",
+      "service": "VPC",
+      "resource_type": "AWS::EC2::SecurityGroup",
+      "evaluation_state": "evaluated",
+      "assessment_status": "PASS",
+      "finding_class": "none",
+      "resource": "default-security-group",
+      "outcome_category": "PASS",
+      "applicability": "applicable",
+      "analysis_note": "Scanner finding recorded in the live evidence."
+    },
+    {
+      "rule_id": "VPC-003",
+      "service": "VPC",
+      "resource_type": "AWS::EC2::SecurityGroup",
+      "evaluation_state": "evaluated",
+      "assessment_status": "PASS",
+      "finding_class": "none",
+      "resource": "default-security-group",
+      "outcome_category": "PASS",
+      "applicability": "applicable",
+      "analysis_note": "Scanner finding recorded in the live evidence."
+    },
+    {
+      "rule_id": "CT-001",
+      "service": "CloudTrail",
+      "resource_type": "AWS::CloudTrail::Trail",
+      "evaluation_state": "evaluated",
+      "assessment_status": "FAIL",
+      "finding_class": "control_gap",
+      "resource": "account",
+      "outcome_category": "FAIL",
+      "applicability": "applicable",
+      "analysis_note": "Scanner finding recorded in the live evidence."
+    },
+    {
+      "rule_id": "CT-002",
+      "service": "CloudTrail",
+      "resource_type": "AWS::CloudTrail::Trail",
+      "evaluation_state": "evaluated",
+      "assessment_status": "FAIL",
+      "finding_class": "control_gap",
+      "resource": "account",
+      "outcome_category": "FAIL",
+      "applicability": "applicable",
+      "analysis_note": "Scanner finding recorded in the live evidence."
+    },
+    {
+      "rule_id": "CT-003",
+      "service": "CloudTrail",
+      "resource_type": "AWS::CloudTrail::Trail",
+      "evaluation_state": "evaluated",
+      "assessment_status": "NOT_APPLICABLE",
+      "finding_class": "none",
+      "resource": "account",
+      "outcome_category": "NOT_APPLICABLE",
+      "applicability": "not_applicable",
+      "analysis_note": "Scanner finding recorded in the live evidence."
+    }
+  ],
+  "api_call_rows": [
+    {
+      "call_index": 1,
+      "operation": "get_caller_identity",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": "342.565"
+    },
+    {
+      "call_index": 2,
+      "operation": "get_user",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": "634.693"
+    },
+    {
+      "call_index": 3,
+      "operation": "get_login_profile",
+      "outcome": "error",
+      "error_class": "not_found",
+      "elapsed_ms": "149.143"
+    },
+    {
+      "call_index": 4,
+      "operation": "list_mfa_devices",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": "136.865"
+    },
+    {
+      "call_index": 5,
+      "operation": "list_access_keys",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": "142.166"
+    },
+    {
+      "call_index": 6,
+      "operation": "list_attached_user_policies",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": "136.93"
+    },
+    {
+      "call_index": 7,
+      "operation": "get_policy",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": "145.693"
+    },
+    {
+      "call_index": 8,
+      "operation": "get_policy_version",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": "139.714"
+    },
+    {
+      "call_index": 9,
+      "operation": "list_user_policies",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": "145.504"
+    },
+    {
+      "call_index": 10,
+      "operation": "list_groups_for_user",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": "129.104"
+    },
+    {
+      "call_index": 11,
+      "operation": "list_buckets",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": "285.777"
+    },
+    {
+      "call_index": 12,
+      "operation": "describe_instances",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": "343.576"
+    },
+    {
+      "call_index": 13,
+      "operation": "describe_security_groups",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": "310.777"
+    },
+    {
+      "call_index": 14,
+      "operation": "describe_security_groups",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": "72.361"
+    },
+    {
+      "call_index": 15,
+      "operation": "describe_vpcs",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": "91.775"
+    },
+    {
+      "call_index": 16,
+      "operation": "describe_trails",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": "352.585"
+    }
+  ],
+  "services": [
+    {
+      "service": "IAM",
+      "catalogue_rules": 3,
+      "evaluated_rules": 3,
+      "applicable_rules": 2,
+      "not_applicable_rules": 1,
+      "not_evaluated_absent_resources": 0,
+      "pass_count": 2,
+      "fail_count": 0,
+      "unknown_count": 0,
+      "error_count": 0,
+      "inspection": "Named user dissertation-scanner was collected."
+    },
+    {
+      "service": "S3",
+      "catalogue_rules": 3,
+      "evaluated_rules": 0,
+      "applicable_rules": 0,
+      "not_applicable_rules": 0,
+      "not_evaluated_absent_resources": 3,
+      "pass_count": 0,
+      "fail_count": 0,
+      "unknown_count": 0,
+      "error_count": 0,
+      "inspection": "ListBuckets count only. Inventory empty, count 0. Configuration rules were not run."
+    },
+    {
+      "service": "EC2",
+      "catalogue_rules": 3,
+      "evaluated_rules": 0,
+      "applicable_rules": 0,
+      "not_applicable_rules": 0,
+      "not_evaluated_absent_resources": 3,
+      "pass_count": 0,
+      "fail_count": 0,
+      "unknown_count": 0,
+      "error_count": 0,
+      "inspection": "DescribeInstances count in eu-west-2 only. Inventory empty, count 0. Instance rules were not run."
+    },
+    {
+      "service": "VPC",
+      "catalogue_rules": 3,
+      "evaluated_rules": 3,
+      "applicable_rules": 3,
+      "not_applicable_rules": 0,
+      "not_evaluated_absent_resources": 0,
+      "pass_count": 3,
+      "fail_count": 0,
+      "unknown_count": 0,
+      "error_count": 0,
+      "inspection": "Default security group inspected. default_group_count=1."
+    },
+    {
+      "service": "CloudTrail",
+      "catalogue_rules": 3,
+      "evaluated_rules": 3,
+      "applicable_rules": 2,
+      "not_applicable_rules": 1,
+      "not_evaluated_absent_resources": 0,
+      "pass_count": 0,
+      "fail_count": 2,
+      "unknown_count": 0,
+      "error_count": 0,
+      "inspection": "Account trail list inspected. trail_count=0. status_skipped_count=0."
+    }
+  ]
+}

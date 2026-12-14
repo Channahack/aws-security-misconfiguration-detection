@@ -221,3 +221,41 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Academic documents
+/dissertation_report/
+/7005SCN_CW1 proposal one.docx
+
+# Historical development reports
+/SOC_UI_REDESIGN_REPORT.md
+/UI_UX_UPGRADE_REPORT.md
+/SUPERVISOR_READINESS_AUDIT.md
+
+# AWS credentials and sensitive configuration
+.aws/
+.env
+.env.*
+!.env.example
+credentials
+credentials.json
+secrets.toml
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Backups and archives
+backups/
+supervisor_package/
+*.zip
+*.rar
+*.7z
+
+# Temporary files
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/

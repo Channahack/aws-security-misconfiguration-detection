@@ -1,0 +1,7 @@
+call_index,service,operation,outcome,error_class,elapsed_ms
+1,sts,get_caller_identity,success,,391.513
+2,ec2,describe_instances,success,,440.323
+3,ec2,describe_volumes,success,,147.827
+4,ec2,describe_security_groups,success,,109.853
+5,ec2,describe_vpcs,success,,101.733
+6,ec2,describe_network_interfaces,success,,145.535

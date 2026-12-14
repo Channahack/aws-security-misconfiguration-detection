@@ -1,0 +1,23 @@
+profile_id,ground_truth_label,ground_truth_text,pred_logistic_regression,pred_decision_tree,pred_random_forest,pred_gradient_boosting,n_models_predicting_misconfigured,predictions_agree,vulnerabilities,entity_type,environment,risk_score,risk_level,disagreement_meaning
+96a4ed56-9cd5-45eb-9e71-4d8c1c09a56a,1,Misconfigured,0,1,1,1,3,False,missing_encryption|no_condition_constraints,role,staging,20.0,Medium,Count of differing hard predictions. Not a calibrated uncertainty score.
+c7c43bcb-0ab7-467f-bf5f-fd4748d6bc63,1,Misconfigured,0,1,1,1,3,False,no_condition_constraints|no_mfa_on_privileged,role,dev,0.0,Low,Count of differing hard predictions. Not a calibrated uncertainty score.
+ee23f19b-0a4b-486c-aa02-15f974c715c5,0,Compliant,0,1,1,0,2,False,,role,sandbox,20.0,Medium,Count of differing hard predictions. Not a calibrated uncertainty score.
+ef9cda26-4ce3-40d2-a67c-5e75d0625519,0,Compliant,0,1,1,0,2,False,,role,sandbox,20.0,Medium,Count of differing hard predictions. Not a calibrated uncertainty score.
+feefa71b-e7bf-4ad6-8f43-fa66d12dd6d6,0,Compliant,0,1,1,0,2,False,,role,dev,20.0,Medium,Count of differing hard predictions. Not a calibrated uncertainty score.
+010abc70-5b2a-4125-b77e-a53e300c4761,0,Compliant,0,0,1,0,1,False,,role,sandbox,20.0,Medium,Count of differing hard predictions. Not a calibrated uncertainty score.
+0ccf8b41-2e30-48fa-b66f-ff2c6e88b985,0,Compliant,0,1,0,0,1,False,,user,prod,25.0,Medium,Count of differing hard predictions. Not a calibrated uncertainty score.
+11da9a9e-d075-4cb4-a149-5854e515d94d,0,Compliant,0,1,0,0,1,False,,user,sandbox,0.0,Low,Count of differing hard predictions. Not a calibrated uncertainty score.
+25b96d84-17c4-4fa7-9bc1-9f0b4ff381d7,0,Compliant,0,1,0,0,1,False,,role,staging,0.0,Low,Count of differing hard predictions. Not a calibrated uncertainty score.
+2a961705-3986-4bab-83be-aea8ba4a32f9,0,Compliant,0,0,1,0,1,False,,role,sandbox,20.0,Medium,Count of differing hard predictions. Not a calibrated uncertainty score.
+3463a21f-ff6d-4f3c-a251-94509f9ba747,1,Misconfigured,0,1,0,0,1,False,missing_encryption,role,sandbox,20.0,Medium,Count of differing hard predictions. Not a calibrated uncertainty score.
+570da35e-9912-48da-b86d-96f57115f219,0,Compliant,0,1,0,0,1,False,,user,staging,20.0,Medium,Count of differing hard predictions. Not a calibrated uncertainty score.
+7432e1fc-959b-4a7e-8bc7-04bba8c74a5f,0,Compliant,0,1,0,0,1,False,,role,sandbox,10.0,Low,Count of differing hard predictions. Not a calibrated uncertainty score.
+857c93f6-a7c5-4bbb-8963-bb60000ee68a,0,Compliant,0,0,0,1,1,False,,user,sandbox,20.0,Medium,Count of differing hard predictions. Not a calibrated uncertainty score.
+a017511e-d562-403a-9847-1b6fcbee24c3,0,Compliant,0,0,1,0,1,False,,role,staging,20.0,Medium,Count of differing hard predictions. Not a calibrated uncertainty score.
+a2c24d8f-f0e9-4bc3-967d-bd4362853e64,1,Misconfigured,0,1,0,0,1,False,missing_encryption,role,staging,10.0,Low,Count of differing hard predictions. Not a calibrated uncertainty score.
+b2245455-156b-45f7-a886-5a02c1ee9993,0,Compliant,0,1,0,0,1,False,,user,prod,25.0,Medium,Count of differing hard predictions. Not a calibrated uncertainty score.
+b5c46bb6-368b-4aca-b92a-4a8a90c102c3,0,Compliant,0,1,0,0,1,False,,user,dev,10.0,Low,Count of differing hard predictions. Not a calibrated uncertainty score.
+cd364e29-176c-46e7-846c-d3c8614b38ab,0,Compliant,0,1,0,0,1,False,,role,dev,10.0,Low,Count of differing hard predictions. Not a calibrated uncertainty score.
+d916f38b-d3db-491b-a4dc-0ef00c219ed1,1,Misconfigured,0,0,1,0,1,False,no_condition_constraints,user,sandbox,0.0,Low,Count of differing hard predictions. Not a calibrated uncertainty score.
+e63cdfb0-7f9c-4abf-b48a-e0ff4d908d3f,0,Compliant,0,1,0,0,1,False,,user,sandbox,0.0,Low,Count of differing hard predictions. Not a calibrated uncertainty score.
+fcc915ae-eeab-4dc0-b815-136720a2c60c,0,Compliant,0,1,0,0,1,False,,role,staging,0.0,Low,Count of differing hard predictions. Not a calibrated uncertainty score.

@@ -1,0 +1,5 @@
+n,mean_ms,median_ms,std_ms,min_ms,max_ms,p95_ms,model,file_name,file_bytes,first_observed_in_process_ms,measurement_kind
+30,0.6336200000000001,0.5971500000000001,0.1177995972125893,0.5126,0.9343,0.8745249999999999,Logistic Regression,logistic_regression.joblib,5121,24.2453,warm_cached_deserialisation
+30,0.7362899999999999,0.6834,0.14124824161249117,0.5837,1.1976,0.9593099999999999,Decision Tree,decision_tree.joblib,20619,24.248,warm_cached_deserialisation
+30,23.41212,23.412799999999997,1.340991617500608,20.8412,26.902,25.805919999999997,Random Forest,random_forest.joblib,3549570,39.1117,warm_cached_deserialisation
+30,5.306619999999999,5.14745,0.6313744931660524,4.3425,6.4997,6.42366,Gradient Boosting,gradient_boosting.joblib,143108,5.2165,warm_cached_deserialisation

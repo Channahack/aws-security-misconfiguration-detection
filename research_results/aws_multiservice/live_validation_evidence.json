@@ -1,0 +1,199 @@
+{
+  "evidence_label": "LIVE READ-ONLY VALIDATION. Account identifiers are redacted.",
+  "executed": true,
+  "region": "eu-west-2",
+  "identity": {
+    "status": "authenticated",
+    "user_name": "dissertation-scanner",
+    "account_matched": true
+  },
+  "api_calls": [
+    {
+      "operation": "get_caller_identity",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": 342.565
+    },
+    {
+      "operation": "get_user",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": 634.693
+    },
+    {
+      "operation": "get_login_profile",
+      "outcome": "error",
+      "error_class": "not_found",
+      "elapsed_ms": 149.143
+    },
+    {
+      "operation": "list_mfa_devices",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": 136.865
+    },
+    {
+      "operation": "list_access_keys",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": 142.166
+    },
+    {
+      "operation": "list_attached_user_policies",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": 136.93
+    },
+    {
+      "operation": "get_policy",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": 145.693
+    },
+    {
+      "operation": "get_policy_version",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": 139.714
+    },
+    {
+      "operation": "list_user_policies",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": 145.504
+    },
+    {
+      "operation": "list_groups_for_user",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": 129.104
+    },
+    {
+      "operation": "list_buckets",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": 285.777
+    },
+    {
+      "operation": "describe_instances",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": 343.576
+    },
+    {
+      "operation": "describe_security_groups",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": 310.777
+    },
+    {
+      "operation": "describe_security_groups",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": 72.361
+    },
+    {
+      "operation": "describe_vpcs",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": 91.775
+    },
+    {
+      "operation": "describe_trails",
+      "outcome": "success",
+      "error_class": null,
+      "elapsed_ms": 352.585
+    }
+  ],
+  "scope": {
+    "region": "eu-west-2",
+    "iam_user": "dissertation-scanner",
+    "s3_empty_inventory_check": true,
+    "ec2_empty_inventory_check": true,
+    "default_security_group_approved": true,
+    "cloudtrail_approved": true
+  },
+  "iam_findings": [
+    {
+      "rule_id": "IAM-001",
+      "assessment_status": "NOT_APPLICABLE",
+      "finding_class": "none",
+      "resource": "dissertation-scanner"
+    },
+    {
+      "rule_id": "IAM-002",
+      "assessment_status": "PASS",
+      "finding_class": "none",
+      "resource": "dissertation-scanner"
+    },
+    {
+      "rule_id": "IAM-003",
+      "assessment_status": "PASS",
+      "finding_class": "none",
+      "resource": "access-key"
+    }
+  ],
+  "s3_inventory": {
+    "inventory": "empty",
+    "count": 0,
+    "error_class": null,
+    "elapsed_ms": 285.794
+  },
+  "ec2_inventory": {
+    "inventory": "empty",
+    "count": 0,
+    "error_class": null,
+    "elapsed_ms": 343.591
+  },
+  "security_groups": {
+    "inspected": true,
+    "default_group_count": 1,
+    "error_class": null,
+    "findings": [
+      {
+        "rule_id": "VPC-001",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "resource": "default-security-group"
+      },
+      {
+        "rule_id": "VPC-002",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "resource": "default-security-group"
+      },
+      {
+        "rule_id": "VPC-003",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "resource": "default-security-group"
+      }
+    ]
+  },
+  "cloudtrail": {
+    "inspected": true,
+    "trail_count": 0,
+    "status_skipped_count": 0,
+    "error_class": null,
+    "findings": [
+      {
+        "rule_id": "CT-001",
+        "assessment_status": "FAIL",
+        "finding_class": "control_gap",
+        "resource": "account"
+      },
+      {
+        "rule_id": "CT-002",
+        "assessment_status": "FAIL",
+        "finding_class": "control_gap",
+        "resource": "account"
+      },
+      {
+        "rule_id": "CT-003",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "resource": "account"
+      }
+    ]
+  }
+}

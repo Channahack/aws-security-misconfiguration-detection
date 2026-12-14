@@ -1,0 +1,37 @@
+evidence_class,measure,n,value_ms,minimum_ms,median_ms,maximum_ms,note
+live_aws,authentication,1,638.409,638.409,638.409,638.409,Recorded live stage. Includes more than the STS call duration.
+live_aws,collection,1,588.203,588.203,588.203,588.203,Recorded live stage. Not the arithmetic sum of the six call rows.
+live_aws,configuration_verification,1,357.179,357.179,357.179,357.179,Recorded live stage.
+live_aws,rule_evaluation,1,0.056,0.056,0.056,0.056,Recorded live stage.
+live_aws,risk_scoring,1,0.054,0.054,0.054,0.054,Recorded live stage. No FAIL finding was scored.
+live_aws,end_to_end,1,1633.586,1633.586,1633.586,1633.586,Recorded live end-to-end time.
+live_aws,unassigned_residual,1,49.685,49.685,49.685,49.685,End-to-end minus the five recorded stages. Not a separately instrumented stage.
+live_aws,sum_of_six_api_call_durations,1,1336.784,1336.784,1336.784,1336.784,Sum of the six recorded call durations. A different interval from the stage timers.
+offline_fixture,case_mean_end_to_end_local,27,0.033,0.029,0.032,0.042,Summary of the 27 recorded case means. Not a new benchmark and not AWS latency.
+offline_fixture,EXP-EC2-A,30,0.032,0.031,0.031,0.039,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-B,30,0.032,0.031,0.032,0.037,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-C,30,0.033,0.032,0.033,0.037,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-D,30,0.033,0.030,0.031,0.061,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-E,30,0.031,0.030,0.030,0.033,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-E2,30,0.032,0.030,0.031,0.036,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-F,30,0.040,0.032,0.036,0.055,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-G,30,0.041,0.040,0.041,0.044,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-H,30,0.031,0.030,0.031,0.035,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-I,30,0.032,0.031,0.032,0.035,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-J,30,0.031,0.030,0.031,0.034,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-J2,30,0.042,0.037,0.040,0.062,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-K,30,0.035,0.031,0.032,0.075,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-L,30,0.032,0.031,0.031,0.046,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-L2,30,0.031,0.030,0.030,0.047,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-M,30,0.034,0.033,0.034,0.041,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-N,30,0.039,0.031,0.039,0.047,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-O,30,0.034,0.032,0.033,0.039,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-P,30,0.030,0.030,0.030,0.033,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-Q,30,0.031,0.030,0.031,0.035,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-R,30,0.030,0.029,0.030,0.034,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-S,30,0.029,0.029,0.029,0.031,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-T,30,0.029,0.029,0.029,0.032,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-U,30,0.038,0.031,0.039,0.044,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-V,30,0.031,0.030,0.031,0.034,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-W,30,0.030,0.029,0.030,0.033,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.
+offline_fixture,EXP-EC2-X,30,0.033,0.031,0.032,0.036,Recorded local mean after 5 warm-up iterations. Sample SD is in the historical timing file.

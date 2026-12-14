@@ -1,0 +1,309 @@
+/* AWS Cloud Security Intelligence — SOC presentation layer.
+   Colours match the design tokens in .streamlit/config.toml.
+   Fonts fall back to fonts shipped with Windows. No remote font is required. */
+
+.stApp,
+[data-testid="stAppViewContainer"],
+[data-testid="stHeader"] {
+  background: #080D19;
+  color: #F1F5F9;
+  font-family: Inter, "Segoe UI", system-ui, sans-serif;
+}
+
+.block-container,
+[data-testid="stMainBlockContainer"] {
+  max-width: none;
+  padding-top: 0.85rem;
+  padding-left: 1.15rem;
+  padding-right: 1.15rem;
+}
+
+[data-testid="stSidebar"] {
+  background: #0B1220;
+  border-right: 1px solid #243047;
+}
+
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p {
+  color: #94A3B8;
+}
+
+.brand {
+  display: flex;
+  gap: 0.7rem;
+  align-items: center;
+  padding: 0.15rem 0 0.55rem;
+}
+
+.brand-mark {
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  border-radius: 10px;
+  border: 1px solid #243047;
+  background: #111827;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-kicker {
+  color: #22D3EE;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 650;
+}
+
+.brand-title {
+  color: #F1F5F9;
+  font-size: 0.98rem;
+  font-weight: 650;
+  line-height: 1.3;
+  margin-top: 0.12rem;
+}
+
+.page-kicker {
+  color: #22D3EE;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 650;
+  margin-bottom: 0.15rem;
+}
+
+h1, [data-testid="stHeading"] h1 {
+  letter-spacing: -0.02em;
+  font-weight: 650;
+}
+
+h2, h3, [data-testid="stHeading"] h2,
+[data-testid="stHeading"] h3 {
+  letter-spacing: -0.01em;
+}
+
+[data-testid="stSidebarNav"] a {
+  border-radius: 8px;
+}
+
+[data-testid="stSidebarNav"] [aria-current="page"] {
+  background: rgba(34, 211, 238, 0.12);
+  box-shadow: inset 3px 0 0 #22D3EE;
+  color: #F1F5F9;
+}
+
+.status-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.35rem 0 0.7rem;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  background: #111827;
+  border: 1px solid #243047;
+  border-radius: 999px;
+  padding: 0.28rem 0.65rem;
+  color: #F1F5F9;
+  font-size: 0.78rem;
+  line-height: 1.2;
+}
+
+.chip .k {
+  color: #64748B;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.66rem;
+  font-weight: 650;
+}
+
+.chip-benchmark {
+  border-color: rgba(16, 185, 129, 0.55);
+}
+
+.chip-explore {
+  border-color: rgba(234, 179, 8, 0.7);
+}
+
+[data-testid="stMetric"] {
+  background: #111827;
+  border: 1px solid #243047;
+  border-top: 2px solid #22D3EE;
+  border-radius: 12px;
+  padding: 0.7rem 0.8rem 0.55rem;
+}
+
+[data-testid="stMetricLabel"] {
+  color: #94A3B8;
+}
+
+[data-testid="stMetricLabel"] p,
+[data-testid="stMetricLabel"] [data-testid="stMarkdownContainer"] {
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.72rem;
+  line-height: 1.25;
+}
+
+[data-testid="stMetricValue"],
+[data-testid="stMetricValue"] p {
+  color: #F1F5F9;
+  white-space: normal;
+  overflow: visible;
+  font-variant-numeric: tabular-nums;
+}
+
+.sev-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin: 0.2rem 0 0.8rem;
+}
+
+.sev-card {
+  background: #111827;
+  border: 1px solid #243047;
+  border-radius: 12px;
+  padding: 0.75rem 0.85rem 0.7rem;
+  min-width: 0;
+}
+
+.sev-label {
+  color: #94A3B8;
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-weight: 650;
+}
+
+.sev-value {
+  color: #F1F5F9;
+  font-size: 1.55rem;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+  margin-top: 0.2rem;
+}
+
+.sev-note {
+  color: #64748B;
+  font-size: 0.75rem;
+  margin-top: 0.2rem;
+}
+
+.workflow {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.55rem;
+  margin: 0.3rem 0 0.8rem;
+}
+
+.workflow-step {
+  background: #111827;
+  border: 1px solid #243047;
+  border-radius: 12px;
+  padding: 0.7rem 0.75rem;
+  min-width: 0;
+}
+
+.workflow-step .n {
+  color: #22D3EE;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 650;
+}
+
+.workflow-step strong {
+  display: block;
+  color: #F1F5F9;
+  margin: 0.25rem 0;
+}
+
+.workflow-step span {
+  color: #94A3B8;
+  font-size: 0.8rem;
+  line-height: 1.35;
+}
+
+.callout {
+  background: #171F30;
+  border: 1px solid #243047;
+  border-left: 3px solid #22D3EE;
+  border-radius: 10px;
+  padding: 0.75rem 0.9rem;
+  color: #F1F5F9;
+  margin: 0.3rem 0 0.7rem;
+}
+
+code, pre, kbd, samp,
+[data-testid="stJson"],
+[data-testid="stCodeBlock"] {
+  font-family: "JetBrains Mono", "Cascadia Mono", "Cascadia Code", Consolas, monospace !important;
+}
+
+[data-testid="stDataFrame"] {
+  border: 1px solid #243047;
+  border-radius: 12px;
+}
+
+[data-testid="stSidebarNav"] a {
+  padding-top: 0.28rem;
+  padding-bottom: 0.28rem;
+  min-height: 0;
+}
+
+[data-testid="stSidebarNav"] ul {
+  gap: 0;
+}
+
+[data-testid="stRadioOption"] > div,
+[data-testid="stRadioOption"] [data-testid="stMarkdownContainer"],
+[data-testid="stRadioOption"] p {
+  pointer-events: none;
+}
+
+[data-testid="stRadio"] {
+  position: relative;
+  z-index: 2;
+}
+
+[data-testid="stSlider"] div {
+  pointer-events: none;
+}
+
+[data-testid="stSlider"] input[type="range"] {
+  pointer-events: auto;
+  position: relative;
+  z-index: 3;
+}
+
+.mode-banner {
+  background: #111827;
+  border: 1px solid #155E75;
+  color: #CFFAFE;
+  border-radius: 10px;
+  padding: 0.55rem 0.8rem;
+  margin: 0.35rem 0 0.9rem;
+  font-size: 0.92rem;
+}
+
+@media (max-width: 1100px) {
+  .sev-grid,
+  .workflow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .sev-grid,
+  .workflow {
+    grid-template-columns: 1fr;
+  }
+  .brand-title { font-size: 0.9rem; }
+}

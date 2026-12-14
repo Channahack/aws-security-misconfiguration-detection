@@ -1,0 +1,54 @@
+key,value
+run_utc,2026-11-21 22:59:22 UTC
+python_version,3.12.10
+scikit_learn_version,1.9.1
+pandas_version,3.1.0
+numpy_version,2.5.4
+matplotlib_version,3.11.2
+notebook_recorded_sklearn,1.9.1
+sklearn_version_statement,The evaluation environment matches that recorded version.
+holdout_sha256,c3534f3083168bd8bbe0009e090c9db2e5a002569d3ddb9fc9d179f2b033c7e4
+digest_matches,True
+train_rows,800
+test_rows,200
+train_positives,240
+test_positives,60
+overlap,0
+cv_max_abs_gap,0
+cv_fold_statement,"The saved summary matched the recomputation, including the population standard deviation. Fold-level scores were not in the original file. They are exported from this matching recomputation and are labelled as such."
+summary_total,1000
+summary_compliant,700
+summary_misconfigured,300
+protected_file_count,51
+numeric_transformer,StandardScaler
+numeric_columns,"num_statements, num_allow, num_deny, has_wildcard_action, has_wildcard_resource, has_full_admin, has_public_principal, has_passrole_wildcard, priv_esc_action_count, has_mfa_condition, has_ip_condition, has_encryption_condition, num_conditions, uses_notaction, total_action_count, cross_account_trust, mfa_enabled, access_key_age_days, is_prod"
+categorical_transformer,OneHotEncoder (handle_unknown=ignore)
+categorical_columns,"entity_type, environment"
+weight_full_admin,30.0
+weight_public_principal,25.0
+weight_passrole,20.0
+weight_priv_esc,20.0
+weight_priv_esc_three,20.0
+weight_wildcard_resource,10.0
+weight_wildcard_action,10.0
+weight_mfa_disabled,10.0
+weight_prod,5.0
+weight_cap,100.0
+hard_scores__logistic_regression,no
+unique_scores__logistic_regression,200
+score_min__logistic_regression,0.001289
+score_max__logistic_regression,1.000000
+hard_scores__decision_tree,yes
+unique_scores__decision_tree,2
+score_min__decision_tree,0.000000
+score_max__decision_tree,1.000000
+hard_scores__random_forest,no
+unique_scores__random_forest,81
+score_min__random_forest,0.000000
+score_max__random_forest,1.000000
+hard_scores__gradient_boosting,no
+unique_scores__gradient_boosting,194
+score_min__gradient_boosting,0.005783
+score_max__gradient_boosting,0.999294
+balanced_selection_model,Random Forest
+balanced_selection_basis,measured_cv

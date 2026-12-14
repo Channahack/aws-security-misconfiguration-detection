@@ -1,0 +1,5 @@
+# Supplemental dependency for the read-only multi-service scanner in src/aws_security.
+# requirements.txt is a protected research file and was not modified.
+# boto3 1.44.19 is the version already present in this research environment.
+# botocore is installed with boto3 and is not listed separately.
+boto3==1.44.19

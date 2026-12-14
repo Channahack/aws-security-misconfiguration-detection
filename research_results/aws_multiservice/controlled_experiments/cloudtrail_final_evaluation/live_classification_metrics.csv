@@ -1,0 +1,19 @@
+metric,value,status
+evidence_class,live_aws,EXP-CT-LIVE
+valid_for_accuracy,true,recorded
+assessments,3,all
+binary_assessments,2,included
+excluded_assessments,1,NOT_APPLICABLE
+true_positives,2,count
+true_negatives,0,count
+false_positives,0,count
+false_negatives,0,count
+accuracy,1.000 (2/2),defined
+precision,1.000 (2/2),defined
+recall,1.000 (2/2),defined
+f1_score,1.000,defined
+specificity,undefined,undefined
+false_positive_rate,undefined,undefined
+false_negative_rate,0.000 (0/2),defined
+assessment_coverage,0.667 (2/3),66.67 percent
+aws_api_calls,3,all successful

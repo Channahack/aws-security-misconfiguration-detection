@@ -1,0 +1,2589 @@
+{
+  "label": "Expected outcomes for synthetic fixtures. These rows are not detector output and are not live AWS evidence.",
+  "cases": {
+    "iam_console_without_mfa": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "alice",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "none",
+        "permission_indicator": "console_without_mfa"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "alice",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      }
+    ],
+    "iam_console_with_mfa": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "alice",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      }
+    ],
+    "iam_no_console": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "alice",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "alice",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      }
+    ],
+    "iam_login_profile_access_denied": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "alice",
+        "assessment_status": "ERROR",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "alice",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      }
+    ],
+    "iam_administrator_access": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "alice",
+        "assessment_status": "FAIL",
+        "finding_class": "permission_indicator",
+        "exposure_indicator": "none",
+        "permission_indicator": "explicit_broad_admin_indicator"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "alice",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      }
+    ],
+    "iam_inline_action_star": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "alice",
+        "assessment_status": "FAIL",
+        "finding_class": "permission_indicator",
+        "exposure_indicator": "none",
+        "permission_indicator": "explicit_broad_admin_indicator"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "alice",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      }
+    ],
+    "iam_inline_iam_star": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "alice",
+        "assessment_status": "FAIL",
+        "finding_class": "permission_indicator",
+        "exposure_indicator": "none",
+        "permission_indicator": "explicit_broad_admin_indicator"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "alice",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      }
+    ],
+    "iam_service_wildcard_not_admin": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "alice",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      }
+    ],
+    "iam_deny_star": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "alice",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      }
+    ],
+    "iam_notaction_not_indicator": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "alice",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      }
+    ],
+    "iam_star_with_unevaluated_condition": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "alice",
+        "assessment_status": "FAIL",
+        "finding_class": "permission_indicator",
+        "exposure_indicator": "none",
+        "permission_indicator": "explicit_broad_admin_indicator"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "alice",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      }
+    ],
+    "iam_policy_access_denied": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "alice",
+        "assessment_status": "ERROR",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "alice",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      }
+    ],
+    "iam_uninterpretable_policy": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "alice",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "alice",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      }
+    ],
+    "iam_key_age_exact_boundary": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "alice/AKIAEXACT",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "iam_key_age_just_over_boundary": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "alice/AKIAOVER",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "none",
+        "permission_indicator": "stale_active_access_key"
+      }
+    ],
+    "iam_inactive_old_key": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "alice/AKIAOLD",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      }
+    ],
+    "iam_key_missing_create_date": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "alice/AKIADATE",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      }
+    ],
+    "iam_custom_age_threshold": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "alice/AKIA10",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "alice/AKIA11",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "none",
+        "permission_indicator": "stale_active_access_key"
+      }
+    ],
+    "iam_user_access_denied": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "alice",
+        "assessment_status": "ERROR",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "alice",
+        "assessment_status": "ERROR",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "alice",
+        "assessment_status": "ERROR",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      }
+    ],
+    "iam_expired_section": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "ERROR",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "ERROR",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "ERROR",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      }
+    ],
+    "iam_empty_scope": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      }
+    ],
+    "iam_scope_not_authorised": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      }
+    ],
+    "s3_compliant": [
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "s3_default_encryption_absent": [
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "s3_explicit_kms": [
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "s3_require_kms_not_met": [
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "FAIL",
+        "finding_class": "control_gap",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "s3_bogus_algorithm": [
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "s3_encryption_access_denied": [
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "ERROR",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "s3_encryption_not_collected": [
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "s3_public_policy": [
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "public_bucket",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "s3_public_policy_account_bpa_unknown": [
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "FAIL",
+        "finding_class": "control_gap",
+        "exposure_indicator": "bucket_configuration_weakness",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "s3_public_policy_blocked_by_account_bpa": [
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "FAIL",
+        "finding_class": "control_gap",
+        "exposure_indicator": "public_policy_latent",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "s3_public_policy_account_bpa_error": [
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "FAIL",
+        "finding_class": "control_gap",
+        "exposure_indicator": "bucket_configuration_weakness",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "s3_public_acl_all_users": [
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "public_bucket",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "s3_public_acl_authenticated_users": [
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "public_bucket",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "s3_log_delivery_acl_not_public": [
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "s3_latent_public_policy": [
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "FAIL",
+        "finding_class": "control_gap",
+        "exposure_indicator": "public_policy_latent",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "s3_bpa_incomplete": [
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "FAIL",
+        "finding_class": "control_gap",
+        "exposure_indicator": "not_confirmed",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "s3_bpa_absent": [
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "FAIL",
+        "finding_class": "control_gap",
+        "exposure_indicator": "not_confirmed",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "s3_acl_not_collected": [
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "s3_versioning_disabled": [
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "FAIL",
+        "finding_class": "control_gap",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "s3_versioning_suspended": [
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "FAIL",
+        "finding_class": "control_gap",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "s3_versioning_throttled": [
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "ERROR",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      }
+    ],
+    "s3_missing_configuration": [
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      }
+    ],
+    "s3_empty_scope": [
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      }
+    ],
+    "s3_scope_not_authorised": [
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      }
+    ],
+    "ec2_compliant_private": [
+      {
+        "rule_id": "EC2-001",
+        "resource_identifier": "i-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-002",
+        "resource_identifier": "vol-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-003",
+        "resource_identifier": "i-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "ec2_imds_optional": [
+      {
+        "rule_id": "EC2-001",
+        "resource_identifier": "i-research",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-002",
+        "resource_identifier": "vol-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-003",
+        "resource_identifier": "i-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "ec2_metadata_endpoint_disabled": [
+      {
+        "rule_id": "EC2-001",
+        "resource_identifier": "i-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-002",
+        "resource_identifier": "vol-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-003",
+        "resource_identifier": "i-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "ec2_hop_limit_not_a_failure": [
+      {
+        "rule_id": "EC2-001",
+        "resource_identifier": "i-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-002",
+        "resource_identifier": "vol-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-003",
+        "resource_identifier": "i-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "ec2_tokens_required_mixed_case": [
+      {
+        "rule_id": "EC2-001",
+        "resource_identifier": "i-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-002",
+        "resource_identifier": "vol-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-003",
+        "resource_identifier": "i-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "ec2_metadata_not_collected": [
+      {
+        "rule_id": "EC2-001",
+        "resource_identifier": "i-research",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "EC2-002",
+        "resource_identifier": "vol-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-003",
+        "resource_identifier": "i-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "ec2_unencrypted_volume": [
+      {
+        "rule_id": "EC2-001",
+        "resource_identifier": "i-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-002",
+        "resource_identifier": "vol-research",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-003",
+        "resource_identifier": "i-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "ec2_volume_encryption_missing": [
+      {
+        "rule_id": "EC2-001",
+        "resource_identifier": "i-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-002",
+        "resource_identifier": "vol-research",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "EC2-003",
+        "resource_identifier": "i-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "ec2_no_ebs_volumes": [
+      {
+        "rule_id": "EC2-001",
+        "resource_identifier": "i-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-002",
+        "resource_identifier": "i-research",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      },
+      {
+        "rule_id": "EC2-003",
+        "resource_identifier": "i-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "ec2_public_ipv4": [
+      {
+        "rule_id": "EC2-001",
+        "resource_identifier": "i-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-002",
+        "resource_identifier": "vol-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-003",
+        "resource_identifier": "i-research",
+        "assessment_status": "FAIL",
+        "finding_class": "contextual_indicator",
+        "exposure_indicator": "contextual_public_ip",
+        "permission_indicator": "none"
+      }
+    ],
+    "ec2_public_ipv6": [
+      {
+        "rule_id": "EC2-001",
+        "resource_identifier": "i-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-002",
+        "resource_identifier": "vol-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-003",
+        "resource_identifier": "i-research",
+        "assessment_status": "FAIL",
+        "finding_class": "contextual_indicator",
+        "exposure_indicator": "contextual_public_ipv6",
+        "permission_indicator": "none"
+      }
+    ],
+    "ec2_unique_local_ipv6": [
+      {
+        "rule_id": "EC2-001",
+        "resource_identifier": "i-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-002",
+        "resource_identifier": "vol-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-003",
+        "resource_identifier": "i-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "ec2_instance_access_denied": [
+      {
+        "rule_id": "EC2-001",
+        "resource_identifier": "i-research",
+        "assessment_status": "ERROR",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "EC2-002",
+        "resource_identifier": "i-research",
+        "assessment_status": "ERROR",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "EC2-003",
+        "resource_identifier": "i-research",
+        "assessment_status": "ERROR",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      }
+    ],
+    "ec2_empty_scope": [
+      {
+        "rule_id": "EC2-001",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      },
+      {
+        "rule_id": "EC2-002",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      },
+      {
+        "rule_id": "EC2-003",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      }
+    ],
+    "network_restricted_ssh": [
+      {
+        "rule_id": "VPC-001",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-002",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-003",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "network_ssh_ipv4_world": [
+      {
+        "rule_id": "VPC-001",
+        "resource_identifier": "sg-research",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "internet_ssh",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-002",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-003",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "network_ssh_ipv6_world": [
+      {
+        "rule_id": "VPC-001",
+        "resource_identifier": "sg-research",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "internet_ssh",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-002",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-003",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "network_rdp_ipv4_world": [
+      {
+        "rule_id": "VPC-001",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-002",
+        "resource_identifier": "sg-research",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "internet_rdp",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-003",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "network_all_protocols_world": [
+      {
+        "rule_id": "VPC-001",
+        "resource_identifier": "sg-research",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "internet_ssh",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-002",
+        "resource_identifier": "sg-research",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "internet_rdp",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-003",
+        "resource_identifier": "sg-research",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "internet_all_ports",
+        "permission_indicator": "none"
+      }
+    ],
+    "network_tcp_all_ports_world": [
+      {
+        "rule_id": "VPC-001",
+        "resource_identifier": "sg-research",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "internet_ssh",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-002",
+        "resource_identifier": "sg-research",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "internet_rdp",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-003",
+        "resource_identifier": "sg-research",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "internet_all_ports",
+        "permission_indicator": "none"
+      }
+    ],
+    "network_wide_range_not_all_ports": [
+      {
+        "rule_id": "VPC-001",
+        "resource_identifier": "sg-research",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "internet_ssh",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-002",
+        "resource_identifier": "sg-research",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "internet_rdp",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-003",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "network_udp_22_not_ssh": [
+      {
+        "rule_id": "VPC-001",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-002",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-003",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "network_outbound_world_ignored": [
+      {
+        "rule_id": "VPC-001",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-002",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-003",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "network_self_reference": [
+      {
+        "rule_id": "VPC-001",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-002",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-003",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "network_prefix_list_unresolved": [
+      {
+        "rule_id": "VPC-001",
+        "resource_identifier": "sg-research",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "VPC-002",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-003",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "network_http_world_out_of_scope": [
+      {
+        "rule_id": "VPC-001",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-002",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-003",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "network_port_22_boundary": [
+      {
+        "rule_id": "VPC-001",
+        "resource_identifier": "sg-research",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "internet_ssh",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-002",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-003",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "network_port_23_not_ssh": [
+      {
+        "rule_id": "VPC-001",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-002",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-003",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "network_empty_scope": [
+      {
+        "rule_id": "VPC-001",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      },
+      {
+        "rule_id": "VPC-002",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      },
+      {
+        "rule_id": "VPC-003",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      }
+    ],
+    "network_access_denied": [
+      {
+        "rule_id": "VPC-001",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "ERROR",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "VPC-002",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "ERROR",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "VPC-003",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "ERROR",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      }
+    ],
+    "cloudtrail_compliant": [
+      {
+        "rule_id": "CT-001",
+        "resource_identifier": "research-trail",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "CT-002",
+        "resource_identifier": "account",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "CT-003",
+        "resource_identifier": "research-trail",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "cloudtrail_absent": [
+      {
+        "rule_id": "CT-001",
+        "resource_identifier": "account",
+        "assessment_status": "FAIL",
+        "finding_class": "control_gap",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "CT-002",
+        "resource_identifier": "account",
+        "assessment_status": "FAIL",
+        "finding_class": "control_gap",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "CT-003",
+        "resource_identifier": "account",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      }
+    ],
+    "cloudtrail_logging_disabled_validation_enabled": [
+      {
+        "rule_id": "CT-001",
+        "resource_identifier": "research-trail",
+        "assessment_status": "FAIL",
+        "finding_class": "control_gap",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "CT-002",
+        "resource_identifier": "account",
+        "assessment_status": "FAIL",
+        "finding_class": "control_gap",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "CT-003",
+        "resource_identifier": "research-trail",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "cloudtrail_single_region": [
+      {
+        "rule_id": "CT-001",
+        "resource_identifier": "research-trail",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "CT-002",
+        "resource_identifier": "account",
+        "assessment_status": "FAIL",
+        "finding_class": "control_gap",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "CT-003",
+        "resource_identifier": "research-trail",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "cloudtrail_validation_disabled": [
+      {
+        "rule_id": "CT-001",
+        "resource_identifier": "research-trail",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "CT-002",
+        "resource_identifier": "account",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "CT-003",
+        "resource_identifier": "research-trail",
+        "assessment_status": "FAIL",
+        "finding_class": "control_gap",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "cloudtrail_status_access_denied": [
+      {
+        "rule_id": "CT-001",
+        "resource_identifier": "research-trail",
+        "assessment_status": "ERROR",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "CT-002",
+        "resource_identifier": "account",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "CT-003",
+        "resource_identifier": "research-trail",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "cloudtrail_scope_not_authorised": [
+      {
+        "rule_id": "CT-001",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "CT-002",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "CT-003",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      }
+    ],
+    "cloudtrail_named_empty_not_absence": [
+      {
+        "rule_id": "CT-001",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "CT-002",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "CT-003",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      }
+    ],
+    "cloudtrail_expired_credentials": [
+      {
+        "rule_id": "CT-001",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "ERROR",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "CT-002",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "ERROR",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "CT-003",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "ERROR",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      }
+    ],
+    "account_mixed_indicators": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "alice",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "none",
+        "permission_indicator": "console_without_mfa"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "alice",
+        "assessment_status": "FAIL",
+        "finding_class": "permission_indicator",
+        "exposure_indicator": "none",
+        "permission_indicator": "explicit_broad_admin_indicator"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "alice/AKIAOLD",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "none",
+        "permission_indicator": "stale_active_access_key"
+      },
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "public-bucket",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "public_bucket",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "public-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "public-bucket",
+        "assessment_status": "FAIL",
+        "finding_class": "control_gap",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-001",
+        "resource_identifier": "i-research",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-002",
+        "resource_identifier": "vol-open",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-003",
+        "resource_identifier": "i-research",
+        "assessment_status": "FAIL",
+        "finding_class": "contextual_indicator",
+        "exposure_indicator": "contextual_public_ip",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-001",
+        "resource_identifier": "sg-ssh",
+        "assessment_status": "FAIL",
+        "finding_class": "misconfiguration",
+        "exposure_indicator": "internet_ssh",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-002",
+        "resource_identifier": "sg-ssh",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-003",
+        "resource_identifier": "sg-ssh",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "CT-001",
+        "resource_identifier": "account",
+        "assessment_status": "FAIL",
+        "finding_class": "control_gap",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "CT-002",
+        "resource_identifier": "account",
+        "assessment_status": "FAIL",
+        "finding_class": "control_gap",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "CT-003",
+        "resource_identifier": "account",
+        "assessment_status": "NOT_APPLICABLE",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "not_applicable"
+      }
+    ],
+    "account_compliant_configuration": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "alice",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "alice/AKIANEW",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "research-bucket",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-001",
+        "resource_identifier": "i-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-002",
+        "resource_identifier": "vol-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "EC2-003",
+        "resource_identifier": "i-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-001",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-002",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "VPC-003",
+        "resource_identifier": "sg-research",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "CT-001",
+        "resource_identifier": "research-trail",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "CT-002",
+        "resource_identifier": "account",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      },
+      {
+        "rule_id": "CT-003",
+        "resource_identifier": "research-trail",
+        "assessment_status": "PASS",
+        "finding_class": "none",
+        "exposure_indicator": "none",
+        "permission_indicator": "none"
+      }
+    ],
+    "account_not_authorised": [
+      {
+        "rule_id": "IAM-001",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "S3-001",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "S3-002",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "S3-003",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "EC2-001",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "EC2-002",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "EC2-003",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "VPC-001",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "VPC-002",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "VPC-003",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "CT-001",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "CT-002",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      },
+      {
+        "rule_id": "CT-003",
+        "resource_identifier": "authorised-scope",
+        "assessment_status": "UNKNOWN",
+        "finding_class": "none",
+        "exposure_indicator": "unknown",
+        "permission_indicator": "unknown"
+      }
+    ]
+  }
+}

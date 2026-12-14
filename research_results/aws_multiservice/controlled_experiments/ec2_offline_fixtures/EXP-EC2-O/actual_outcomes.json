@@ -1,0 +1,51 @@
+{
+  "evidence_label": "OFFLINE EC2 FIXTURE EVIDENCE. Not a live AWS read. Not S3 evidence. Not VPC evidence.",
+  "outcomes": [
+    {
+      "case_id": "EXP-EC2-O",
+      "rule_id": "EC2-001",
+      "resource_id": "i-expec2o",
+      "assessment_status": "FAIL",
+      "finding_class": "misconfiguration",
+      "exposure": "none",
+      "priority_score": 33,
+      "priority_band": "Medium",
+      "priority_cap_applied": "",
+      "components": {
+        "impact_ec2_imds": 25,
+        "resource_compute": 8
+      }
+    },
+    {
+      "case_id": "EXP-EC2-O",
+      "rule_id": "EC2-002",
+      "resource_id": "vol-ec2labcombined",
+      "assessment_status": "FAIL",
+      "finding_class": "misconfiguration",
+      "exposure": "none",
+      "priority_score": 30,
+      "priority_band": "Medium",
+      "priority_cap_applied": "",
+      "components": {
+        "impact_ec2_ebs": 20,
+        "resource_data": 10
+      }
+    },
+    {
+      "case_id": "EXP-EC2-O",
+      "rule_id": "EC2-003",
+      "resource_id": "i-expec2o",
+      "assessment_status": "FAIL",
+      "finding_class": "contextual_indicator",
+      "exposure": "contextual_public_ip",
+      "priority_score": 23,
+      "priority_band": "Low",
+      "priority_cap_applied": "",
+      "components": {
+        "internet_exposure_contextual": 10,
+        "impact_ec2_public_ip": 5,
+        "resource_compute": 8
+      }
+    }
+  ]
+}

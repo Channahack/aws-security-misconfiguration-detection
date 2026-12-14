@@ -1,0 +1,4 @@
+rule_id,resource_id,expected_status,actual_status,metric_class,cell_or_reason
+IAM-001,dissertation-scanner,NOT_APPLICABLE,NOT_APPLICABLE,excluded,"The rule does not apply to this resource, so it is excluded from the binary confusion matrix."
+IAM-002,dissertation-scanner,PASS,PASS,binary,true_negative
+IAM-003,dissertation-scanner/active-key,PASS,PASS,binary,true_negative

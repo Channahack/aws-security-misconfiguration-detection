@@ -1,0 +1,11 @@
+case_id,rule_id,resource_id,finding_class,priority_score,priority_band,exposure,permission_component,impact_component,identity_component,production_component,class_cap,cap_binds
+EXP-IAM-B,IAM-002,fixture-no-mfa,permission_indicator,63,High,none,30,25,8,0,74,no
+EXP-IAM-B,IAM-001,fixture-no-mfa,misconfiguration,53,High,none,15,30,8,0,100,no
+EXP-IAM-B,IAM-003,fixture-no-mfa/synthetic-key-old,misconfiguration,33,Medium,none,10,15,8,0,100,no
+EXP-IAM-D,IAM-002,fixture-inline-star,permission_indicator,63,High,none,30,25,8,0,74,no
+EXP-IAM-E,IAM-002,fixture-group-iam,permission_indicator,63,High,none,30,25,8,0,74,no
+EXP-IAM-F,IAM-003,fixture-deny-star/synthetic-key-over-90,misconfiguration,33,Medium,none,10,15,8,0,100,no
+EXP-IAM-G,IAM-002,fixture-attached-star,permission_indicator,63,High,none,30,25,8,0,74,no
+EXP-IAM-G,IAM-003,fixture-attached-star/synthetic-key-old,misconfiguration,33,Medium,none,10,15,8,0,100,no
+EXP-IAM-N,IAM-001,fixture-notaction,misconfiguration,53,High,none,15,30,8,0,100,no
+EXP-IAM-Q,IAM-003,fixture-threshold-30/synthetic-key-over-30,misconfiguration,33,Medium,none,10,15,8,0,100,no

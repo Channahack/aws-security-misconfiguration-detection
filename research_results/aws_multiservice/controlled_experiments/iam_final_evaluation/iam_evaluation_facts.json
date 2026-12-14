@@ -1,0 +1,75 @@
+{
+  "live_sha256": "1a6367dd9871c58fada2ae8f3b3973ca6a250ef8f78b13eeb2367c98bc5bd6d2",
+  "live_bytes": 5447,
+  "live_classification": {
+    "true_positives": 0,
+    "true_negatives": 2,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "accuracy": "1",
+    "precision": "undefined",
+    "recall": "undefined",
+    "specificity": "1",
+    "false_positive_rate": "0",
+    "false_negative_rate": "undefined",
+    "assessments": 3,
+    "binary": 2,
+    "excluded": 1,
+    "f1": "undefined",
+    "coverage_percent": "66.6667",
+    "valid_for_accuracy": true,
+    "recorded_accuracy": 1.0,
+    "recorded_precision": "undefined",
+    "recorded_recall": "undefined",
+    "recorded_f1": "undefined"
+  },
+  "live_overhead_ms": "9.904",
+  "recorded_iam_api_duration_ms": "1791.875",
+  "recorded_iam_operation_count": 9,
+  "individual_sts_duration": "not_recorded",
+  "live_risk_findings_array": false,
+  "live_fail_count": 0,
+  "offline_fixture_count": 19,
+  "offline_exclusion_reasons": [
+    {
+      "exclusion_reason": "ERROR is excluded from the binary confusion matrix",
+      "count": "10"
+    },
+    {
+      "exclusion_reason": "NOT_APPLICABLE is excluded from the binary confusion matrix",
+      "count": "9"
+    },
+    {
+      "exclusion_reason": "UNKNOWN is excluded from the binary confusion matrix",
+      "count": "9"
+    }
+  ],
+  "protected_manifests": [
+    {
+      "manifest": "backups/iam_rule_preparation_20261210T054301Z/pre_experiment_sha256.csv",
+      "rows": "18",
+      "matched": "18"
+    },
+    {
+      "manifest": "research_results/dashboard_integration/approved_post_integration_interface_manifest.csv",
+      "rows": "5",
+      "matched": "5"
+    },
+    {
+      "manifest": "research_results/combined_evaluation/combined_evaluation_sha256.csv",
+      "rows": "43",
+      "matched": "43"
+    },
+    {
+      "manifest": "research_results/aws_multiservice/controlled_experiments/iam_preparation/original_evidence_sha256.csv",
+      "rows": "11",
+      "matched": "11"
+    }
+  ],
+  "approval_flags": {
+    "operator_approved": false,
+    "live_execution_authorised": false
+  },
+  "aws_api_calls_during_this_script": 0,
+  "pooled_accuracy": "not_calculated"
+}

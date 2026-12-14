@@ -1,0 +1,28 @@
+cohort,service,rule_id,tp,tn,fp,fn,precision,recall,specificity,false_positive_rate,false_negative_rate
+offline_fixtures,IAM,IAM-001,2,7,0,0,1.000 (2/2),1.000 (2/2),1.000 (7/7),0.000 (0/7),0.000 (0/2)
+offline_fixtures,IAM,IAM-002,4,8,0,0,1.000 (4/4),1.000 (4/4),1.000 (8/8),0.000 (0/8),0.000 (0/4)
+offline_fixtures,IAM,IAM-003,4,5,0,0,1.000 (4/4),1.000 (4/4),1.000 (5/5),0.000 (0/5),0.000 (0/4)
+live_aws,IAM,IAM-001,0,0,0,0,undefined,undefined,undefined,undefined,undefined
+live_aws,IAM,IAM-002,0,1,0,0,undefined,undefined,1.0 (1/1),0 (0/1),undefined
+live_aws,IAM,IAM-003,0,1,0,0,undefined,undefined,1.0 (1/1),0 (0/1),undefined
+live_aws,S3,S3-001,0,3,0,0,undefined,undefined,1.000 (3/3),0.000 (0/3),undefined
+live_aws,S3,S3-002,0,3,0,0,undefined,undefined,1.000 (3/3),0.000 (0/3),undefined
+live_aws,S3,S3-003,2,1,0,0,1.000 (2/2),1.000 (2/2),1.000 (1/1),0.000 (0/1),0.000 (0/2)
+offline_fixtures,VPC,VPC-001,2,2,0,0,1.000 (2/2),1.000 (2/2),1.000 (2/2),,0.000 (0/2)
+offline_fixtures,VPC,VPC-002,2,2,0,0,1.000 (2/2),1.000 (2/2),1.000 (2/2),,0.000 (0/2)
+offline_fixtures,VPC,VPC-003,1,3,0,0,1.000 (1/1),1.000 (1/1),1.000 (3/3),,0.000 (0/1)
+live_baseline,VPC,VPC-001,0,1,0,0,undefined,undefined,1.000 (1/1),,undefined
+live_baseline,VPC,VPC-002,0,1,0,0,undefined,undefined,1.000 (1/1),,undefined
+live_baseline,VPC,VPC-003,0,1,0,0,undefined,undefined,1.000 (1/1),,undefined
+offline_fixture,EC2,EC2-001,2,17,0,0,,1.000 (2/2),1.000 (17/17),0.000 (0/17),0.000 (0/2)
+offline_fixture,EC2,EC2-002,3,15,0,0,,1.000 (3/3),1.000 (15/15),0.000 (0/15),0.000 (0/3)
+offline_fixture,EC2,EC2-003,6,15,0,0,,1.000 (6/6),1.000 (15/15),0.000 (0/15),0.000 (0/6)
+live_aws,EC2,EC2-001,0,1,0,0,,undefined,1.000 (1/1),0.000 (0/1),undefined
+live_aws,EC2,EC2-002,0,1,0,0,,undefined,1.000 (1/1),0.000 (0/1),undefined
+live_aws,EC2,EC2-003,0,1,0,0,,undefined,1.000 (1/1),0.000 (0/1),undefined
+live_aws,CloudTrail,CT-001,1,0,0,0,1.000 (1/1),1.000 (1/1),undefined,undefined,0.000 (0/1)
+live_aws,CloudTrail,CT-002,1,0,0,0,1.000 (1/1),1.000 (1/1),undefined,undefined,0.000 (0/1)
+live_aws,CloudTrail,CT-003,0,0,0,0,undefined,undefined,undefined,undefined,undefined
+offline_fixture,CloudTrail,CT-001,4,9,0,0,1.000 (4/4),1.000 (4/4),1.000 (9/9),0.000 (0/9),0.000 (0/4)
+offline_fixture,CloudTrail,CT-002,4,6,0,0,1.000 (4/4),1.000 (4/4),1.000 (6/6),0.000 (0/6),0.000 (0/4)
+offline_fixture,CloudTrail,CT-003,4,12,0,0,1.000 (4/4),1.000 (4/4),1.000 (12/12),0.000 (0/12),0.000 (0/4)

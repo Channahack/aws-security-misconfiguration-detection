@@ -1,0 +1,4 @@
+rule_id,true_positives,true_negatives,false_positives,false_negatives,precision,recall,specificity,false_positive_rate,false_negative_rate,f1_score
+IAM-001,2,7,0,0,1.000 (2/2),1.000 (2/2),1.000 (7/7),0.000 (0/7),0.000 (0/2),1.000
+IAM-002,4,8,0,0,1.000 (4/4),1.000 (4/4),1.000 (8/8),0.000 (0/8),0.000 (0/4),1.000
+IAM-003,4,5,0,0,1.000 (4/4),1.000 (4/4),1.000 (5/5),0.000 (0/5),0.000 (0/4),1.000

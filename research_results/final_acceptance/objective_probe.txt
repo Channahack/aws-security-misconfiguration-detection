@@ -1,0 +1,32 @@
+AWS CLOUD SECURITY INTELLIGENCE
+Methodology and objective traceability
+
+The research question and the four objective sentences are the wording recorded from the approved proposal. All four remain partially achieved. Partial achievement is not converted into a completion percentage. No ethics approval document was found locally, and none is invented here.
+
+Research mode · Historical experimental evidence. Saved experiments only. No live AWS scan is running.
+
+Research question: How effectively can an automated framework detect and prioritise security misconfigurations in AWS cloud environments?
+
+Status of the question: partially demonstrated. Defined rates exist for named samples. They do not estimate effectiveness for AWS in general.
+
+Objective
+
+Original objective: Identify selected AWS security misconfigurations.
+
+Achievement classification: Partially achieved
+
+Experimental evidence: Live S3 versioning FAILs; live empty CloudTrail; IAM live true negatives; offline positives.
+
+Unachieved scope: No live positive IAM, VPC or EC2 misconfiguration.
+
+Source: OBJECTIVE_TRACEABILITY_V2.csv. The approved sentences are not rewritten to match the implementation.
+
+Architecture and method
+
+The system has three preserved paths. A synthetic IAM study trains and evaluates four models, then scores profiles with the notebook heuristic. A read-only collector can supply configuration to fifteen rules and the separate multi-service heuristic, but this dashboard does not call it. Offline fixtures exercise the same rules locally. The paths are not pooled.
+
+Dataset: 1,000 synthetic profiles, 800 used for training and 200 held out (140 compliant and 60 misconfigured). Preprocessing is the saved pipeline's scaler and one-hot encoder. Random Forest was selected on training cross-validation F1.
+
+Controlled experiments registered labels before the detector ran. Live approval flags remain false. Reproducibility instructions are in the combined evaluation guide. Regenerating that evaluation reads saved files and does not call AWS.
+
+Research limitations

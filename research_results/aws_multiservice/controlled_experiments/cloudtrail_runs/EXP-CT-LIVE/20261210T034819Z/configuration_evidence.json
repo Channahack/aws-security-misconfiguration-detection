@@ -1,0 +1,12 @@
+{
+  "evidence_label": "CONTROLLED CLOUDTRAIL EXPERIMENT EVIDENCE. Not an offline fixture. Not IAM, S3, VPC or EC2 evidence.",
+  "problems": [],
+  "account_level_complete": true,
+  "trails": [],
+  "not_read": [
+    "CloudTrail event history.",
+    "Log objects and digest files.",
+    "Event selectors. IsLogging does not prove which events are selected.",
+    "GetTrailStatus for a trail whose HomeRegion is not eu-west-2."
+  ]
+}

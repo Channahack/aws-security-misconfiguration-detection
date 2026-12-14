@@ -1,0 +1,24 @@
+{
+  "label": "TIMING BENCHMARK SCOPE — NOT APPROVED",
+  "operator_approved": false,
+  "region": "eu-west-2",
+  "iam_user_names": ["dissertation-scanner"],
+  "s3_bucket_names": [],
+  "ec2_instance_ids": [],
+  "security_group_ids": [],
+  "cloudtrail": {
+    "approved": false,
+    "scope_mode": "account"
+  },
+  "notes": [
+    "This file does not authorise a live scan.",
+    "Set operator_approved to true only for a later, separately approved run.",
+    "The only IAM user that may be named is dissertation-scanner.",
+    "Do not name a Bedrock user.",
+    "Leave S3, EC2, and security-group lists empty until a controlled experiment has created the named resource.",
+    "Do not put the default security group in security_group_ids in order to change it. This benchmark only describes ids that are already listed.",
+    "Do not add write permissions to dissertation-scanner.",
+    "Supply the account id on the command line. Do not put it in this file.",
+    "Results must be written to a new directory. The live evidence file and the archive must not be overwritten."
+  ]
+}

@@ -1,0 +1,4 @@
+call_index,service,operation,outcome,error_class,elapsed_ms
+1,sts,get_caller_identity,success,,323.936
+2,cloudtrail,list_trails,success,,306.036
+3,cloudtrail,describe_trails,success,,42.879

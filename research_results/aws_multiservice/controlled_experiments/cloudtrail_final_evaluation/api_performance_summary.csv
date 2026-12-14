@@ -1,0 +1,6 @@
+operation,outcome,elapsed_ms,note
+sts:GetCallerIdentity,success,323.936,identity check
+cloudtrail:ListTrails,success,306.036,account inventory
+cloudtrail:DescribeTrails,success,42.879,"regional configuration, including shadow trails"
+cloudtrail:GetTrailStatus,not_called,,"no trail existed, so no home region required a status read"
+total_successful_calls,3,672.851,sum of the three successful durations

@@ -1,0 +1,16 @@
+{
+  "evidence_label": "CONTROLLED VPC EXPERIMENT EVIDENCE. Not S3 experiment evidence. Not a synthetic fixture.",
+  "experiment_id": "EXP-VPC-A",
+  "security_group_id": "sg-02abcab7b91af7dd5",
+  "security_group_name": "dissertation-vpc-security-lab",
+  "vpc_id": "vpc-07a1eb52264a86536",
+  "region": "eu-west-2",
+  "description": "Isolated security group for controlled dissertation security experiments",
+  "inbound_state_observed": "none",
+  "inbound_rule_count": 0,
+  "outbound_rule_count": 0,
+  "collection_error_class": "",
+  "collection_error_code": "",
+  "valid_for_accuracy": true,
+  "invalid_reason": ""
+}

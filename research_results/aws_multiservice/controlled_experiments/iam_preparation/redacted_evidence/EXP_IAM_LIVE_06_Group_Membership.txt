@@ -1,0 +1,8 @@
+Redacted transcript of the Groups tab.
+The original image is unchanged under evidence/IAM/ and is not copied here because it repeats an account identifier and an access-key identifier.
+
+User: dissertation-scanner
+Groups: none
+Console text: No resources. This user does not belong to any groups.
+Group attached policies: none
+Group inline policies: none

@@ -1,0 +1,16 @@
+experiment_id,stage,duration_ms,percent_of_end_to_end,partition_note
+EXP-S3-A,authentication,442.958,28.973,These five rows sum to the recorded end-to-end time. The API duration sum is a separate measurement and is not one of these stages.
+EXP-S3-A,configuration_collection,1059.878,69.326,These five rows sum to the recorded end-to-end time. The API duration sum is a separate measurement and is not one of these stages.
+EXP-S3-A,rule_evaluation,0.053,0.003,These five rows sum to the recorded end-to-end time. The API duration sum is a separate measurement and is not one of these stages.
+EXP-S3-A,risk_scoring,0.045,0.003,These five rows sum to the recorded end-to-end time. The API duration sum is a separate measurement and is not one of these stages.
+EXP-S3-A,inter_stage_residual,25.906,1.694,These five rows sum to the recorded end-to-end time. The API duration sum is a separate measurement and is not one of these stages.
+EXP-S3-B,authentication,424.394,28.800,These five rows sum to the recorded end-to-end time. The API duration sum is a separate measurement and is not one of these stages.
+EXP-S3-B,configuration_collection,1021.289,69.307,These five rows sum to the recorded end-to-end time. The API duration sum is a separate measurement and is not one of these stages.
+EXP-S3-B,rule_evaluation,0.056,0.004,These five rows sum to the recorded end-to-end time. The API duration sum is a separate measurement and is not one of these stages.
+EXP-S3-B,risk_scoring,0.040,0.003,These five rows sum to the recorded end-to-end time. The API duration sum is a separate measurement and is not one of these stages.
+EXP-S3-B,inter_stage_residual,27.796,1.886,These five rows sum to the recorded end-to-end time. The API duration sum is a separate measurement and is not one of these stages.
+EXP-S3-C,authentication,478.899,16.458,These five rows sum to the recorded end-to-end time. The API duration sum is a separate measurement and is not one of these stages.
+EXP-S3-C,configuration_collection,2404.504,82.632,These five rows sum to the recorded end-to-end time. The API duration sum is a separate measurement and is not one of these stages.
+EXP-S3-C,rule_evaluation,0.055,0.002,These five rows sum to the recorded end-to-end time. The API duration sum is a separate measurement and is not one of these stages.
+EXP-S3-C,risk_scoring,0.045,0.002,These five rows sum to the recorded end-to-end time. The API duration sum is a separate measurement and is not one of these stages.
+EXP-S3-C,inter_stage_residual,26.379,0.907,These five rows sum to the recorded end-to-end time. The API duration sum is a separate measurement and is not one of these stages.

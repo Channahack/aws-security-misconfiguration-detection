@@ -1,0 +1,10 @@
+Redacted transcript of the access-key status screenshot.
+The original image is unchanged under evidence/IAM/ and is not copied here because it shows the access-key identifier.
+
+Access key count: 1
+Status: Active
+Description: Dissertation AWS Security Scanner
+Last used region shown: eu-west-2
+Last used service shown: sts
+Relative phrases "Last used 2 hours ago" and "Created 5 days ago" are not an observation clock.
+The exact creation timestamp is taken from the saved key-metadata JSON, not from this screenshot.

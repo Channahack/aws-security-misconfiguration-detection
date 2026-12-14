@@ -1,0 +1,20 @@
+scale,item,value,evidence,combined_with_other_scale
+IAM notebook heuristic,weights,"30, 25, 20, 20, 10, 10, 10, 5",src/risk_engine.py,no
+IAM notebook heuristic,bands,Low 0-19; Medium 20-39; High 40-69; Critical 70-100,src/risk_engine.py,no
+IAM notebook heuristic,held-out band counts,Low 93; Medium 81; High 22; Critical 4,risk_prioritisation_results.csv,no
+IAM notebook heuristic,Precision@10 and Precision@20,1.000 on the heuristic ranking,risk_prioritisation_metrics.csv,no
+IAM notebook heuristic,Precision@50,0.680 (34/50),risk_prioritisation_metrics.csv,no
+Multi-service heuristic,components,"exposure, permission indicator, resource type, impact",src/aws_security/risk_prioritisation.py,no
+Multi-service heuristic,bands,Informational 0-9; Low 10-24; Medium 25-49; High 50-74; Critical 75-100,src/aws_security/risk_prioritisation.py,no
+Multi-service heuristic,S3-003 live,18 Low,EXP-S3-A and EXP-S3-C,no
+Multi-service heuristic,CT-001 live,31 Medium,EXP-CT-LIVE,no
+Multi-service heuristic,CT-002 live,21 Low,EXP-CT-LIVE,no
+Multi-service heuristic,EC2-001 offline,33 Medium misconfiguration,EC2 offline fixtures,no
+Multi-service heuristic,EC2-003 offline,23 Low contextual indicator,EC2 offline fixtures,no
+Multi-service heuristic,VPC-001 offline,73 High misconfiguration,EXP-VPC-B and EXP-VPC-D fixtures,no
+Multi-service heuristic,VPC-003 offline,83 Critical misconfiguration,EXP-VPC-D fixture,no
+Multi-service heuristic,EC2-002 offline,30 Medium,ec2_final_evaluation/risk_prioritisation_results.csv,no
+Multi-service heuristic,IAM live FAIL findings,none exported,iam_live_result.json has no risk-findings array and no FAIL,no
+Multi-service heuristic,IAM-001 offline FAIL,53 High,iam_preparation/iam_risk_findings.csv,no
+Multi-service heuristic,IAM-002 offline FAIL,63 High,iam_preparation/iam_risk_findings.csv,no
+Multi-service heuristic,IAM-003 offline FAIL,33 Medium,iam_preparation/iam_risk_findings.csv,no

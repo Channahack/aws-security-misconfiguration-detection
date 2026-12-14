@@ -1,0 +1,87 @@
+AWS CLOUD SECURITY INTELLIGENCE
+IAM assessment console
+
+Score one synthetic profile, or a CSV of the same flattened features. No AWS account is contacted and no credentials are requested.
+
+MODEL
+Random Forest
+SCOPE
+Held-out test set
+THRESHOLD
+0.50
+MODE
+Benchmark mode
+DATASET
+Loaded
+ASSESSMENT
+Ready
+science
+
+Research prototype — results are based on synthetic AWS IAM configurations and do not represent a live AWS security assessment.
+
+policy
+
+This page assesses flattened feature columns. It does not scan a live AWS account, and the model decision is not produced by reading the raw policy JSON. The JSON, when shown, is the stored synthetic document for inspection.
+
+Model used for this scan
+
+The same model is stored for every page.
+
+Logistic Regression
+
+Decision Tree
+
+model_training
+
+Random Forest
+
+Gradient Boosting
+
+Scores at or above 0.50 are flagged. The score is the model's predict_proba output for the misconfigured class. It has not been calibrated to real-world frequencies.
+
+Existing synthetic profile
+
+Batch CSV assessment
+
+Upload a CSV with the same feature columns the model was trained on. The file is read as a table. It is not executed, and pickle or joblib uploads are rejected.
+
+IAM feature CSV
+
+valid_h...sample.csv
+0.8KB
+add icon
+add
+
+These extra columns are ignored and are not sent to the model: partition.
+
+A label column was found. Metrics can be shown for this file, but they are not the dissertation benchmark unless every row is from the original held-out test split.
+
+ROWS ASSESSED
+
+3
+
+PREDICTED MISCONFIGURED
+
+1
+
+HIGH AND CRITICAL FINDINGS
+
+1
+
+Metrics for this file only. They are not the dissertation benchmark.
+
+ACCURACY
+
+1.000
+
+PRECISION
+
+1.000
+
+RECALL
+
+1.000
+
+F1-SCORE
+
+1.000

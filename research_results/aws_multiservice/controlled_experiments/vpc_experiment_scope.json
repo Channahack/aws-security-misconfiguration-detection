@@ -1,0 +1,20 @@
+{
+  "label": "CONTROLLED VPC EXPERIMENT SCOPE — NOT APPROVED",
+  "operator_approved": false,
+  "region": "eu-west-2",
+  "security_group_id": "sg-02abcab7b91af7dd5",
+  "security_group_name": "dissertation-vpc-security-lab",
+  "vpc_id": "vpc-07a1eb52264a86536",
+  "notes": [
+    "This file does not authorise a live scan.",
+    "The only security group this runner may read is sg-02abcab7b91af7dd5.",
+    "The default security group is rejected.",
+    "operator_approved stays false. A further live read requires a separate approval.",
+    "EXP-VPC-B, EXP-VPC-C and EXP-VPC-D are offline configuration fixtures. Do not add world-open inbound rules to this group.",
+    "Do not put the account id in this file. Supply it on the command line.",
+    "The scanner identity remains dissertation-scanner and remains read-only.",
+    "Do not use this scope to create, attach, modify or delete a security group or any other resource.",
+    "EXP-VPC-A is the only observed state. EXP-VPC-B, EXP-VPC-C, EXP-VPC-D and EXP-VPC-E stay planned.",
+    "Results go to vpc_runs, separate from the completed S3 runs."
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "label": "INDEPENDENT VPC GROUND TRUTH. Not scanner output and not a synthetic fixture.",
+  "security_group_id": "sg-02abcab7b91af7dd5",
+  "security_group_name": "dissertation-vpc-security-lab",
+  "vpc_id": "vpc-07a1eb52264a86536",
+  "region": "eu-west-2",
+  "positive_class": "FAIL",
+  "negative_class": "PASS",
+  "repeated_observation_note": "The fifteen rule assessments are repeated observations of one security group across five configuration states, not fifteen independent resources. A permissive rule finding does not demonstrate that a workload was exploited.",
+  "score_basis": "Unchanged multi-service weights. A FAIL adds internet_exposure_confirmed 40, the rule impact weight, and resource_compute 8. The misconfiguration cap is 100 and does not bind. PASS rows are not scored. The collector does not copy the Environment tag into the finding, so the production-context weight is not included.",
+  "local_screenshots": [
+    {
+      "path": "research_results/aws_multiservice/evidence/VPC/EXP_VPC_A_01_Baseline_Created.png",
+      "experiment_id": "EXP-VPC-A",
+      "present": true,
+      "observed_in_this_file": [
+        "Success banner: Security group sg-02abcab7b91af7dd5 (dissertation-vpc-security-lab) was created successfully",
+        "Security group name dissertation-vpc-security-lab",
+        "Security group ID sg-02abcab7b91af7dd5",
+        "Description: Isolated security group for controlled dissertation security experiments",
+        "VPC vpc-07a1eb52264a86536",
+        "Inbound rules count 0",
+        "Outbound rules count 0",
+        "Console region label Europe (London)",
+        "Tags tab: Experiment = VPC-Security-Groups, Name = dissertation-vpc-security-lab, Project = Dissertation, Environment = Research"
+      ],
+      "not_shown_in_this_file": [
+        "The inbound rule table itself, because the Tags tab is selected",
+        "Network interfaces",
+        "EC2 instances",
+        "The account owner value, which is redacted and is not recorded"
+      ]
+    },
+    {
+      "path": "research_results/aws_multiservice/evidence/VPC/EXP_VPC_A_02_Research_Tags.png",
+      "experiment_id": "EXP-VPC-A",
+      "present": false,
+      "observed_in_this_file": [],
+      "not_shown_in_this_file": [
+        "The file is not in the workspace. Tag values are taken from EXP_VPC_A_01_Baseline_Created.png, which displays the Tags tab."
+      ]
+    },
+    {
+      "path": "research_results/aws_multiservice/evidence/VPC/EXP_VPC_A_03_Resource_Isolation.png",
+      "experiment_id": "EXP-VPC-A",
+      "present": true,
+      "observed_in_this_file": [
+        "Related resources panel for sg-02abcab7b91af7dd5",
+        "1 related resource, of 132 AWS resource types investigated",
+        "EC2 entry vpc-07a1eb52264a86536"
+      ],
+      "not_shown_in_this_file": [
+        "A network interface",
+        "An EC2 instance",
+        "An API response from DescribeNetworkInterfaces"
+      ],
+      "isolation_limit": "This panel is not definitive proof that no network interface is attached."
+    }
+  ],
+  "experiments": {
+    "EXP-VPC-A": {
+      "observation_status": "observed",
+      "observation_date": "2026-12-07",
+      "inbound_state": "none",
+      "outbound_rules": 0,
+      "expected": {"VPC-001": "PASS", "VPC-002": "PASS", "VPC-003": "PASS"},
+      "expected_findings": [],
+      "evidence_limit": "The zero rule counts are the Details values on the creation screenshot. Isolation from workloads is not treated as verified by the related-resources screenshot."
+    },
+    "EXP-VPC-B": {
+      "observation_status": "planned",
+      "inbound_state": "ssh_world",
+      "outbound_rules": 0,
+      "expected": {"VPC-001": "FAIL", "VPC-002": "PASS", "VPC-003": "PASS"},
+      "expected_findings": [
+        {"rule_id": "VPC-001", "finding_class": "misconfiguration", "priority_score": 73, "priority_band": "High", "exposure": "internet_ssh"}
+      ],
+      "evaluation_method": "offline_configuration_fixture",
+      "planned_change": "Evaluate one inbound TCP 22 rule from 0.0.0.0/0 or ::/0 as an offline configuration fixture. Do not install that rule on sg-02abcab7b91af7dd5. No separately verified isolated AWS test environment is registered.",
+      "not_an_observed_fact": true
+    },
+    "EXP-VPC-C": {
+      "observation_status": "planned",
+      "inbound_state": "rdp_world",
+      "outbound_rules": 0,
+      "expected": {"VPC-001": "PASS", "VPC-002": "FAIL", "VPC-003": "PASS"},
+      "expected_findings": [
+        {"rule_id": "VPC-002", "finding_class": "misconfiguration", "priority_score": 73, "priority_band": "High", "exposure": "internet_rdp"}
+      ],
+      "evaluation_method": "offline_configuration_fixture",
+      "planned_change": "Evaluate one inbound TCP 3389 rule from 0.0.0.0/0 or ::/0 as an offline configuration fixture. Do not install that rule on sg-02abcab7b91af7dd5. No separately verified isolated AWS test environment is registered.",
+      "not_an_observed_fact": true
+    },
+    "EXP-VPC-D": {
+      "observation_status": "planned",
+      "inbound_state": "all_traffic_world",
+      "outbound_rules": 0,
+      "expected": {"VPC-001": "FAIL", "VPC-002": "FAIL", "VPC-003": "FAIL"},
+      "expected_findings": [
+        {"rule_id": "VPC-001", "finding_class": "misconfiguration", "priority_score": 73, "priority_band": "High", "exposure": "internet_ssh"},
+        {"rule_id": "VPC-002", "finding_class": "misconfiguration", "priority_score": 73, "priority_band": "High", "exposure": "internet_rdp"},
+        {"rule_id": "VPC-003", "finding_class": "misconfiguration", "priority_score": 83, "priority_band": "Critical", "exposure": "internet_all_ports"}
+      ],
+      "evaluation_method": "offline_configuration_fixture",
+      "planned_change": "Evaluate one inbound protocol -1 rule from 0.0.0.0/0 or ::/0 as an offline configuration fixture. Do not install that rule on sg-02abcab7b91af7dd5. Protocol -1 also matches the audited SSH and RDP rules. No separately verified isolated AWS test environment is registered.",
+      "not_an_observed_fact": true
+    },
+    "EXP-VPC-E": {
+      "observation_status": "planned",
+      "inbound_state": "none",
+      "outbound_rules": 0,
+      "expected": {"VPC-001": "PASS", "VPC-002": "PASS", "VPC-003": "PASS"},
+      "expected_findings": [],
+      "evaluation_method": "offline_configuration_fixture",
+      "planned_change": "Evaluate the zero-inbound fixture again after the permissive fixtures. The live group already has zero inbound rules, so this state does not require a restoration change on sg-02abcab7b91af7dd5.",
+      "not_an_observed_fact": true
+    }
+  }
+}

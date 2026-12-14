@@ -1,0 +1,10 @@
+evidence_class,stage,milliseconds,note
+live_aws,authentication,420.008,n = 1
+live_aws,collection,348.956,includes the three API calls
+live_aws,configuration_verification,0.003,local comparison
+live_aws,rule_evaluation,0.060,local
+live_aws,risk_scoring,0.064,local
+live_aws,unassigned_residual,4.997,end-to-end minus the five stages
+live_aws,end_to_end,774.088,one observation
+offline_fixture,local_mean_minimum,0.029,30 measured iterations after 5 warm-up; not AWS latency
+offline_fixture,local_mean_maximum,0.053,30 measured iterations after 5 warm-up; not AWS latency

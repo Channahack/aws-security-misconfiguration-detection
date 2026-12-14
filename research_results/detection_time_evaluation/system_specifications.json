@@ -1,0 +1,377 @@
+{
+  "collected_at_utc": "2026-11-28 22:19:49 UTC",
+  "cpu_model": "AMD Ryzen 9 7900X 12-Core Processor",
+  "cpu_names": [
+    "AMD Ryzen 9 7900X 12-Core Processor"
+  ],
+  "physical_cores": 12,
+  "logical_cores": 24,
+  "python_os_cpu_count": 24,
+  "cim_max_clock_mhz": 4701,
+  "cim_max_clock_note": "MaxClockSpeed is the value returned by Win32_Processor. It was not measured from the processor during the timed calls.",
+  "installed_memory_bytes": 34359738368,
+  "installed_memory_gib": 32.0,
+  "memory_modules": [
+    {
+      "BankLabel": "P0 CHANNEL A",
+      "DeviceLocator": "DIMM 1",
+      "CapacityBytes": 17179869184,
+      "SpeedMHz": 5600,
+      "ConfiguredClockSpeedMHz": 6000,
+      "Manufacturer": "Lexar Co Limited",
+      "PartNumber": "LD5BU016G-6000LA"
+    },
+    {
+      "BankLabel": "P0 CHANNEL B",
+      "DeviceLocator": "DIMM 1",
+      "CapacityBytes": 17179869184,
+      "SpeedMHz": 5600,
+      "ConfiguredClockSpeedMHz": 6000,
+      "Manufacturer": "Lexar Co Limited",
+      "PartNumber": "LD5BU016G-6000LA"
+    }
+  ],
+  "os_visible_memory_bytes_cim": 33461366784,
+  "os_visible_memory_bytes_global_memory_status": 33461366784,
+  "operating_system_caption": "Microsoft Windows 11 Home",
+  "operating_system_version": "10.0.26300",
+  "operating_system_architecture": "64-bit",
+  "platform_platform": "Windows-11-10.0.26300-SP0",
+  "python_version": "3.12.10",
+  "python_version_full": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "packages": {
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.0",
+    "numpy": "2.5.4",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2",
+    "streamlit": "1.67.0"
+  },
+  "model_files": [
+    {
+      "model": "Logistic Regression",
+      "file_name": "logistic_regression.joblib",
+      "bytes": 5121
+    },
+    {
+      "model": "Decision Tree",
+      "file_name": "decision_tree.joblib",
+      "bytes": 20619
+    },
+    {
+      "model": "Random Forest",
+      "file_name": "random_forest.joblib",
+      "bytes": 3549570
+    },
+    {
+      "model": "Gradient Boosting",
+      "file_name": "gradient_boosting.joblib",
+      "bytes": 143108
+    }
+  ],
+  "timer": {
+    "function": "time.perf_counter_ns",
+    "implementation": "QueryPerformanceCounter()",
+    "monotonic": true,
+    "adjustable": false,
+    "resolution_seconds": 1e-07
+  },
+  "thread_environment": {
+    "OMP_NUM_THREADS": null,
+    "MKL_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null,
+    "NUMEXPR_NUM_THREADS": null
+  },
+  "process_affinity_pinned": false,
+  "garbage_collection_disabled_during_timing": false,
+  "random_seed": 42,
+  "warmup_repetitions_repeated_call": 10,
+  "single_profile_count": 20,
+  "single_profile_measured_repetitions": 100,
+  "batch_measured_repetitions": 30,
+  "loading_measured_repetitions": 30,
+  "batch_sizes": [
+    1,
+    10,
+    50,
+    100,
+    200,
+    500,
+    1000
+  ],
+  "selected_model_preserved": "Random Forest",
+  "default_threshold": 0.5,
+  "memory_samples": [
+    {
+      "label": "during_specification_collection",
+      "available_bytes": 19597725696,
+      "total_bytes": 33461366784,
+      "load_percent": 41
+    },
+    {
+      "label": "after_pre_hash",
+      "available_bytes": 19580223488,
+      "total_bytes": 33461366784,
+      "load_percent": 41
+    },
+    {
+      "label": "after_model_loading",
+      "available_bytes": 19592724480,
+      "total_bytes": 33461366784,
+      "load_percent": 41
+    },
+    {
+      "label": "after_single_profile",
+      "available_bytes": 19617628160,
+      "total_bytes": 33461366784,
+      "load_percent": 41
+    },
+    {
+      "label": "after_batch",
+      "available_bytes": 19292426240,
+      "total_bytes": 33461366784,
+      "load_percent": 42
+    },
+    {
+      "label": "after_risk",
+      "available_bytes": 19310895104,
+      "total_bytes": 33461366784,
+      "load_percent": 42
+    },
+    {
+      "label": "after_end_to_end",
+      "available_bytes": 19268173824,
+      "total_bytes": 33461366784,
+      "load_percent": 42
+    },
+    {
+      "label": "after_post_hash",
+      "available_bytes": 19268370432,
+      "total_bytes": 33461366784,
+      "load_percent": 42
+    }
+  ],
+  "model_loading_cache": {
+    "os_file_cache_flushed": false,
+    "files_read_before_timing": true,
+    "reason": "The protected-file hash reads each model file before joblib.load is timed. The operating-system cache was not flushed. Loading results are warm-cache deserialisation times, including the first load in this process. They are not cold-start times.",
+    "cache_miss_counters_collected": false
+  },
+  "protected_hashes": {
+    "files_hashed": 91,
+    "before_vs_after_timings_identical": true,
+    "changed_during_timings": [],
+    "before_vs_after_output_write_identical": true,
+    "changed_during_output_write": [],
+    "stored_manifest_difference_count": 14,
+    "stored_manifest_differences": [
+      {
+        "relative_path": ".streamlit/config.toml",
+        "status": "differs_from_stored_manifest",
+        "stored_sha256": "55870208cbf0f365cfbb955c3090ef535f5873111e12de8065036045e7b08349",
+        "current_sha256": "f7511b9279a65a08f379856d58906649a624722c085882d4c32bc01b7e859d0d"
+      },
+      {
+        "relative_path": "README.md",
+        "status": "differs_from_stored_manifest",
+        "stored_sha256": "06a5d243237eb00ccd61a81325b91300901bb74dda114db081bb332540dd28fb",
+        "current_sha256": "6c4f0d7fbf29e327310fcd73ed744945878961a3d7c2f0774b8cf2b8e337acf9"
+      },
+      {
+        "relative_path": "assets/styles.css",
+        "status": "differs_from_stored_manifest",
+        "stored_sha256": "2cd69c8955e80ad910adeb7be5a70d0e9c53ed0f81437ba6306e731e745ababe",
+        "current_sha256": "49e63a1934273955d58826ad05015d1ca53c2c08efb10ad82af8398b76d7f630"
+      },
+      {
+        "relative_path": "src/charts.py",
+        "status": "differs_from_stored_manifest",
+        "stored_sha256": "86299201f8542049a947e7f4a2468833398cac981e33af755d4673bfb3e5aac9",
+        "current_sha256": "19dd425e0997ed862d8484999252720d16f8fd122dfcc554965c11c27e0547ba"
+      },
+      {
+        "relative_path": "src/explanations.py",
+        "status": "differs_from_stored_manifest",
+        "stored_sha256": "71d0c97f684daafcbba2f110b94a4345963eea5566661503c95f4c533cd78d24",
+        "current_sha256": "50753cdcb36f390a503b3214dbbe7a7862e078742e7f83924e4571fe77f42f19"
+      },
+      {
+        "relative_path": "src/risk_engine.py",
+        "status": "differs_from_stored_manifest",
+        "stored_sha256": "748effb822d960aee71dfb9c3d937005dd59095b5e29bab3d548c337b0f0041f",
+        "current_sha256": "feb6886b585f392f01665049a60199e9aceb1be357e5f6561a83af7948f99be4"
+      },
+      {
+        "relative_path": "src/ui.py",
+        "status": "differs_from_stored_manifest",
+        "stored_sha256": "cb589033e263ec85f71248566c305aa6aa351dbc9bd845dd1e0783ef84eebd95",
+        "current_sha256": "3a20419fd477425dd60310b94425ed06c19b7b025edf4fa8fc70987cd6f30bcd"
+      },
+      {
+        "relative_path": "views/iam_scanner.py",
+        "status": "differs_from_stored_manifest",
+        "stored_sha256": "8fbd88f7bbd5a646f87d1ba9663c134db59bed4e36bd1f0681017ec564992ef7",
+        "current_sha256": "9f7c575f727669103b3b1204aca595a938581d9d670ae4778ae352af1830778d"
+      },
+      {
+        "relative_path": "views/methodology.py",
+        "status": "differs_from_stored_manifest",
+        "stored_sha256": "bd47f8363cac7caf252b1784de02deaf383c12e0a28f5304cdf39e44d0a9f957",
+        "current_sha256": "aa8abc2f99817e07890c3f212e71186bad6dce4153289d8bb46391a1303fc49c"
+      },
+      {
+        "relative_path": "views/model_comparison.py",
+        "status": "differs_from_stored_manifest",
+        "stored_sha256": "0ee0a5b45d4f1fa58b51d47f21a6bf2d3af50fdb8fbca3e145d88177a526b857",
+        "current_sha256": "6c19635630f9e8473afb70e623c15a350329ea32e8734851152d5db465c84ae2"
+      },
+      {
+        "relative_path": "views/model_evaluation.py",
+        "status": "differs_from_stored_manifest",
+        "stored_sha256": "ec674f9b57a91008908026b95e533322fa5dc3da4dd7bc217fdaa12582f91887",
+        "current_sha256": "80d4b948f35031079b2873471967f98a005e6e388f2bd0030059c37b9bff73bb"
+      },
+      {
+        "relative_path": "views/overview.py",
+        "status": "differs_from_stored_manifest",
+        "stored_sha256": "f2e0b24b845b48b0681c1bdc6ee77962a62eab7e4ac65da7d4a21fa4a1ebf766",
+        "current_sha256": "bbe2e3153f16e7e0412bc790d2979a956a0f9ac8f51735db3a6171404fa7f574"
+      },
+      {
+        "relative_path": "views/policy_explorer.py",
+        "status": "differs_from_stored_manifest",
+        "stored_sha256": "8861d91aa05517fe5c06eac0859fdf0354cbc66693d09b4218d574e81048731d",
+        "current_sha256": "74949e212f99d6cbec84cdf81ec8f2de81cde0feb59f965170db6ca8a2205f2c"
+      },
+      {
+        "relative_path": "views/risk_prioritisation.py",
+        "status": "differs_from_stored_manifest",
+        "stored_sha256": "f84aed9b264dcad1add1c7a5fe01be3d778195b4f50acec9bee47787a6ada543",
+        "current_sha256": "cbe0ceaef595cba541d6930d709fd424b8c8465603442455a0cf1f8f2433ac22"
+      }
+    ]
+  },
+  "holdout": {
+    "train_rows": 800,
+    "test_rows": 200,
+    "train_positives": 240,
+    "test_positives": 60,
+    "overlap": 0,
+    "digest": "c3534f3083168bd8bbe0009e090c9db2e5a002569d3ddb9fc9d179f2b033c7e4",
+    "digest_matches": true,
+    "test_only": true,
+    "ok": true
+  },
+  "published_metric_verification": {
+    "models_matched": true,
+    "models": [
+      {
+        "model": "Logistic Regression",
+        "published_f1": 0.8990825688073395,
+        "live_f1": 0.8990825688073395,
+        "published_false_positives": 0,
+        "live_false_positives": 0,
+        "published_false_negatives": 11,
+        "live_false_negatives": 11,
+        "matched": true
+      },
+      {
+        "model": "Decision Tree",
+        "published_f1": 0.8412698412698413,
+        "live_f1": 0.8412698412698413,
+        "published_false_positives": 13,
+        "live_false_positives": 13,
+        "published_false_negatives": 7,
+        "live_false_negatives": 7,
+        "matched": true
+      },
+      {
+        "model": "Random Forest",
+        "published_f1": 0.8813559322033898,
+        "live_f1": 0.8813559322033898,
+        "published_false_positives": 6,
+        "live_false_positives": 6,
+        "published_false_negatives": 8,
+        "live_false_negatives": 8,
+        "matched": true
+      },
+      {
+        "model": "Gradient Boosting",
+        "published_f1": 0.9107142857142857,
+        "live_f1": 0.9107142857142857,
+        "published_false_positives": 1,
+        "live_false_positives": 1,
+        "published_false_negatives": 9,
+        "live_false_negatives": 9,
+        "matched": true
+      }
+    ],
+    "rule_matched": true,
+    "rule": {
+      "published_f1": 0.6813186813186813,
+      "live_f1": 0.6813186813186813,
+      "published_false_positives": 0,
+      "live_false_positives": 0,
+      "published_false_negatives": 29,
+      "live_false_negatives": 29
+    }
+  },
+  "single_profile_ids": [
+    "0460cbd6-5cd1-4b48-9792-3f0721699587",
+    "1b1384b1-eb55-4bf3-aa31-1cd5a7b530f8",
+    "26dd6d03-d262-44da-bdd7-24c115bcffbc",
+    "27a5a743-eb06-4ba8-9fe3-3f50522938c8",
+    "3cf7d6a0-6c35-476c-9636-daa7e7b95d5d",
+    "4488b5e4-18f2-4337-b2ba-bf1cece9e08a",
+    "65a91e83-f077-4720-8254-7e94c8607f68",
+    "78962c99-42ab-423d-95d2-15e9ffb6b078",
+    "87f22b1e-497d-4707-badd-b38b6b65f97d",
+    "88dcb6a5-ad98-45ea-8b38-0eccdf33cf43",
+    "8bd4ae0b-a95c-440c-82ba-1aee2572e084",
+    "91d8cde4-0d9b-4388-9306-3f8eaeec3f4c",
+    "a51106c9-e914-4de1-9dd5-13dc2278ec34",
+    "b40ed0d5-83df-4352-b831-6de23de364e4",
+    "cd364e29-176c-46e7-846c-d3c8614b38ab",
+    "d20bdd94-4f8d-4e67-a9e9-5f4d3c7c089c",
+    "d31c4de1-daf5-4e02-937e-caacc9986b3f",
+    "d9eb631d-048c-4420-acad-266957e5349b",
+    "e0bc9aa4-91b0-43e2-849b-c6073bfdd348",
+    "e3c8ae49-47a3-46c2-9deb-43a857c99992"
+  ],
+  "single_profile_id_sha256": "d2120f9dcb0fde415993311c6465b96f75018364f43926fb238c5e43f73eda30",
+  "single_profile_class_counts": {
+    "compliant": 14,
+    "misconfigured": 6
+  },
+  "batch_profile_id_sha256": {
+    "1": "f50dcddc36d9fee79e0c677c4bbb0a25e5529e4a2a1bca49ba94321f055a1bc8",
+    "10": "677bed13e36d13961fdae9b4b474dd93ebcb9aaa72409bf37c4f02523c953fc3",
+    "50": "dc753b4561a68052093898eaaa3204a7b708d9397ac597168f2003103d77b889",
+    "100": "8a52aba39c23f26acc5126d6e40f8c72bd48be2bd210ba27068f2a382e6c8861",
+    "200": "c3534f3083168bd8bbe0009e090c9db2e5a002569d3ddb9fc9d179f2b033c7e4",
+    "500": "cd29b170bc86f9c5f010e45b79d2eb6d4ed1f835a8753324b6cb2981addcbd2f",
+    "1000": "972d4710bb4a33cc01dff3d8a54ca61b51e0e09fc86a355dff04debee86fae5f"
+  },
+  "batch_data_source": {
+    "1": "held_out_test",
+    "10": "held_out_test",
+    "50": "held_out_test",
+    "100": "held_out_test",
+    "200": "held_out_test",
+    "500": "full_dataset_timing_only",
+    "1000": "full_dataset_timing_only"
+  },
+  "figures": {
+    "fig02_scale": "logarithmic",
+    "fig03_scale": "logarithmic",
+    "fig04_scale": "logarithmic",
+    "fig06_scale": "independent panel scales",
+    "fig08": "Panel A times the five-stage upload path with one timer. Panel B shows the share of separately timed stage means for Random Forest. Those stage means are not forced to sum to Panel A."
+  },
+  "warnings_filtered": [
+    "UserWarning",
+    "FutureWarning"
+  ],
+  "json_feature_extraction_benchmarked": false,
+  "live_aws_calls": false
+}

@@ -1,0 +1,15 @@
+evidence_class,case_id,rule_id,resource_id,finding_class,impact_component,impact_points,resource_component,resource_points,exposure_component,exposure_points,priority_score,priority_band,class_cap,cap_binds,stored_score_matches_components
+live_aws,EXP-EC2-A,EC2-001,i-0e1a4f1e57494a259,none,,,,,,,,not_scored,,,not_scored
+live_aws,EXP-EC2-A,EC2-002,vol-088ff2cfa994d8432,none,,,,,,,,not_scored,,,not_scored
+live_aws,EXP-EC2-A,EC2-003,i-0e1a4f1e57494a259,none,,,,,,,,not_scored,,,not_scored
+offline_fixture,EXP-EC2-B,EC2-001,i-expec2b,misconfiguration,impact_ec2_imds,25,resource_compute,8,,0,33,Medium,100,no,yes
+offline_fixture,EXP-EC2-F,EC2-002,vol-ec2labunencrypted,misconfiguration,impact_ec2_ebs,20,resource_data,10,,0,30,Medium,100,no,yes
+offline_fixture,EXP-EC2-G,EC2-002,vol-ec2labcleartext,misconfiguration,impact_ec2_ebs,20,resource_data,10,,0,30,Medium,100,no,yes
+offline_fixture,EXP-EC2-L,EC2-003,i-expec2l,contextual_indicator,impact_ec2_public_ip,5,resource_compute,8,internet_exposure_contextual,10,23,Low,24,no,yes
+offline_fixture,EXP-EC2-M,EC2-003,i-expec2m,contextual_indicator,impact_ec2_public_ip,5,resource_compute,8,internet_exposure_contextual,10,23,Low,24,no,yes
+offline_fixture,EXP-EC2-N,EC2-003,i-expec2n,contextual_indicator,impact_ec2_public_ip,5,resource_compute,8,internet_exposure_contextual,10,23,Low,24,no,yes
+offline_fixture,EXP-EC2-O,EC2-001,i-expec2o,misconfiguration,impact_ec2_imds,25,resource_compute,8,,0,33,Medium,100,no,yes
+offline_fixture,EXP-EC2-O,EC2-002,vol-ec2labcombined,misconfiguration,impact_ec2_ebs,20,resource_data,10,,0,30,Medium,100,no,yes
+offline_fixture,EXP-EC2-O,EC2-003,i-expec2o,contextual_indicator,impact_ec2_public_ip,5,resource_compute,8,internet_exposure_contextual,10,23,Low,24,no,yes
+offline_fixture,EXP-EC2-U,EC2-003,i-expec2u,contextual_indicator,impact_ec2_public_ip,5,resource_compute,8,internet_exposure_contextual,10,23,Low,24,no,yes
+offline_fixture,EXP-EC2-X,EC2-003,i-expec2x,contextual_indicator,impact_ec2_public_ip,5,resource_compute,8,internet_exposure_contextual,10,23,Low,24,no,yes

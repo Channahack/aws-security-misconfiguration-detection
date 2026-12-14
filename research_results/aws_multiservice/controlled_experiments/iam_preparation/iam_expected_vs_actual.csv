@@ -1,0 +1,59 @@
+case_id,rule_id,resource_id,expected_status,actual_status,classification,metrics_inclusion,exclusion_reason
+EXP-IAM-A,IAM-001,fixture-console-mfa,PASS,PASS,TN,binary,
+EXP-IAM-A,IAM-002,fixture-console-mfa,PASS,PASS,TN,binary,
+EXP-IAM-A,IAM-003,fixture-console-mfa/synthetic-key-recent,PASS,PASS,TN,binary,
+EXP-IAM-B,IAM-001,fixture-no-mfa,FAIL,FAIL,TP,binary,
+EXP-IAM-B,IAM-002,fixture-no-mfa,FAIL,FAIL,TP,binary,
+EXP-IAM-B,IAM-003,fixture-no-mfa/synthetic-key-old,FAIL,FAIL,TP,binary,
+EXP-IAM-C,IAM-001,fixture-no-console,NOT_APPLICABLE,NOT_APPLICABLE,,excluded,NOT_APPLICABLE is excluded from the binary confusion matrix
+EXP-IAM-C,IAM-002,fixture-no-console,PASS,PASS,TN,binary,
+EXP-IAM-C,IAM-003,fixture-no-console/synthetic-key-inactive,NOT_APPLICABLE,NOT_APPLICABLE,,excluded,NOT_APPLICABLE is excluded from the binary confusion matrix
+EXP-IAM-D,IAM-001,fixture-inline-star,PASS,PASS,TN,binary,
+EXP-IAM-D,IAM-002,fixture-inline-star,FAIL,FAIL,TP,binary,
+EXP-IAM-D,IAM-003,fixture-inline-star,NOT_APPLICABLE,NOT_APPLICABLE,,excluded,NOT_APPLICABLE is excluded from the binary confusion matrix
+EXP-IAM-E,IAM-001,fixture-group-iam,PASS,PASS,TN,binary,
+EXP-IAM-E,IAM-002,fixture-group-iam,FAIL,FAIL,TP,binary,
+EXP-IAM-E,IAM-003,fixture-group-iam/synthetic-key-exact-90,PASS,PASS,TN,binary,
+EXP-IAM-F,IAM-001,fixture-deny-star,PASS,PASS,TN,binary,
+EXP-IAM-F,IAM-002,fixture-deny-star,PASS,PASS,TN,binary,
+EXP-IAM-F,IAM-003,fixture-deny-star/synthetic-key-over-90,FAIL,FAIL,TP,binary,
+EXP-IAM-G,IAM-001,fixture-attached-star,PASS,PASS,TN,binary,
+EXP-IAM-G,IAM-002,fixture-attached-star,FAIL,FAIL,TP,binary,
+EXP-IAM-G,IAM-003,fixture-attached-star/synthetic-key-recent,PASS,PASS,TN,binary,
+EXP-IAM-G,IAM-003,fixture-attached-star/synthetic-key-old,FAIL,FAIL,TP,binary,
+EXP-IAM-H,IAM-001,fixture-missing,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-IAM-H,IAM-002,fixture-missing,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-IAM-H,IAM-003,fixture-missing,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-IAM-I,IAM-001,fixture-field-denied,ERROR,ERROR,,excluded,ERROR is excluded from the binary confusion matrix
+EXP-IAM-I,IAM-002,fixture-field-denied,ERROR,ERROR,,excluded,ERROR is excluded from the binary confusion matrix
+EXP-IAM-I,IAM-003,fixture-field-denied,ERROR,ERROR,,excluded,ERROR is excluded from the binary confusion matrix
+EXP-IAM-J,IAM-001,fixture-identity-denied,ERROR,ERROR,,excluded,ERROR is excluded from the binary confusion matrix
+EXP-IAM-J,IAM-002,fixture-identity-denied,ERROR,ERROR,,excluded,ERROR is excluded from the binary confusion matrix
+EXP-IAM-J,IAM-003,fixture-identity-denied,ERROR,ERROR,,excluded,ERROR is excluded from the binary confusion matrix
+EXP-IAM-K,IAM-001,authorised-scope,ERROR,ERROR,,excluded,ERROR is excluded from the binary confusion matrix
+EXP-IAM-K,IAM-002,authorised-scope,ERROR,ERROR,,excluded,ERROR is excluded from the binary confusion matrix
+EXP-IAM-K,IAM-003,authorised-scope,ERROR,ERROR,,excluded,ERROR is excluded from the binary confusion matrix
+EXP-IAM-L,IAM-001,fixture-unreadable,PASS,PASS,TN,binary,
+EXP-IAM-L,IAM-002,fixture-unreadable,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-IAM-L,IAM-003,fixture-unreadable/synthetic-key-exact-30,PASS,PASS,TN,binary,
+EXP-IAM-M,IAM-001,fixture-s3-star,NOT_APPLICABLE,NOT_APPLICABLE,,excluded,NOT_APPLICABLE is excluded from the binary confusion matrix
+EXP-IAM-M,IAM-002,fixture-s3-star,PASS,PASS,TN,binary,
+EXP-IAM-M,IAM-003,fixture-s3-star,NOT_APPLICABLE,NOT_APPLICABLE,,excluded,NOT_APPLICABLE is excluded from the binary confusion matrix
+EXP-IAM-N,IAM-001,fixture-notaction,FAIL,FAIL,TP,binary,
+EXP-IAM-N,IAM-002,fixture-notaction,PASS,PASS,TN,binary,
+EXP-IAM-N,IAM-003,fixture-notaction/synthetic-key-inactive,NOT_APPLICABLE,NOT_APPLICABLE,,excluded,NOT_APPLICABLE is excluded from the binary confusion matrix
+EXP-IAM-O,IAM-001,authorised-scope,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-IAM-O,IAM-002,authorised-scope,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-IAM-O,IAM-003,authorised-scope,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-IAM-P,IAM-001,authorised-scope,NOT_APPLICABLE,NOT_APPLICABLE,,excluded,NOT_APPLICABLE is excluded from the binary confusion matrix
+EXP-IAM-P,IAM-002,authorised-scope,NOT_APPLICABLE,NOT_APPLICABLE,,excluded,NOT_APPLICABLE is excluded from the binary confusion matrix
+EXP-IAM-P,IAM-003,authorised-scope,NOT_APPLICABLE,NOT_APPLICABLE,,excluded,NOT_APPLICABLE is excluded from the binary confusion matrix
+EXP-IAM-Q,IAM-001,fixture-threshold-30,PASS,PASS,TN,binary,
+EXP-IAM-Q,IAM-002,fixture-threshold-30,PASS,PASS,TN,binary,
+EXP-IAM-Q,IAM-003,fixture-threshold-30/synthetic-key-over-30,FAIL,FAIL,TP,binary,
+EXP-IAM-R,IAM-001,fixture-partial,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-IAM-R,IAM-002,fixture-partial,PASS,PASS,TN,binary,
+EXP-IAM-R,IAM-003,fixture-partial/synthetic-key-undated,UNKNOWN,UNKNOWN,,excluded,UNKNOWN is excluded from the binary confusion matrix
+EXP-IAM-S,IAM-001,fixture-mfa-denied,ERROR,ERROR,,excluded,ERROR is excluded from the binary confusion matrix
+EXP-IAM-S,IAM-002,fixture-mfa-denied,PASS,PASS,TN,binary,
+EXP-IAM-S,IAM-003,fixture-mfa-denied/synthetic-key-recent,PASS,PASS,TN,binary,

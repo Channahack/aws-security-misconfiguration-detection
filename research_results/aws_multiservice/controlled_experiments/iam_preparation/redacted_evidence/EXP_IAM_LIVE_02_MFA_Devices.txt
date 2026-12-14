@@ -1,0 +1,9 @@
+Redacted transcript of the MFA devices screenshot.
+The original image is unchanged under evidence/IAM/ and is not copied here because the device ARN contains an account identifier.
+
+Heading count: Multi-factor authentication (MFA) (1)
+Device count: 1
+Device type: Virtual MFA device
+Device name: dissertation-scanner-mfa
+Created: Sat Dec 05 2026
+The device ARN is omitted.

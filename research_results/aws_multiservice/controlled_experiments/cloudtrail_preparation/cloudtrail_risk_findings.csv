@@ -1,0 +1,13 @@
+case_id,rule_id,resource_id,finding_class,priority_score,priority_band,exposure
+EXP-CT-A,CT-001,account,control_gap,31,Medium,none
+EXP-CT-A,CT-002,account,control_gap,21,Low,none
+EXP-CT-C,CT-002,account,control_gap,21,Low,none
+EXP-CT-E,CT-001,london-stopped,control_gap,31,Medium,none
+EXP-CT-E,CT-002,account,control_gap,21,Low,none
+EXP-CT-F,CT-003,london-unvalidated,control_gap,18,Low,none
+EXP-CT-H,CT-001,beta,control_gap,31,Medium,none
+EXP-CT-I,CT-003,beta,control_gap,18,Low,none
+EXP-CT-L,CT-003,status-denied,control_gap,18,Low,none
+EXP-CT-O,CT-001,combined,control_gap,31,Medium,none
+EXP-CT-O,CT-002,account,control_gap,21,Low,none
+EXP-CT-O,CT-003,combined,control_gap,18,Low,none

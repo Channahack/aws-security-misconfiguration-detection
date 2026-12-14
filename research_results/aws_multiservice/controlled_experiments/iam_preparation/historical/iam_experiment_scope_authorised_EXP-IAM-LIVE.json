@@ -1,0 +1,14 @@
+{
+  "region": "eu-west-2",
+  "scanner_user": "dissertation-scanner",
+  "operator_approved": true,
+  "live_execution_authorised": true,
+  "authorised_live_case": "EXP-IAM-LIVE",
+  "authorised_user_names": ["dissertation-scanner"],
+  "list_users_permitted": false,
+  "mfa_temporary_credentials_required": true,
+  "expected_account_verification_required": true,
+  "confirmation_phrase_required": true,
+  "permissions": "existing authorised read-only permissions only",
+  "notes": "Ground truth may be ready while these approval flags stay false. Readiness is not operator authorisation. The only identity that may be read later is the existing dissertation-scanner user, using the environment MFA session and no profile. iam:ListUsers is not called. No login profile, MFA device, access key, policy, or permission may be created or changed."
+}

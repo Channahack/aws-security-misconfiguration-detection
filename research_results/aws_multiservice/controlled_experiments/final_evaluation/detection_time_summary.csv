@@ -1,0 +1,8 @@
+measure,unit,divisor,n,mean_ms,median_ms,minimum_ms,maximum_ms,range_ms,sample_standard_deviation_ms
+end_to_end,ms,n-1 for the sample standard deviation,3,1970.766,1528.840,1473.575,2909.882,1436.307,813.768
+authentication,ms,n-1 for the sample standard deviation,3,448.750,442.958,424.394,478.899,54.505,27.710
+configuration_collection,ms,n-1 for the sample standard deviation,3,1495.224,1059.878,1021.289,2404.504,1383.215,787.696
+rule_evaluation,ms,n-1 for the sample standard deviation,3,0.055,0.055,0.053,0.056,0.003,0.002
+risk_scoring,ms,n-1 for the sample standard deviation,3,0.043,0.045,0.040,0.045,0.005,0.003
+inter_stage_residual,ms,n-1 for the sample standard deviation,3,26.694,26.379,25.906,27.796,1.890,0.984
+api_duration_sum,ms,n-1 for the sample standard deviation,3,1833.031,1393.189,1332.405,2773.498,1441.093,815.035

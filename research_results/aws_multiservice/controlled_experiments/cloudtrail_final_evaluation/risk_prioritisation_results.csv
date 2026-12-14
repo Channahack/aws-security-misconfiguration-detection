@@ -1,0 +1,5 @@
+evidence_class,rule_id,components,priority_score,priority_band,finding_class,cap
+live_aws,CT-001,impact_trail_absent 25 + resource_audit 6,31,Medium,control_gap,control_gap 49 does not bind
+live_aws,CT-002,impact_trail_region 15 + resource_audit 6,21,Low,control_gap,control_gap 49 does not bind
+live_aws,CT-003,not scored,,not_scored,none,NOT_APPLICABLE
+offline_fixture,CT-003,impact_trail_validation 12 + resource_audit 6,18,Low,control_gap,control_gap 49 does not bind

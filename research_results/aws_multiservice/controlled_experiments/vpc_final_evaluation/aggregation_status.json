@@ -1,0 +1,9 @@
+{
+  "live_runs_directory": {
+    "completed_run_count": 1,
+    "true_positives": 0,
+    "true_negatives": 3,
+    "recall": null
+  },
+  "offline_fixture_directory_seen_by_live_aggregator": []
+}

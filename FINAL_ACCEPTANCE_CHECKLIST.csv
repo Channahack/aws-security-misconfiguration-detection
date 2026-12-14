@@ -1,0 +1,26 @@
+check,result,evidence
+pytest suite,pass,223 passed in 3.84s
+valid synthetic IAM CSV upload,pass,three held-out rows scored Compliant 0.065 Low; Compliant 0.26 Medium; Misconfigured score 1 risk 50 High
+invalid CSV,pass,unreadable.csv rejected as not a CSV
+missing required column,pass,missing has_full_admin named in the error
+filtered CloudTrail FAIL export,pass,14 rows; all CloudTrail FAIL; EXP-CT-H beta control_gap 31 Medium
+held-out threshold 0.95 counts,pass,200 assessed; 35 predicted misconfigured; accuracy 0.875; F1 0.737; 25 false negatives
+all labelled profiles threshold 0.95 counts,pass,1000 assessed; 222 predicted misconfigured; accuracy 0.922; F1 0.851; 78 false negatives
+held-out scope explanation at 0.50 and 0.95,pass,200 held-out profiles excluded from model training; training profiles are not described as included
+all labelled scope explanation at 0.50 and 0.95,pass,1000 labelled profiles including 800 training and 200 held-out; not independent held-out performance
+threshold does not change the scope sentence,pass,same scope sentence at 0.50 and 0.95 within each scope
+both risk heuristics selected in the browser,pass,IAM weights and multi-service bands rendered separately
+all 16 pages,pass,research mode and no traceback
+missing file without deleting evidence,pass,absent fixture reported; COMBINED_RESEARCH_LIMITATIONS.md still present
+protected explanation module unchanged,pass,src/explanations.py 50753cdcb36f390a503b3214dbbe7a7862e078742e7f83924e4571fe77f42f19 17538 bytes
+approved interface manifest,pass,README.md app.py assets/styles.css src/ui.py views/overview.py match the approved hashes
+combined evaluation hashes,pass,43 matched 0 failed
+pre-consolidation hashes,pass,398 matched 5 mismatched 0 missing; mismatches are the five approved interface files
+archived pre-integration overview,pass,6d84c3909561583074ac92ea9d6899c247a18f224a7a721adfa2345607e04f26 9901 bytes
+live approval flags,pass,approval_flags_are_false is true
+AWS API calls during this correction,pass,none made
+supervisor package overwritten,pass,not overwritten
+ten unrecovered publication files,limitation,exact publication bytes remain unrecovered
+alphabetical IAM band chart,limitation,src/charts.py was not edited
+ethics approval file,limitation,not found and not inspected
+live IAM rule evaluation,limitation,IAM-001 IAM-002 and IAM-003 have no live evaluation

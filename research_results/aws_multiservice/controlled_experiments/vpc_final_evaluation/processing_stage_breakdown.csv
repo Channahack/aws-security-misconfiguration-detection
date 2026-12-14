@@ -1,0 +1,5 @@
+evidence_class,experiment_id,fixture_construction_ms,rule_evaluation_ms,risk_scoring_ms,end_to_end_local_ms,stage_sum_ms,residual_ms
+offline_configuration_fixture,EXP-VPC-B,0.003,0.022,0.026,0.057,0.051,0.006
+offline_configuration_fixture,EXP-VPC-C,0.001,0.020,0.021,0.045,0.042,0.003
+offline_configuration_fixture,EXP-VPC-D,0.001,0.015,0.022,0.040,0.038,0.002
+offline_configuration_fixture,EXP-VPC-E,0.001,0.012,0.018,0.033,0.031,0.002

@@ -1,0 +1,157 @@
+{
+  "warmup_iterations": 5,
+  "measured_iterations": 30,
+  "samples": [
+    {
+      "rule_evaluation_ms": 0.022,
+      "risk_scoring_ms": 0.026,
+      "end_to_end_local_ms": 0.048
+    },
+    {
+      "rule_evaluation_ms": 0.024,
+      "risk_scoring_ms": 0.029,
+      "end_to_end_local_ms": 0.052
+    },
+    {
+      "rule_evaluation_ms": 0.023,
+      "risk_scoring_ms": 0.027,
+      "end_to_end_local_ms": 0.05
+    },
+    {
+      "rule_evaluation_ms": 0.022,
+      "risk_scoring_ms": 0.027,
+      "end_to_end_local_ms": 0.049
+    },
+    {
+      "rule_evaluation_ms": 0.022,
+      "risk_scoring_ms": 0.027,
+      "end_to_end_local_ms": 0.049
+    },
+    {
+      "rule_evaluation_ms": 0.023,
+      "risk_scoring_ms": 0.026,
+      "end_to_end_local_ms": 0.049
+    },
+    {
+      "rule_evaluation_ms": 0.023,
+      "risk_scoring_ms": 0.027,
+      "end_to_end_local_ms": 0.049
+    },
+    {
+      "rule_evaluation_ms": 0.022,
+      "risk_scoring_ms": 0.027,
+      "end_to_end_local_ms": 0.049
+    },
+    {
+      "rule_evaluation_ms": 0.022,
+      "risk_scoring_ms": 0.027,
+      "end_to_end_local_ms": 0.049
+    },
+    {
+      "rule_evaluation_ms": 0.022,
+      "risk_scoring_ms": 0.027,
+      "end_to_end_local_ms": 0.049
+    },
+    {
+      "rule_evaluation_ms": 0.022,
+      "risk_scoring_ms": 0.027,
+      "end_to_end_local_ms": 0.048
+    },
+    {
+      "rule_evaluation_ms": 0.021,
+      "risk_scoring_ms": 0.027,
+      "end_to_end_local_ms": 0.048
+    },
+    {
+      "rule_evaluation_ms": 0.021,
+      "risk_scoring_ms": 0.026,
+      "end_to_end_local_ms": 0.047
+    },
+    {
+      "rule_evaluation_ms": 0.021,
+      "risk_scoring_ms": 0.026,
+      "end_to_end_local_ms": 0.047
+    },
+    {
+      "rule_evaluation_ms": 0.021,
+      "risk_scoring_ms": 0.026,
+      "end_to_end_local_ms": 0.047
+    },
+    {
+      "rule_evaluation_ms": 0.021,
+      "risk_scoring_ms": 0.026,
+      "end_to_end_local_ms": 0.047
+    },
+    {
+      "rule_evaluation_ms": 0.021,
+      "risk_scoring_ms": 0.026,
+      "end_to_end_local_ms": 0.047
+    },
+    {
+      "rule_evaluation_ms": 0.021,
+      "risk_scoring_ms": 0.026,
+      "end_to_end_local_ms": 0.047
+    },
+    {
+      "rule_evaluation_ms": 0.021,
+      "risk_scoring_ms": 0.026,
+      "end_to_end_local_ms": 0.047
+    },
+    {
+      "rule_evaluation_ms": 0.025,
+      "risk_scoring_ms": 0.026,
+      "end_to_end_local_ms": 0.05
+    },
+    {
+      "rule_evaluation_ms": 0.021,
+      "risk_scoring_ms": 0.026,
+      "end_to_end_local_ms": 0.046
+    },
+    {
+      "rule_evaluation_ms": 0.021,
+      "risk_scoring_ms": 0.026,
+      "end_to_end_local_ms": 0.046
+    },
+    {
+      "rule_evaluation_ms": 0.02,
+      "risk_scoring_ms": 0.026,
+      "end_to_end_local_ms": 0.046
+    },
+    {
+      "rule_evaluation_ms": 0.02,
+      "risk_scoring_ms": 0.027,
+      "end_to_end_local_ms": 0.047
+    },
+    {
+      "rule_evaluation_ms": 0.021,
+      "risk_scoring_ms": 0.026,
+      "end_to_end_local_ms": 0.047
+    },
+    {
+      "rule_evaluation_ms": 0.021,
+      "risk_scoring_ms": 0.026,
+      "end_to_end_local_ms": 0.047
+    },
+    {
+      "rule_evaluation_ms": 0.021,
+      "risk_scoring_ms": 0.026,
+      "end_to_end_local_ms": 0.046
+    },
+    {
+      "rule_evaluation_ms": 0.021,
+      "risk_scoring_ms": 0.026,
+      "end_to_end_local_ms": 0.046
+    },
+    {
+      "rule_evaluation_ms": 0.021,
+      "risk_scoring_ms": 0.025,
+      "end_to_end_local_ms": 0.046
+    },
+    {
+      "rule_evaluation_ms": 0.025,
+      "risk_scoring_ms": 0.026,
+      "end_to_end_local_ms": 0.051
+    }
+  ],
+  "timer_note": "5 untimed warm-up iterations are excluded. 30 measured iterations follow. File writing and AWS calls are outside the samples. There were no AWS calls."
+}

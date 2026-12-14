@@ -1,0 +1,703 @@
+{
+  "label": "INDEPENDENT IAM GROUND TRUTH. Assigned from the written rule specifications and the published weight table. Not scanner output and not the IAM machine-learning labels.",
+  "positive_class": "FAIL",
+  "negative_class": "PASS",
+  "score_basis": "FAIL rows use the unchanged multi-service weights. IAM-001 adds permission 15, impact 30 and identity 8, total 53, High, misconfiguration cap 100. IAM-002 adds permission 30, impact 25 and identity 8, total 63, High, permission-indicator cap 74. IAM-003 adds permission 10, impact 15 and identity 8, total 33, Medium, misconfiguration cap 100. No fixture sets a production environment. PASS, UNKNOWN, ERROR and NOT_APPLICABLE are not scored.",
+  "separation_note": "These rows are not added to the 1,000-profile synthetic IAM machine-learning evaluation.",
+  "cases": [
+    {
+      "case_id": "EXP-IAM-A",
+      "title": "Console with MFA, one restricted inline allow, and a 30-day active key",
+      "expected": [
+        {
+          "rule_id": "IAM-001",
+          "resource_id": "fixture-console-mfa",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "Console access is present and one MFA device is listed."
+        },
+        {
+          "rule_id": "IAM-002",
+          "resource_id": "fixture-console-mfa",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "The only allow is s3:GetObject on one object. It is not an explicit broad-admin indicator."
+        },
+        {
+          "rule_id": "IAM-003",
+          "resource_id": "fixture-console-mfa/synthetic-key-recent",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "The active key is 30 days old at the 90-day threshold."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-IAM-B",
+      "title": "Console without MFA, an AdministratorAccess policy name, and an old active key",
+      "expected": [
+        {
+          "rule_id": "IAM-001",
+          "resource_id": "fixture-no-mfa",
+          "status": "FAIL",
+          "finding_class": "misconfiguration",
+          "priority_score": 53,
+          "priority_band": "High",
+          "metrics": "binary",
+          "rationale": "Console access is present and the MFA device list is empty."
+        },
+        {
+          "rule_id": "IAM-002",
+          "resource_id": "fixture-no-mfa",
+          "status": "FAIL",
+          "finding_class": "permission_indicator",
+          "priority_score": 63,
+          "priority_band": "High",
+          "metrics": "binary",
+          "rationale": "The attached policy name is AdministratorAccess. The document is not required for that indicator."
+        },
+        {
+          "rule_id": "IAM-003",
+          "resource_id": "fixture-no-mfa/synthetic-key-old",
+          "status": "FAIL",
+          "finding_class": "misconfiguration",
+          "priority_score": 33,
+          "priority_band": "Medium",
+          "metrics": "binary",
+          "rationale": "The active key was created on 2025-12-01, which is older than 90 days on the experiment clock."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-IAM-C",
+      "title": "No console login profile, an attached restricted policy, and an inactive old key",
+      "expected": [
+        {
+          "rule_id": "IAM-001",
+          "resource_id": "fixture-no-console",
+          "status": "NOT_APPLICABLE",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "No login profile means the console MFA rule does not apply."
+        },
+        {
+          "rule_id": "IAM-002",
+          "resource_id": "fixture-no-console",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "The attached document allows one S3 action on one object."
+        },
+        {
+          "rule_id": "IAM-003",
+          "resource_id": "fixture-no-console/synthetic-key-inactive",
+          "status": "NOT_APPLICABLE",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "An inactive key is outside IAM-003, including when it is old."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-IAM-D",
+      "title": "Inline Allow on action star and resource star, with no access keys",
+      "expected": [
+        {
+          "rule_id": "IAM-001",
+          "resource_id": "fixture-inline-star",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "Console access and one MFA device are present."
+        },
+        {
+          "rule_id": "IAM-002",
+          "resource_id": "fixture-inline-star",
+          "status": "FAIL",
+          "finding_class": "permission_indicator",
+          "priority_score": 63,
+          "priority_band": "High",
+          "metrics": "binary",
+          "rationale": "An inline Allow sets Action * and Resource *."
+        },
+        {
+          "rule_id": "IAM-003",
+          "resource_id": "fixture-inline-star",
+          "status": "NOT_APPLICABLE",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "A user with no access keys is outside IAM-003."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-IAM-E",
+      "title": "Group inline iam star, and an active key exactly 90 days old",
+      "expected": [
+        {
+          "rule_id": "IAM-001",
+          "resource_id": "fixture-group-iam",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "Console access and one MFA device are present."
+        },
+        {
+          "rule_id": "IAM-002",
+          "resource_id": "fixture-group-iam",
+          "status": "FAIL",
+          "finding_class": "permission_indicator",
+          "priority_score": 63,
+          "priority_band": "High",
+          "metrics": "binary",
+          "rationale": "A group inline Allow sets iam:* and Resource *."
+        },
+        {
+          "rule_id": "IAM-003",
+          "resource_id": "fixture-group-iam/synthetic-key-exact-90",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "Age equal to 90 days is not greater than the threshold, so the key passes."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-IAM-F",
+      "title": "A Deny star does not create an indicator, and an active key is one second over 90 days",
+      "expected": [
+        {
+          "rule_id": "IAM-001",
+          "resource_id": "fixture-deny-star",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "Console access and one MFA device are present."
+        },
+        {
+          "rule_id": "IAM-002",
+          "resource_id": "fixture-deny-star",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "Deny statements are ignored, and the remaining allow is restricted."
+        },
+        {
+          "rule_id": "IAM-003",
+          "resource_id": "fixture-deny-star/synthetic-key-over-90",
+          "status": "FAIL",
+          "finding_class": "misconfiguration",
+          "priority_score": 33,
+          "priority_band": "Medium",
+          "metrics": "binary",
+          "rationale": "The active key is 90 days plus one second, which is greater than the threshold."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-IAM-G",
+      "title": "An attached document contains iam star among other actions, with one recent and one old active key",
+      "expected": [
+        {
+          "rule_id": "IAM-001",
+          "resource_id": "fixture-attached-star",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "Console access and one MFA device are present."
+        },
+        {
+          "rule_id": "IAM-002",
+          "resource_id": "fixture-attached-star",
+          "status": "FAIL",
+          "finding_class": "permission_indicator",
+          "priority_score": 63,
+          "priority_band": "High",
+          "metrics": "binary",
+          "rationale": "The attached document allows iam:* on Resource *."
+        },
+        {
+          "rule_id": "IAM-003",
+          "resource_id": "fixture-attached-star/synthetic-key-recent",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "This active key is 30 days old."
+        },
+        {
+          "rule_id": "IAM-003",
+          "resource_id": "fixture-attached-star/synthetic-key-old",
+          "status": "FAIL",
+          "finding_class": "misconfiguration",
+          "priority_score": 33,
+          "priority_band": "Medium",
+          "metrics": "binary",
+          "rationale": "This active key is older than 90 days. The recent key does not clear it."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-IAM-H",
+      "title": "Console, policy and access-key fields were not collected",
+      "expected": [
+        {
+          "rule_id": "IAM-001",
+          "resource_id": "fixture-missing",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "Console access was not collected."
+        },
+        {
+          "rule_id": "IAM-002",
+          "resource_id": "fixture-missing",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "Policy configuration was not collected."
+        },
+        {
+          "rule_id": "IAM-003",
+          "resource_id": "fixture-missing",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "Access-key metadata was not collected."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-IAM-I",
+      "title": "GetLoginProfile, policy collection and ListAccessKeys each return AccessDenied",
+      "expected": [
+        {
+          "rule_id": "IAM-001",
+          "resource_id": "fixture-field-denied",
+          "status": "ERROR",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "AccessDenied on GetLoginProfile is an error, not absence of a login profile."
+        },
+        {
+          "rule_id": "IAM-002",
+          "resource_id": "fixture-field-denied",
+          "status": "ERROR",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "A failed policy read with no confirmed indicator is an error, not a pass."
+        },
+        {
+          "rule_id": "IAM-003",
+          "resource_id": "fixture-field-denied",
+          "status": "ERROR",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "A failed key list is an error, not a user with no keys."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-IAM-J",
+      "title": "GetUser returns AccessDenied for the named user",
+      "expected": [
+        {
+          "rule_id": "IAM-001",
+          "resource_id": "fixture-identity-denied",
+          "status": "ERROR",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "An identity read failure blocks the user assessment."
+        },
+        {
+          "rule_id": "IAM-002",
+          "resource_id": "fixture-identity-denied",
+          "status": "ERROR",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "An identity read failure blocks the user assessment."
+        },
+        {
+          "rule_id": "IAM-003",
+          "resource_id": "fixture-identity-denied",
+          "status": "ERROR",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "An identity read failure blocks the user assessment."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-IAM-K",
+      "title": "The IAM section collection fails with AccessDenied before any user is returned",
+      "expected": [
+        {
+          "rule_id": "IAM-001",
+          "resource_id": "authorised-scope",
+          "status": "ERROR",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "A section API failure is not a compliant account."
+        },
+        {
+          "rule_id": "IAM-002",
+          "resource_id": "authorised-scope",
+          "status": "ERROR",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "A section API failure is not a compliant account."
+        },
+        {
+          "rule_id": "IAM-003",
+          "resource_id": "authorised-scope",
+          "status": "ERROR",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "A section API failure is not a compliant account."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-IAM-L",
+      "title": "An uninterpretable inline document, with an active key exactly at a 30-day configured threshold",
+      "expected": [
+        {
+          "rule_id": "IAM-001",
+          "resource_id": "fixture-unreadable",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "Console access and one MFA device are present."
+        },
+        {
+          "rule_id": "IAM-002",
+          "resource_id": "fixture-unreadable",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "A document that is not a policy object cannot be interpreted, and no admin indicator was confirmed."
+        },
+        {
+          "rule_id": "IAM-003",
+          "resource_id": "fixture-unreadable/synthetic-key-exact-30",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "At a configured 30-day threshold, an age of exactly 30 days passes."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-IAM-M",
+      "title": "s3 star on resource star is outside IAM-002, with no console profile and no keys",
+      "expected": [
+        {
+          "rule_id": "IAM-001",
+          "resource_id": "fixture-s3-star",
+          "status": "NOT_APPLICABLE",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "No login profile."
+        },
+        {
+          "rule_id": "IAM-002",
+          "resource_id": "fixture-s3-star",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "s3:* is outside this rule. Only Action *, iam:* and AdministratorAccess are indicators."
+        },
+        {
+          "rule_id": "IAM-003",
+          "resource_id": "fixture-s3-star",
+          "status": "NOT_APPLICABLE",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "The user has no access keys."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-IAM-N",
+      "title": "NotAction is ignored, console access has no MFA, and the only key is inactive",
+      "expected": [
+        {
+          "rule_id": "IAM-001",
+          "resource_id": "fixture-notaction",
+          "status": "FAIL",
+          "finding_class": "misconfiguration",
+          "priority_score": 53,
+          "priority_band": "High",
+          "metrics": "binary",
+          "rationale": "Console access is present and no MFA device is listed."
+        },
+        {
+          "rule_id": "IAM-002",
+          "resource_id": "fixture-notaction",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "NotAction is outside IAM-002, so this allow is not an indicator."
+        },
+        {
+          "rule_id": "IAM-003",
+          "resource_id": "fixture-notaction/synthetic-key-inactive",
+          "status": "NOT_APPLICABLE",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "The only key is inactive."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-IAM-O",
+      "title": "IAM collection was not authorised",
+      "expected": [
+        {
+          "rule_id": "IAM-001",
+          "resource_id": "authorised-scope",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "An unauthorised service is not a compliant result."
+        },
+        {
+          "rule_id": "IAM-002",
+          "resource_id": "authorised-scope",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "An unauthorised service is not a compliant result."
+        },
+        {
+          "rule_id": "IAM-003",
+          "resource_id": "authorised-scope",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "An unauthorised service is not a compliant result."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-IAM-P",
+      "title": "The named scope contains no user",
+      "expected": [
+        {
+          "rule_id": "IAM-001",
+          "resource_id": "authorised-scope",
+          "status": "NOT_APPLICABLE",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "An empty named scope is not an assessed user and is not a pass."
+        },
+        {
+          "rule_id": "IAM-002",
+          "resource_id": "authorised-scope",
+          "status": "NOT_APPLICABLE",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "An empty named scope is not an assessed user and is not a pass."
+        },
+        {
+          "rule_id": "IAM-003",
+          "resource_id": "authorised-scope",
+          "status": "NOT_APPLICABLE",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "An empty named scope is not an assessed user and is not a pass."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-IAM-Q",
+      "title": "Configured threshold of 30 days, with an active key one second older than 30 days",
+      "expected": [
+        {
+          "rule_id": "IAM-001",
+          "resource_id": "fixture-threshold-30",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "Console access and one MFA device are present."
+        },
+        {
+          "rule_id": "IAM-002",
+          "resource_id": "fixture-threshold-30",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "The only allow is restricted."
+        },
+        {
+          "rule_id": "IAM-003",
+          "resource_id": "fixture-threshold-30/synthetic-key-over-30",
+          "status": "FAIL",
+          "finding_class": "misconfiguration",
+          "priority_score": 33,
+          "priority_band": "Medium",
+          "metrics": "binary",
+          "rationale": "The configured threshold is 30 days and the key is 30 days plus one second."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-IAM-R",
+      "title": "MFA configuration was not collected for a console user, and an active key has no create date",
+      "expected": [
+        {
+          "rule_id": "IAM-001",
+          "resource_id": "fixture-partial",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "Console access is present, but the MFA list was not collected."
+        },
+        {
+          "rule_id": "IAM-002",
+          "resource_id": "fixture-partial",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "The only allow is restricted."
+        },
+        {
+          "rule_id": "IAM-003",
+          "resource_id": "fixture-partial/synthetic-key-undated",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "An active key without CreateDate cannot be aged."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-IAM-S",
+      "title": "ListMFADevices returns AccessDenied after a login profile was confirmed",
+      "expected": [
+        {
+          "rule_id": "IAM-001",
+          "resource_id": "fixture-mfa-denied",
+          "status": "ERROR",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "An MFA read failure is not a pass and is not treated as no MFA device."
+        },
+        {
+          "rule_id": "IAM-002",
+          "resource_id": "fixture-mfa-denied",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "The only allow is restricted."
+        },
+        {
+          "rule_id": "IAM-003",
+          "resource_id": "fixture-mfa-denied/synthetic-key-recent",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "The active key is 30 days old."
+        }
+      ]
+    }
+  ]
+}

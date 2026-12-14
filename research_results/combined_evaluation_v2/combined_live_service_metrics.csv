@@ -1,0 +1,6 @@
+service,assessments,binary,excluded,tp,tn,fp,fn,accuracy,precision,recall,f1,specificity,false_positive_rate,false_negative_rate,coverage_percent,independent_samples
+IAM,3,2,1,0,2,0,0,1.000 (2/2),undefined,undefined,undefined,1.000 (2/2),0.000 (0/2),undefined,66.6667,1 named user
+S3,9,9,0,2,7,0,0,1.000 (9/9),1.000 (2/2),1.000 (2/2),1.000,1.000 (7/7),0.000 (0/7),0.000 (0/2),100.0000,"1 bucket, 3 states"
+VPC,3,3,0,0,3,0,0,1.000 (3/3),undefined,undefined,undefined,1.000 (3/3),0.000 (0/3),undefined,100.0000,1 security group
+EC2,3,3,0,0,3,0,0,1.000 (3/3),undefined,undefined,undefined,1.000 (3/3),0.000 (0/3),undefined,100.0000,1 instance
+CloudTrail,3,2,1,2,0,0,0,1.000 (2/2),1.000 (2/2),1.000 (2/2),1.000,undefined,undefined,0.000 (0/2),66.6667,1 account inventory

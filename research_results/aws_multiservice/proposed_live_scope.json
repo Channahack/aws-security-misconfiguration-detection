@@ -1,0 +1,30 @@
+{
+  "label": "PREPARED LIVE READ-ONLY VALIDATION SCOPE — NOT APPROVED",
+  "operator_approved": false,
+  "expected_account_id": "",
+  "region": "eu-west-2",
+  "iam_user_names": ["dissertation-scanner"],
+  "s3_bucket_names": [],
+  "s3_empty_inventory_check": true,
+  "ec2_instance_ids": [],
+  "ec2_empty_inventory_check": true,
+  "default_security_group": {
+    "approved": false,
+    "region": "eu-west-2",
+    "group_name": "default",
+    "security_group_ids": []
+  },
+  "cloudtrail": {
+    "approved": false,
+    "scope_mode": "account"
+  },
+  "notes": [
+    "Inspect only the IAM user dissertation-scanner.",
+    "Do not read S3 object contents or bucket configuration.",
+    "Collect only the EC2 inventory count in eu-west-2.",
+    "The completed live run is preserved in live_validation_evidence.json and the timestamped archive. Approval flags are false so that run cannot be repeated without a new decision.",
+    "Do not modify the default security group.",
+    "Supply the account id on the command line. Do not commit it in this file.",
+    "Do not create, modify or delete AWS resources."
+  ]
+}

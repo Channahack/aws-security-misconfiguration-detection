@@ -1,0 +1,29 @@
+{
+  "Policy": {
+    "PolicyName": "DissertationSecurityReadOnly",
+    "Arn": "arn:aws:iam::[redacted]:policy/DissertationSecurityReadOnly",
+    "Path": "/",
+    "DefaultVersionId": "v2",
+    "AttachmentCount": 1,
+    "PermissionsBoundaryUsageCount": 0,
+    "IsAttachable": true,
+    "Description": "MFA-protected read-only AWS security configuration inspection for MSc dissertation research covering IAM, S3, EC2, VPC and CloudTrail.",
+    "CreateDate": "2026-12-05T00:05:57+00:00",
+    "UpdateDate": "2026-12-06T02:05:17+00:00",
+    "Tags": [
+      {
+        "Key": "Project",
+        "Value": "Dissertation"
+      },
+      {
+        "Key": "Environment",
+        "Value": "ResearchLab"
+      },
+      {
+        "Key": "Purpose",
+        "Value": "SecurityResearch"
+      }
+    ]
+  },
+  "redaction": "The account identifier and policy identifier in the original GetPolicy response were removed. The original file is unchanged."
+}

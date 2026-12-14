@@ -1,0 +1,4 @@
+case_id,rule_id,resource_id,assessment_status,finding_class,priority_score,priority_band,exposure
+EXP-EC2-A,EC2-001,i-0e1a4f1e57494a259,PASS,none,,not_scored,none
+EXP-EC2-A,EC2-002,vol-088ff2cfa994d8432,PASS,none,,not_scored,none
+EXP-EC2-A,EC2-003,i-0e1a4f1e57494a259,PASS,none,,not_scored,none

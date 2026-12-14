@@ -1,0 +1,21 @@
+model,fold,accuracy,precision,recall,f1,origin
+Logistic Regression,1,0.91875,1.0,0.7291666666666666,0.8433734939759037,recomputed_with_clone_of_saved_pipeline_on_training_partition; not stored in the original notebook export
+Logistic Regression,2,0.94375,1.0,0.8125,0.896551724137931,recomputed_with_clone_of_saved_pipeline_on_training_partition; not stored in the original notebook export
+Logistic Regression,3,0.91875,0.972972972972973,0.75,0.8470588235294118,recomputed_with_clone_of_saved_pipeline_on_training_partition; not stored in the original notebook export
+Logistic Regression,4,0.9375,1.0,0.7916666666666666,0.8837209302325582,recomputed_with_clone_of_saved_pipeline_on_training_partition; not stored in the original notebook export
+Logistic Regression,5,0.91875,0.9487179487179487,0.7708333333333334,0.8505747126436781,recomputed_with_clone_of_saved_pipeline_on_training_partition; not stored in the original notebook export
+Decision Tree,1,0.91875,0.8723404255319149,0.8541666666666666,0.8631578947368421,recomputed_with_clone_of_saved_pipeline_on_training_partition; not stored in the original notebook export
+Decision Tree,2,0.9125,0.84,0.875,0.8571428571428571,recomputed_with_clone_of_saved_pipeline_on_training_partition; not stored in the original notebook export
+Decision Tree,3,0.9125,0.9047619047619048,0.7916666666666666,0.8444444444444444,recomputed_with_clone_of_saved_pipeline_on_training_partition; not stored in the original notebook export
+Decision Tree,4,0.89375,0.8604651162790697,0.7708333333333334,0.8131868131868132,recomputed_with_clone_of_saved_pipeline_on_training_partition; not stored in the original notebook export
+Decision Tree,5,0.89375,0.8163265306122449,0.8333333333333334,0.8247422680412371,recomputed_with_clone_of_saved_pipeline_on_training_partition; not stored in the original notebook export
+Random Forest,1,0.93125,0.9302325581395349,0.8333333333333334,0.8791208791208791,recomputed_with_clone_of_saved_pipeline_on_training_partition; not stored in the original notebook export
+Random Forest,2,0.95,0.9347826086956522,0.8958333333333334,0.9148936170212766,recomputed_with_clone_of_saved_pipeline_on_training_partition; not stored in the original notebook export
+Random Forest,3,0.925,0.9285714285714286,0.8125,0.8666666666666667,recomputed_with_clone_of_saved_pipeline_on_training_partition; not stored in the original notebook export
+Random Forest,4,0.95,0.9545454545454546,0.875,0.9130434782608695,recomputed_with_clone_of_saved_pipeline_on_training_partition; not stored in the original notebook export
+Random Forest,5,0.9375,0.9130434782608695,0.875,0.8936170212765957,recomputed_with_clone_of_saved_pipeline_on_training_partition; not stored in the original notebook export
+Gradient Boosting,1,0.94375,0.975609756097561,0.8333333333333334,0.898876404494382,recomputed_with_clone_of_saved_pipeline_on_training_partition; not stored in the original notebook export
+Gradient Boosting,2,0.93125,0.9111111111111111,0.8541666666666666,0.8817204301075269,recomputed_with_clone_of_saved_pipeline_on_training_partition; not stored in the original notebook export
+Gradient Boosting,3,0.94375,1.0,0.8125,0.896551724137931,recomputed_with_clone_of_saved_pipeline_on_training_partition; not stored in the original notebook export
+Gradient Boosting,4,0.9375,0.975,0.8125,0.8863636363636364,recomputed_with_clone_of_saved_pipeline_on_training_partition; not stored in the original notebook export
+Gradient Boosting,5,0.9375,1.0,0.7916666666666666,0.8837209302325582,recomputed_with_clone_of_saved_pipeline_on_training_partition; not stored in the original notebook export

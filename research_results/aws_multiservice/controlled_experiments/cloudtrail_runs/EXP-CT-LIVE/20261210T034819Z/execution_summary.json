@@ -1,0 +1,114 @@
+{
+  "executed": true,
+  "evidence_label": "CONTROLLED CLOUDTRAIL EXPERIMENT EVIDENCE. Not an offline fixture. Not IAM, S3, VPC or EC2 evidence.",
+  "experiment_id": "EXP-CT-LIVE",
+  "valid_for_accuracy": true,
+  "invalid_reason": "",
+  "outcomes": [
+    {
+      "case_id": "EXP-CT-LIVE",
+      "rule_id": "CT-001",
+      "resource_id": "account",
+      "assessment_status": "FAIL",
+      "finding_class": "control_gap",
+      "exposure": "none",
+      "priority_score": 31,
+      "priority_band": "Medium",
+      "priority_cap_applied": "",
+      "components": {
+        "impact_trail_absent": 25,
+        "resource_audit": 6
+      }
+    },
+    {
+      "case_id": "EXP-CT-LIVE",
+      "rule_id": "CT-002",
+      "resource_id": "account",
+      "assessment_status": "FAIL",
+      "finding_class": "control_gap",
+      "exposure": "none",
+      "priority_score": 21,
+      "priority_band": "Low",
+      "priority_cap_applied": "",
+      "components": {
+        "impact_trail_region": 15,
+        "resource_audit": 6
+      }
+    },
+    {
+      "case_id": "EXP-CT-LIVE",
+      "rule_id": "CT-003",
+      "resource_id": "account",
+      "assessment_status": "NOT_APPLICABLE",
+      "finding_class": "none",
+      "exposure": "none",
+      "priority_score": null,
+      "priority_band": "not_scored",
+      "priority_cap_applied": "",
+      "components": {}
+    }
+  ],
+  "aws_call_count": 3,
+  "identity": {
+    "status": "authenticated",
+    "user_name": "dissertation-scanner",
+    "account_matched": true
+  },
+  "started_at": "2026-12-10T03:48:19Z",
+  "finished_at": "2026-12-10T03:48:20Z",
+  "authentication_ms": 420.008,
+  "collection_ms": 348.956,
+  "verification_ms": 0.003,
+  "evaluation_ms": 0.06,
+  "scoring_ms": 0.064,
+  "end_to_end_ms": 774.088,
+  "historical_evidence_modified": false,
+  "offline_fixtures_combined": false,
+  "comparisons": [
+    {
+      "case_id": "EXP-CT-LIVE",
+      "rule_id": "CT-001",
+      "resource_id": "account",
+      "expected_status": "FAIL",
+      "actual_status": "FAIL",
+      "classification": "TP",
+      "metrics_inclusion": "binary",
+      "exclusion_reason": ""
+    },
+    {
+      "case_id": "EXP-CT-LIVE",
+      "rule_id": "CT-002",
+      "resource_id": "account",
+      "expected_status": "FAIL",
+      "actual_status": "FAIL",
+      "classification": "TP",
+      "metrics_inclusion": "binary",
+      "exclusion_reason": ""
+    },
+    {
+      "case_id": "EXP-CT-LIVE",
+      "rule_id": "CT-003",
+      "resource_id": "account",
+      "expected_status": "NOT_APPLICABLE",
+      "actual_status": "NOT_APPLICABLE",
+      "classification": "",
+      "metrics_inclusion": "excluded",
+      "exclusion_reason": "NOT_APPLICABLE is excluded from the binary confusion matrix"
+    }
+  ],
+  "assessment_coverage": {
+    "assessments": 3,
+    "binary_included": 2,
+    "excluded": 1,
+    "true_positives": 2,
+    "true_negatives": 0,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "accuracy_percent": 100.0,
+    "exclusion_reasons": {
+      "NOT_APPLICABLE is excluded from the binary confusion matrix": 1
+    }
+  },
+  "pagination": "ListTrails is paginated. The account inventory is complete only after every page. DescribeTrails has no continuation token and is not an account inventory.",
+  "home_region_restriction": "eu-west-2"
+}

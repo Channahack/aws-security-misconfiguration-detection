@@ -1,0 +1,18 @@
+profile_id,ground_truth_label,vulnerabilities,entity_type,environment,risk_score,risk_level,pred_logistic_regression,pred_decision_tree,pred_random_forest,pred_gradient_boosting,false_alarm_logistic_regression,false_alarm_decision_tree,false_alarm_random_forest,false_alarm_gradient_boosting,n_models_false_alarm,false_alarm_models,has_missing_encryption,has_wildcard_resource,has_no_mfa_on_privileged,has_no_condition_constraints,other_vulnerability_tags,annotation_role
+ee23f19b-0a4b-486c-aa02-15f974c715c5,0,,role,sandbox,20.0,Medium,0,1,1,0,0,1,1,0,2,Decision Tree; Random Forest,0,0,0,0,,retrospective evaluation only; not a model input
+ef9cda26-4ce3-40d2-a67c-5e75d0625519,0,,role,sandbox,20.0,Medium,0,1,1,0,0,1,1,0,2,Decision Tree; Random Forest,0,0,0,0,,retrospective evaluation only; not a model input
+feefa71b-e7bf-4ad6-8f43-fa66d12dd6d6,0,,role,dev,20.0,Medium,0,1,1,0,0,1,1,0,2,Decision Tree; Random Forest,0,0,0,0,,retrospective evaluation only; not a model input
+010abc70-5b2a-4125-b77e-a53e300c4761,0,,role,sandbox,20.0,Medium,0,0,1,0,0,0,1,0,1,Random Forest,0,0,0,0,,retrospective evaluation only; not a model input
+0ccf8b41-2e30-48fa-b66f-ff2c6e88b985,0,,user,prod,25.0,Medium,0,1,0,0,0,1,0,0,1,Decision Tree,0,0,0,0,,retrospective evaluation only; not a model input
+11da9a9e-d075-4cb4-a149-5854e515d94d,0,,user,sandbox,0.0,Low,0,1,0,0,0,1,0,0,1,Decision Tree,0,0,0,0,,retrospective evaluation only; not a model input
+25b96d84-17c4-4fa7-9bc1-9f0b4ff381d7,0,,role,staging,0.0,Low,0,1,0,0,0,1,0,0,1,Decision Tree,0,0,0,0,,retrospective evaluation only; not a model input
+2a961705-3986-4bab-83be-aea8ba4a32f9,0,,role,sandbox,20.0,Medium,0,0,1,0,0,0,1,0,1,Random Forest,0,0,0,0,,retrospective evaluation only; not a model input
+570da35e-9912-48da-b86d-96f57115f219,0,,user,staging,20.0,Medium,0,1,0,0,0,1,0,0,1,Decision Tree,0,0,0,0,,retrospective evaluation only; not a model input
+7432e1fc-959b-4a7e-8bc7-04bba8c74a5f,0,,role,sandbox,10.0,Low,0,1,0,0,0,1,0,0,1,Decision Tree,0,0,0,0,,retrospective evaluation only; not a model input
+857c93f6-a7c5-4bbb-8963-bb60000ee68a,0,,user,sandbox,20.0,Medium,0,0,0,1,0,0,0,1,1,Gradient Boosting,0,0,0,0,,retrospective evaluation only; not a model input
+a017511e-d562-403a-9847-1b6fcbee24c3,0,,role,staging,20.0,Medium,0,0,1,0,0,0,1,0,1,Random Forest,0,0,0,0,,retrospective evaluation only; not a model input
+b2245455-156b-45f7-a886-5a02c1ee9993,0,,user,prod,25.0,Medium,0,1,0,0,0,1,0,0,1,Decision Tree,0,0,0,0,,retrospective evaluation only; not a model input
+b5c46bb6-368b-4aca-b92a-4a8a90c102c3,0,,user,dev,10.0,Low,0,1,0,0,0,1,0,0,1,Decision Tree,0,0,0,0,,retrospective evaluation only; not a model input
+cd364e29-176c-46e7-846c-d3c8614b38ab,0,,role,dev,10.0,Low,0,1,0,0,0,1,0,0,1,Decision Tree,0,0,0,0,,retrospective evaluation only; not a model input
+e63cdfb0-7f9c-4abf-b48a-e0ff4d908d3f,0,,user,sandbox,0.0,Low,0,1,0,0,0,1,0,0,1,Decision Tree,0,0,0,0,,retrospective evaluation only; not a model input
+fcc915ae-eeab-4dc0-b815-136720a2c60c,0,,role,staging,0.0,Low,0,1,0,0,0,1,0,0,1,Decision Tree,0,0,0,0,,retrospective evaluation only; not a model input

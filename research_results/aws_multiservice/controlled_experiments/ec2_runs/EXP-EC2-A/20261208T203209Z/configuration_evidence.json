@@ -1,0 +1,50 @@
+{
+  "evidence_label": "CONTROLLED EC2 EXPERIMENT EVIDENCE. Not an offline fixture. Not S3 evidence. Not VPC evidence.",
+  "protocol_deviation": "The selected subnet has an internet gateway route. Public IPv4 assignment is disabled at instance launch. The scanner records that route as an operator-documented condition.",
+  "not_verified_by_scanner": [
+    "Amazon Linux 2023 image name. ec2:DescribeImages is not called.",
+    "CPU credit specification Standard. ec2:DescribeInstanceCreditSpecifications is not called.",
+    "Absence of user data. ec2:DescribeInstanceAttribute is not called.",
+    "KMS alias aws/ebs. kms:DescribeKey and kms:ListAliases are not called. DescribeVolumes KmsKeyId is recorded when it is present.",
+    "The subnet route table. ec2:DescribeRouteTables is not called. The internet-gateway route is operator-documented."
+  ],
+  "problems": [],
+  "instance": {
+    "instance_id": "i-0e1a4f1e57494a259",
+    "name": "dissertation-ec2-security-lab",
+    "instance_type": "t3.micro",
+    "image_id": "ami-0a1a30e5973328b45",
+    "subnet_id": "subnet-0784ab5dc65c33e10",
+    "vpc_id": "vpc-07a1eb52264a86536",
+    "metadata_http_endpoint": "enabled",
+    "metadata_http_tokens": "required",
+    "metadata_hop_limit": 1,
+    "public_ipv4": null,
+    "ipv6_addresses": [],
+    "security_group_ids": [
+      "sg-02abcab7b91af7dd5"
+    ],
+    "key_name": null,
+    "iam_instance_profile_present": false,
+    "monitoring_state": "disabled",
+    "volumes": [
+      {
+        "volume_id": "vol-088ff2cfa994d8432",
+        "encrypted": true,
+        "encryption_collected": true,
+        "encryption_error": null,
+        "size_gib": 8,
+        "volume_type": "gp3",
+        "kms_key_id": "arn:aws:kms:eu-west-2:[account]:key/64afd36c-4023-4e31-a698-681ecab71b10",
+        "delete_on_termination": true
+      }
+    ]
+  },
+  "security_group": {
+    "group_id": "sg-02abcab7b91af7dd5",
+    "group_name": "dissertation-vpc-security-lab",
+    "vpc_id": "vpc-07a1eb52264a86536",
+    "inbound_rule_count": 0,
+    "outbound_rule_count": 0
+  }
+}

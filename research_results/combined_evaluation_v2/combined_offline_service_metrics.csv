@@ -1,0 +1,6 @@
+service,fixtures,assessments,binary,excluded,tp,tn,fp,fn,pooled
+IAM,19,58,30,28,10,20,0,0,no
+VPC,4,12,12,0,5,7,0,0,no
+EC2,27,82,58,24,11,47,0,0,no
+CloudTrail,21,69,39,30,12,27,0,0,no
+S3,no separate offline cohort,not applicable,not applicable,not applicable,not applicable,not applicable,not applicable,not applicable,no

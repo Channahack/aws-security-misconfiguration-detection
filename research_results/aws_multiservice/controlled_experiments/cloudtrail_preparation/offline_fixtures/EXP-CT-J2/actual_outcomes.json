@@ -1,0 +1,65 @@
+{
+  "evidence_label": "OFFLINE CLOUDTRAIL FIXTURE EVIDENCE. Not a live AWS read. Not IAM, S3, VPC or EC2 evidence.",
+  "outcomes": [
+    {
+      "case_id": "EXP-CT-J2",
+      "rule_id": "CT-001",
+      "resource_id": "foreign-multi",
+      "assessment_status": "UNKNOWN",
+      "finding_class": "none",
+      "exposure": "unknown",
+      "priority_score": null,
+      "priority_band": "not_scored",
+      "priority_cap_applied": "",
+      "components": {}
+    },
+    {
+      "case_id": "EXP-CT-J2",
+      "rule_id": "CT-001",
+      "resource_id": "london-single",
+      "assessment_status": "PASS",
+      "finding_class": "none",
+      "exposure": "none",
+      "priority_score": null,
+      "priority_band": "not_scored",
+      "priority_cap_applied": "",
+      "components": {}
+    },
+    {
+      "case_id": "EXP-CT-J2",
+      "rule_id": "CT-002",
+      "resource_id": "account",
+      "assessment_status": "UNKNOWN",
+      "finding_class": "none",
+      "exposure": "unknown",
+      "priority_score": null,
+      "priority_band": "not_scored",
+      "priority_cap_applied": "",
+      "components": {}
+    },
+    {
+      "case_id": "EXP-CT-J2",
+      "rule_id": "CT-003",
+      "resource_id": "foreign-multi",
+      "assessment_status": "PASS",
+      "finding_class": "none",
+      "exposure": "none",
+      "priority_score": null,
+      "priority_band": "not_scored",
+      "priority_cap_applied": "",
+      "components": {}
+    },
+    {
+      "case_id": "EXP-CT-J2",
+      "rule_id": "CT-003",
+      "resource_id": "london-single",
+      "assessment_status": "PASS",
+      "finding_class": "none",
+      "exposure": "none",
+      "priority_score": null,
+      "priority_band": "not_scored",
+      "priority_cap_applied": "",
+      "components": {}
+    }
+  ]
+}

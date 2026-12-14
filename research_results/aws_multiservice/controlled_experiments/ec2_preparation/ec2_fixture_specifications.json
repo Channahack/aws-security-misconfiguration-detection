@@ -1,0 +1,839 @@
+{
+  "label": "EC2 FIXTURE SPECIFICATIONS. Configuration only. Not expected outcomes and not scanner output.",
+  "baseline_configuration": {
+    "metadata_collected": true,
+    "metadata_http_endpoint": "enabled",
+    "metadata_http_tokens": "required",
+    "metadata_hop_limit": 1,
+    "metadata_error": null,
+    "network_collected": true,
+    "public_ipv4": null,
+    "ipv6_addresses": [],
+    "network_error": null,
+    "volumes": [
+      {
+        "volume_id": "vol-ec2labbaseline",
+        "encrypted": true,
+        "encryption_collected": true,
+        "encryption_error": null
+      }
+    ],
+    "volumes_error": null,
+    "identity_error": null
+  },
+  "cases": [
+    {
+      "case_id": "EXP-EC2-A",
+      "title": "Secure baseline",
+      "group": "secure_baseline",
+      "live_candidate": true,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": {
+        "metadata_collected": true,
+        "metadata_http_endpoint": "enabled",
+        "metadata_http_tokens": "required",
+        "metadata_hop_limit": 1,
+        "metadata_error": null,
+        "network_collected": true,
+        "public_ipv4": null,
+        "ipv6_addresses": [],
+        "network_error": null,
+        "volumes": [
+          {
+            "volume_id": "vol-ec2labbaseline",
+            "encrypted": true,
+            "encryption_collected": true,
+            "encryption_error": null
+          }
+        ],
+        "volumes_error": null,
+        "identity_error": null,
+        "instance_id": "i-expec2a",
+        "region": "eu-west-2"
+      }
+    },
+    {
+      "case_id": "EXP-EC2-B",
+      "title": "IMDSv2 optional",
+      "group": "imds",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": {
+        "metadata_collected": true,
+        "metadata_http_endpoint": "enabled",
+        "metadata_http_tokens": "optional",
+        "metadata_hop_limit": 1,
+        "metadata_error": null,
+        "network_collected": true,
+        "public_ipv4": null,
+        "ipv6_addresses": [],
+        "network_error": null,
+        "volumes": [
+          {
+            "volume_id": "vol-ec2labbaseline",
+            "encrypted": true,
+            "encryption_collected": true,
+            "encryption_error": null
+          }
+        ],
+        "volumes_error": null,
+        "identity_error": null,
+        "instance_id": "i-expec2b",
+        "region": "eu-west-2"
+      }
+    },
+    {
+      "case_id": "EXP-EC2-C",
+      "title": "Metadata endpoint disabled",
+      "group": "imds",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": {
+        "metadata_collected": true,
+        "metadata_http_endpoint": "disabled",
+        "metadata_http_tokens": "optional",
+        "metadata_hop_limit": 1,
+        "metadata_error": null,
+        "network_collected": true,
+        "public_ipv4": null,
+        "ipv6_addresses": [],
+        "network_error": null,
+        "volumes": [
+          {
+            "volume_id": "vol-ec2labbaseline",
+            "encrypted": true,
+            "encryption_collected": true,
+            "encryption_error": null
+          }
+        ],
+        "volumes_error": null,
+        "identity_error": null,
+        "instance_id": "i-expec2c",
+        "region": "eu-west-2"
+      }
+    },
+    {
+      "case_id": "EXP-EC2-D",
+      "title": "Hop limit above 1 with required tokens",
+      "group": "imds",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": {
+        "metadata_collected": true,
+        "metadata_http_endpoint": "enabled",
+        "metadata_http_tokens": "required",
+        "metadata_hop_limit": 2,
+        "metadata_error": null,
+        "network_collected": true,
+        "public_ipv4": null,
+        "ipv6_addresses": [],
+        "network_error": null,
+        "volumes": [
+          {
+            "volume_id": "vol-ec2labbaseline",
+            "encrypted": true,
+            "encryption_collected": true,
+            "encryption_error": null
+          }
+        ],
+        "volumes_error": null,
+        "identity_error": null,
+        "instance_id": "i-expec2d",
+        "region": "eu-west-2"
+      }
+    },
+    {
+      "case_id": "EXP-EC2-E",
+      "title": "Metadata options not collected",
+      "group": "missing_evidence",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": {
+        "metadata_collected": false,
+        "metadata_http_endpoint": null,
+        "metadata_http_tokens": null,
+        "metadata_hop_limit": null,
+        "metadata_error": null,
+        "network_collected": true,
+        "public_ipv4": null,
+        "ipv6_addresses": [],
+        "network_error": null,
+        "volumes": [
+          {
+            "volume_id": "vol-ec2labbaseline",
+            "encrypted": true,
+            "encryption_collected": true,
+            "encryption_error": null
+          }
+        ],
+        "volumes_error": null,
+        "identity_error": null,
+        "instance_id": "i-expec2e",
+        "region": "eu-west-2"
+      }
+    },
+    {
+      "case_id": "EXP-EC2-E2",
+      "title": "Metadata collection denied",
+      "group": "collection_error",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": {
+        "metadata_collected": true,
+        "metadata_http_endpoint": "enabled",
+        "metadata_http_tokens": "required",
+        "metadata_hop_limit": 1,
+        "metadata_error": {
+          "class": "access_denied",
+          "code": "UnauthorizedOperation",
+          "operation": "DescribeInstances"
+        },
+        "network_collected": true,
+        "public_ipv4": null,
+        "ipv6_addresses": [],
+        "network_error": null,
+        "volumes": [
+          {
+            "volume_id": "vol-ec2labbaseline",
+            "encrypted": true,
+            "encryption_collected": true,
+            "encryption_error": null
+          }
+        ],
+        "volumes_error": null,
+        "identity_error": null,
+        "instance_id": "i-expec2e2",
+        "region": "eu-west-2"
+      }
+    },
+    {
+      "case_id": "EXP-EC2-F",
+      "title": "Unencrypted EBS volume",
+      "group": "encryption",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": {
+        "metadata_collected": true,
+        "metadata_http_endpoint": "enabled",
+        "metadata_http_tokens": "required",
+        "metadata_hop_limit": 1,
+        "metadata_error": null,
+        "network_collected": true,
+        "public_ipv4": null,
+        "ipv6_addresses": [],
+        "network_error": null,
+        "volumes": [
+          {
+            "volume_id": "vol-ec2labunencrypted",
+            "encrypted": false,
+            "encryption_collected": true,
+            "encryption_error": null
+          }
+        ],
+        "volumes_error": null,
+        "identity_error": null,
+        "instance_id": "i-expec2f",
+        "region": "eu-west-2"
+      }
+    },
+    {
+      "case_id": "EXP-EC2-G",
+      "title": "Mixed encrypted and unencrypted volumes",
+      "group": "encryption",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": {
+        "metadata_collected": true,
+        "metadata_http_endpoint": "enabled",
+        "metadata_http_tokens": "required",
+        "metadata_hop_limit": 1,
+        "metadata_error": null,
+        "network_collected": true,
+        "public_ipv4": null,
+        "ipv6_addresses": [],
+        "network_error": null,
+        "volumes": [
+          {
+            "volume_id": "vol-ec2labencrypted",
+            "encrypted": true,
+            "encryption_collected": true,
+            "encryption_error": null
+          },
+          {
+            "volume_id": "vol-ec2labcleartext",
+            "encrypted": false,
+            "encryption_collected": true,
+            "encryption_error": null
+          }
+        ],
+        "volumes_error": null,
+        "identity_error": null,
+        "instance_id": "i-expec2g",
+        "region": "eu-west-2"
+      }
+    },
+    {
+      "case_id": "EXP-EC2-H",
+      "title": "No collected EBS volumes",
+      "group": "encryption",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": {
+        "metadata_collected": true,
+        "metadata_http_endpoint": "enabled",
+        "metadata_http_tokens": "required",
+        "metadata_hop_limit": 1,
+        "metadata_error": null,
+        "network_collected": true,
+        "public_ipv4": null,
+        "ipv6_addresses": [],
+        "network_error": null,
+        "volumes": [],
+        "volumes_error": null,
+        "identity_error": null,
+        "instance_id": "i-expec2h",
+        "region": "eu-west-2"
+      }
+    },
+    {
+      "case_id": "EXP-EC2-I",
+      "title": "Encryption field unavailable",
+      "group": "missing_evidence",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": {
+        "metadata_collected": true,
+        "metadata_http_endpoint": "enabled",
+        "metadata_http_tokens": "required",
+        "metadata_hop_limit": 1,
+        "metadata_error": null,
+        "network_collected": true,
+        "public_ipv4": null,
+        "ipv6_addresses": [],
+        "network_error": null,
+        "volumes": [
+          {
+            "volume_id": "vol-ec2labunknown",
+            "encrypted": null,
+            "encryption_collected": false,
+            "encryption_error": null
+          }
+        ],
+        "volumes_error": null,
+        "identity_error": null,
+        "instance_id": "i-expec2i",
+        "region": "eu-west-2"
+      }
+    },
+    {
+      "case_id": "EXP-EC2-J",
+      "title": "DescribeVolumes denied",
+      "group": "collection_error",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": {
+        "metadata_collected": true,
+        "metadata_http_endpoint": "enabled",
+        "metadata_http_tokens": "required",
+        "metadata_hop_limit": 1,
+        "metadata_error": null,
+        "network_collected": true,
+        "public_ipv4": null,
+        "ipv6_addresses": [],
+        "network_error": null,
+        "volumes": [
+          {
+            "volume_id": "vol-ec2labbaseline",
+            "encrypted": true,
+            "encryption_collected": true,
+            "encryption_error": null
+          }
+        ],
+        "volumes_error": {
+          "class": "access_denied",
+          "code": "UnauthorizedOperation",
+          "operation": "DescribeVolumes"
+        },
+        "identity_error": null,
+        "instance_id": "i-expec2j",
+        "region": "eu-west-2"
+      }
+    },
+    {
+      "case_id": "EXP-EC2-J2",
+      "title": "Volume encryption call denied",
+      "group": "collection_error",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": {
+        "metadata_collected": true,
+        "metadata_http_endpoint": "enabled",
+        "metadata_http_tokens": "required",
+        "metadata_hop_limit": 1,
+        "metadata_error": null,
+        "network_collected": true,
+        "public_ipv4": null,
+        "ipv6_addresses": [],
+        "network_error": null,
+        "volumes": [
+          {
+            "volume_id": "vol-ec2labdenied",
+            "encrypted": null,
+            "encryption_collected": false,
+            "encryption_error": {
+              "class": "access_denied",
+              "code": "UnauthorizedOperation",
+              "operation": "DescribeVolumes"
+            }
+          }
+        ],
+        "volumes_error": null,
+        "identity_error": null,
+        "instance_id": "i-expec2j2",
+        "region": "eu-west-2"
+      }
+    },
+    {
+      "case_id": "EXP-EC2-K",
+      "title": "Link-local and unique-local IPv6 only",
+      "group": "ipv6",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": {
+        "metadata_collected": true,
+        "metadata_http_endpoint": "enabled",
+        "metadata_http_tokens": "required",
+        "metadata_hop_limit": 1,
+        "metadata_error": null,
+        "network_collected": true,
+        "public_ipv4": null,
+        "ipv6_addresses": [
+          "fe80::1",
+          "fd00::1",
+          "fc00::1",
+          "FE80::ABCD"
+        ],
+        "network_error": null,
+        "volumes": [
+          {
+            "volume_id": "vol-ec2labbaseline",
+            "encrypted": true,
+            "encryption_collected": true,
+            "encryption_error": null
+          }
+        ],
+        "volumes_error": null,
+        "identity_error": null,
+        "instance_id": "i-expec2k",
+        "region": "eu-west-2"
+      }
+    },
+    {
+      "case_id": "EXP-EC2-L",
+      "title": "Public IPv4 address",
+      "group": "public_address",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": {
+        "metadata_collected": true,
+        "metadata_http_endpoint": "enabled",
+        "metadata_http_tokens": "required",
+        "metadata_hop_limit": 1,
+        "metadata_error": null,
+        "network_collected": true,
+        "public_ipv4": "203.0.113.10",
+        "ipv6_addresses": [],
+        "network_error": null,
+        "volumes": [
+          {
+            "volume_id": "vol-ec2labbaseline",
+            "encrypted": true,
+            "encryption_collected": true,
+            "encryption_error": null
+          }
+        ],
+        "volumes_error": null,
+        "identity_error": null,
+        "instance_id": "i-expec2l",
+        "region": "eu-west-2"
+      }
+    },
+    {
+      "case_id": "EXP-EC2-L2",
+      "title": "Network collection denied",
+      "group": "collection_error",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": {
+        "metadata_collected": true,
+        "metadata_http_endpoint": "enabled",
+        "metadata_http_tokens": "required",
+        "metadata_hop_limit": 1,
+        "metadata_error": null,
+        "network_collected": true,
+        "public_ipv4": null,
+        "ipv6_addresses": [],
+        "network_error": {
+          "class": "access_denied",
+          "code": "UnauthorizedOperation",
+          "operation": "DescribeInstances"
+        },
+        "volumes": [
+          {
+            "volume_id": "vol-ec2labbaseline",
+            "encrypted": true,
+            "encryption_collected": true,
+            "encryption_error": null
+          }
+        ],
+        "volumes_error": null,
+        "identity_error": null,
+        "instance_id": "i-expec2l2",
+        "region": "eu-west-2"
+      }
+    },
+    {
+      "case_id": "EXP-EC2-M",
+      "title": "Global IPv6 address",
+      "group": "ipv6",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": {
+        "metadata_collected": true,
+        "metadata_http_endpoint": "enabled",
+        "metadata_http_tokens": "required",
+        "metadata_hop_limit": 1,
+        "metadata_error": null,
+        "network_collected": true,
+        "public_ipv4": null,
+        "ipv6_addresses": [
+          "2001:db8::10"
+        ],
+        "network_error": null,
+        "volumes": [
+          {
+            "volume_id": "vol-ec2labbaseline",
+            "encrypted": true,
+            "encryption_collected": true,
+            "encryption_error": null
+          }
+        ],
+        "volumes_error": null,
+        "identity_error": null,
+        "instance_id": "i-expec2m",
+        "region": "eu-west-2"
+      }
+    },
+    {
+      "case_id": "EXP-EC2-N",
+      "title": "Public IPv4 and global IPv6 together",
+      "group": "public_address",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": {
+        "metadata_collected": true,
+        "metadata_http_endpoint": "enabled",
+        "metadata_http_tokens": "required",
+        "metadata_hop_limit": 1,
+        "metadata_error": null,
+        "network_collected": true,
+        "public_ipv4": "203.0.113.10",
+        "ipv6_addresses": [
+          "2001:db8::10"
+        ],
+        "network_error": null,
+        "volumes": [
+          {
+            "volume_id": "vol-ec2labbaseline",
+            "encrypted": true,
+            "encryption_collected": true,
+            "encryption_error": null
+          }
+        ],
+        "volumes_error": null,
+        "identity_error": null,
+        "instance_id": "i-expec2n",
+        "region": "eu-west-2"
+      }
+    },
+    {
+      "case_id": "EXP-EC2-O",
+      "title": "Combined IMDS, encryption and public-address weaknesses",
+      "group": "combined",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": {
+        "metadata_collected": true,
+        "metadata_http_endpoint": "enabled",
+        "metadata_http_tokens": "optional",
+        "metadata_hop_limit": 1,
+        "metadata_error": null,
+        "network_collected": true,
+        "public_ipv4": "203.0.113.20",
+        "ipv6_addresses": [],
+        "network_error": null,
+        "volumes": [
+          {
+            "volume_id": "vol-ec2labcombined",
+            "encrypted": false,
+            "encryption_collected": true,
+            "encryption_error": null
+          }
+        ],
+        "volumes_error": null,
+        "identity_error": null,
+        "instance_id": "i-expec2o",
+        "region": "eu-west-2"
+      }
+    },
+    {
+      "case_id": "EXP-EC2-P",
+      "title": "Instance description denied",
+      "group": "collection_error",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": {
+        "metadata_collected": true,
+        "metadata_http_endpoint": "enabled",
+        "metadata_http_tokens": "required",
+        "metadata_hop_limit": 1,
+        "metadata_error": null,
+        "network_collected": true,
+        "public_ipv4": null,
+        "ipv6_addresses": [],
+        "network_error": null,
+        "volumes": [
+          {
+            "volume_id": "vol-ec2labbaseline",
+            "encrypted": true,
+            "encryption_collected": true,
+            "encryption_error": null
+          }
+        ],
+        "volumes_error": null,
+        "identity_error": {
+          "class": "access_denied",
+          "code": "UnauthorizedOperation",
+          "operation": "DescribeInstances"
+        },
+        "instance_id": "i-expec2p",
+        "region": "eu-west-2"
+      }
+    },
+    {
+      "case_id": "EXP-EC2-Q",
+      "title": "Authorised instance not returned",
+      "group": "collection_error",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": {
+        "metadata_collected": true,
+        "metadata_http_endpoint": "enabled",
+        "metadata_http_tokens": "required",
+        "metadata_hop_limit": 1,
+        "metadata_error": null,
+        "network_collected": true,
+        "public_ipv4": null,
+        "ipv6_addresses": [],
+        "network_error": null,
+        "volumes": [
+          {
+            "volume_id": "vol-ec2labbaseline",
+            "encrypted": true,
+            "encryption_collected": true,
+            "encryption_error": null
+          }
+        ],
+        "volumes_error": null,
+        "identity_error": {
+          "class": "not_found",
+          "code": "InvalidInstanceID.NotFound",
+          "operation": "DescribeInstances"
+        },
+        "instance_id": "i-expec2q",
+        "region": "eu-west-2"
+      }
+    },
+    {
+      "case_id": "EXP-EC2-R",
+      "title": "Section collection failure",
+      "group": "collection_error",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [
+        {
+          "class": "access_denied",
+          "code": "UnauthorizedOperation",
+          "operation": "DescribeInstances"
+        }
+      ],
+      "instance": null
+    },
+    {
+      "case_id": "EXP-EC2-S",
+      "title": "Empty authorised instance list",
+      "group": "missing_evidence",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": null
+    },
+    {
+      "case_id": "EXP-EC2-T",
+      "title": "EC2 collection not authorised",
+      "group": "missing_evidence",
+      "live_candidate": false,
+      "section_mode": "none",
+      "section_errors": [],
+      "instance": null
+    },
+    {
+      "case_id": "EXP-EC2-U",
+      "title": "IPv6 loopback under the prefix heuristic",
+      "group": "ipv6",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": {
+        "metadata_collected": true,
+        "metadata_http_endpoint": "enabled",
+        "metadata_http_tokens": "required",
+        "metadata_hop_limit": 1,
+        "metadata_error": null,
+        "network_collected": true,
+        "public_ipv4": null,
+        "ipv6_addresses": [
+          "::1"
+        ],
+        "network_error": null,
+        "volumes": [
+          {
+            "volume_id": "vol-ec2labbaseline",
+            "encrypted": true,
+            "encryption_collected": true,
+            "encryption_error": null
+          }
+        ],
+        "volumes_error": null,
+        "identity_error": null,
+        "instance_id": "i-expec2u",
+        "region": "eu-west-2"
+      }
+    },
+    {
+      "case_id": "EXP-EC2-V",
+      "title": "Unrecognised metadata token state",
+      "group": "missing_evidence",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": {
+        "metadata_collected": true,
+        "metadata_http_endpoint": "enabled",
+        "metadata_http_tokens": "unexpected",
+        "metadata_hop_limit": 1,
+        "metadata_error": null,
+        "network_collected": true,
+        "public_ipv4": null,
+        "ipv6_addresses": [],
+        "network_error": null,
+        "volumes": [
+          {
+            "volume_id": "vol-ec2labbaseline",
+            "encrypted": true,
+            "encryption_collected": true,
+            "encryption_error": null
+          }
+        ],
+        "volumes_error": null,
+        "identity_error": null,
+        "instance_id": "i-expec2v",
+        "region": "eu-west-2"
+      }
+    },
+    {
+      "case_id": "EXP-EC2-W",
+      "title": "Non-boolean encryption value",
+      "group": "missing_evidence",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": {
+        "metadata_collected": true,
+        "metadata_http_endpoint": "enabled",
+        "metadata_http_tokens": "required",
+        "metadata_hop_limit": 1,
+        "metadata_error": null,
+        "network_collected": true,
+        "public_ipv4": null,
+        "ipv6_addresses": [],
+        "network_error": null,
+        "volumes": [
+          {
+            "volume_id": "vol-ec2labstring",
+            "encrypted": "true",
+            "encryption_collected": true,
+            "encryption_error": null
+          }
+        ],
+        "volumes_error": null,
+        "identity_error": null,
+        "instance_id": "i-expec2w",
+        "region": "eu-west-2"
+      }
+    },
+    {
+      "case_id": "EXP-EC2-X",
+      "title": "Deprecated site-local IPv6 under the prefix heuristic",
+      "group": "ipv6",
+      "live_candidate": false,
+      "section_mode": "named",
+      "section_errors": [],
+      "instance": {
+        "metadata_collected": true,
+        "metadata_http_endpoint": "enabled",
+        "metadata_http_tokens": "required",
+        "metadata_hop_limit": 1,
+        "metadata_error": null,
+        "network_collected": true,
+        "public_ipv4": null,
+        "ipv6_addresses": [
+          "fec0::1"
+        ],
+        "network_error": null,
+        "volumes": [
+          {
+            "volume_id": "vol-ec2labbaseline",
+            "encrypted": true,
+            "encryption_collected": true,
+            "encryption_error": null
+          }
+        ],
+        "volumes_error": null,
+        "identity_error": null,
+        "instance_id": "i-expec2x",
+        "region": "eu-west-2"
+      }
+    }
+  ]
+}

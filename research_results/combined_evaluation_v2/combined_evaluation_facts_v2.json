@@ -1,0 +1,21 @@
+{
+  "categories_pooled": false,
+  "selected_model": "Random Forest",
+  "selection_basis": "training cross-validation F1",
+  "highest_observed_held_out_f1_model": "Gradient Boosting",
+  "statistical_significance_claimed": false,
+  "objectives": {
+    "OBJ-1": "Partially achieved",
+    "OBJ-2": "Partially achieved",
+    "OBJ-3": "Partially achieved",
+    "OBJ-4": "Partially achieved"
+  },
+  "iam_live_sha256": "1a6367dd9871c58fada2ae8f3b3973ca6a250ef8f78b13eeb2367c98bc5bd6d2",
+  "iam_live_positive_cases": 0,
+  "iam_live_risk_findings": null,
+  "ethics_file_located": false,
+  "aws_api_calls": 0,
+  "dashboard_modified": false,
+  "supervisor_package_modified": false,
+  "version_1_directory_rewritten": false
+}

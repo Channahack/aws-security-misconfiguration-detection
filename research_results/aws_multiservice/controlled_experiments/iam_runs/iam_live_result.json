@@ -1,0 +1,172 @@
+{
+  "executed": true,
+  "experiment_id": "EXP-IAM-LIVE",
+  "valid_for_accuracy": true,
+  "validity": {
+    "valid_for_accuracy": true,
+    "reasons": [],
+    "prediction_agreement_is_not_a_validity_condition": true
+  },
+  "comparison": {
+    "rows": [
+      {
+        "rule_id": "IAM-001",
+        "resource_id": "dissertation-scanner",
+        "expected_status": "NOT_APPLICABLE",
+        "actual_status": "NOT_APPLICABLE",
+        "metric_class": "excluded",
+        "cell_or_reason": "The rule does not apply to this resource, so it is excluded from the binary confusion matrix."
+      },
+      {
+        "rule_id": "IAM-002",
+        "resource_id": "dissertation-scanner",
+        "expected_status": "PASS",
+        "actual_status": "PASS",
+        "metric_class": "binary",
+        "cell_or_reason": "true_negative"
+      },
+      {
+        "rule_id": "IAM-003",
+        "resource_id": "dissertation-scanner/active-key",
+        "expected_status": "PASS",
+        "actual_status": "PASS",
+        "metric_class": "binary",
+        "cell_or_reason": "true_negative"
+      }
+    ],
+    "confusion_matrix": {
+      "true_positive": 0,
+      "true_negative": 2,
+      "false_positive": 0,
+      "false_negative": 0,
+      "accuracy": 1.0,
+      "precision": "undefined",
+      "recall": "undefined",
+      "f1": "undefined",
+      "positive_class": "FAIL",
+      "negative_class": "PASS"
+    },
+    "assessment_coverage": {
+      "assessments": 3,
+      "binary": 2,
+      "excluded": 1
+    },
+    "validity_note": "A false positive or false negative does not make the run invalid. Validity is decided from the protocol."
+  },
+  "timings_ms": {
+    "authentication": 424.688,
+    "collection": 1792.063,
+    "configuration_verification": 0.001,
+    "rule_evaluation": 0.079,
+    "risk_scoring": 0.042,
+    "end_to_end": 2226.777
+  },
+  "api_durations_ms": [
+    {
+      "operation": "get_user",
+      "duration_ms": 658.471
+    },
+    {
+      "operation": "get_login_profile",
+      "duration_ms": 145.302
+    },
+    {
+      "operation": "list_mfa_devices",
+      "duration_ms": 162.839
+    },
+    {
+      "operation": "list_access_keys",
+      "duration_ms": 138.694
+    },
+    {
+      "operation": "list_attached_user_policies",
+      "duration_ms": 130.007
+    },
+    {
+      "operation": "get_policy",
+      "duration_ms": 151.984
+    },
+    {
+      "operation": "get_policy_version",
+      "duration_ms": 138.623
+    },
+    {
+      "operation": "list_user_policies",
+      "duration_ms": 128.283
+    },
+    {
+      "operation": "list_groups_for_user",
+      "duration_ms": 137.672
+    }
+  ],
+  "evidence_provenance": [
+    {
+      "file": "evidence/IAM/EXP_IAM_LIVE_01_Console_Access.png",
+      "sha256": "a81e5468cc0a87a743b08d86b63964b05c6f0b3686428e018726d8f0bf14e0a8",
+      "bytes": 62085,
+      "role": "console access disabled"
+    },
+    {
+      "file": "evidence/IAM/EXP_IAM_LIVE_02_MFA_Devices.png",
+      "sha256": "3051d48eea6629c6eb4b338fa37dafa219639d41775fcb55410e8a67d3774997",
+      "bytes": 36080,
+      "role": "one MFA device"
+    },
+    {
+      "file": "evidence/IAM/EXP_IAM_LIVE_03_Access_Key_Status.png",
+      "sha256": "16af494aaca53c6376f25f6e23a339d53e277d877ab5c524a0cfa859a1adbeb4",
+      "bytes": 44622,
+      "role": "active key status; relative age only"
+    },
+    {
+      "file": "evidence/IAM/EXP_IAM_LIVE_04_Attached_Policies.png",
+      "sha256": "65e968c5f95626e3bbea7e87362d02735d53e300a39e47a9bfdf0606e52666ae",
+      "bytes": 104075,
+      "role": "policy page"
+    },
+    {
+      "file": "evidence/IAM/EXP_IAM_LIVE_05_Policy_Document.json",
+      "sha256": "01393e3652824cf657419db2548f9510f1ff1ff4e8e7c5a7a677722f136f1245",
+      "bytes": 3738,
+      "role": "saved policy document, semantically identical to default version v2"
+    },
+    {
+      "file": "evidence/IAM/EXP_IAM_LIVE_06_Group_Membership.png",
+      "sha256": "74b3556fdb09987b9a9d89934fd68462c03436f08a897f71877e91062af33fd7",
+      "bytes": 72093,
+      "role": "no groups"
+    },
+    {
+      "file": "evidence/IAM/EXP_IAM_LIVE_07_Access_Key_Metadata.json",
+      "sha256": "0b197c7a3c055e9a7cfc3096105067e5a60f2ca32c200f6fe546d0686303fc30",
+      "bytes": 103,
+      "role": "CLI key status and exact CreateDate"
+    },
+    {
+      "file": "evidence/IAM/EXP_IAM_LIVE_08_Attached_Policy_Inventory.json",
+      "sha256": "d0ecda546cce397a0f547b73fd86af0bebeef7164dafbac64af07fec56e6d461",
+      "bytes": 214,
+      "role": "one attached customer-managed policy"
+    },
+    {
+      "file": "evidence/IAM/EXP_IAM_LIVE_09_Inline_Policy_Inventory.json",
+      "sha256": "cbe0dc138ed24296cf5f9cd3d3eb64fb47768743759c79f44df806f1a00b8d93",
+      "bytes": 32,
+      "role": "no inline policies"
+    },
+    {
+      "file": "evidence/IAM/EXP_IAM_LIVE_10_GetPolicy.json",
+      "sha256": "7875ff2865edb556ca3da66caa41872adccdf5f212bccfe3b77fa46431cdd179",
+      "bytes": 1002,
+      "role": "default version id v2 and attachment count 1"
+    },
+    {
+      "file": "evidence/IAM/EXP_IAM_LIVE_11_Default_Policy_Version.json",
+      "sha256": "637704e1ca9337eabb508f7de2267d383bad626d18891306da91a85f6473b809",
+      "bytes": 4787,
+      "role": "default version v2 document"
+    }
+  ],
+  "account_identifier_recorded": false,
+  "access_key_identifier_recorded": false
+}

@@ -1,0 +1,3681 @@
+{
+  "label": "SYNTHETIC FIXTURES \u2014 not live AWS evidence",
+  "cases": [
+    {
+      "case_id": "iam_console_without_mfa",
+      "evaluator": "iam",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "alice",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [],
+            "mfa_error": null,
+            "access_keys": [],
+            "access_keys_error": null,
+            "policies": [],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "iam_console_with_mfa",
+      "evaluator": "iam",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "alice",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [
+              {
+                "serial_number": "arn:aws:iam::123456789012:mfa/alice"
+              }
+            ],
+            "mfa_error": null,
+            "access_keys": [],
+            "access_keys_error": null,
+            "policies": [],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "iam_no_console",
+      "evaluator": "iam",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "alice",
+            "console_access": false,
+            "console_error": null,
+            "mfa_devices": [],
+            "mfa_error": null,
+            "access_keys": [],
+            "access_keys_error": null,
+            "policies": [],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "iam_login_profile_access_denied",
+      "evaluator": "iam",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "alice",
+            "console_access": null,
+            "console_error": {
+              "code": "AccessDenied",
+              "class": "access_denied",
+              "operation": "GetLoginProfile",
+              "message": "synthetic error",
+              "resource": "alice"
+            },
+            "mfa_devices": [
+              {
+                "serial_number": "arn:aws:iam::123456789012:mfa/alice"
+              }
+            ],
+            "mfa_error": null,
+            "access_keys": [],
+            "access_keys_error": null,
+            "policies": [],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "iam_administrator_access",
+      "evaluator": "iam",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "alice",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [
+              {
+                "serial_number": "arn:aws:iam::123456789012:mfa/alice"
+              }
+            ],
+            "mfa_error": null,
+            "access_keys": [],
+            "access_keys_error": null,
+            "policies": [
+              {
+                "policy_name": "AdministratorAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/AdministratorAccess",
+                "source": "group_managed",
+                "group_name": "admins",
+                "document": null,
+                "document_error": null
+              }
+            ],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "iam_inline_action_star",
+      "evaluator": "iam",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "alice",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [
+              {
+                "serial_number": "arn:aws:iam::123456789012:mfa/alice"
+              }
+            ],
+            "mfa_error": null,
+            "access_keys": [],
+            "access_keys_error": null,
+            "policies": [
+              {
+                "policy_name": "wide",
+                "policy_arn": null,
+                "source": "user_inline",
+                "group_name": null,
+                "document": {
+                  "Version": "2012-10-17",
+                  "Statement": [
+                    {
+                      "Effect": "Allow",
+                      "Resource": "*",
+                      "Action": "*"
+                    }
+                  ]
+                },
+                "document_error": null
+              }
+            ],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "iam_inline_iam_star",
+      "evaluator": "iam",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "alice",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [
+              {
+                "serial_number": "arn:aws:iam::123456789012:mfa/alice"
+              }
+            ],
+            "mfa_error": null,
+            "access_keys": [],
+            "access_keys_error": null,
+            "policies": [
+              {
+                "policy_name": "iam-admin",
+                "policy_arn": null,
+                "source": "user_inline",
+                "group_name": null,
+                "document": {
+                  "Version": "2012-10-17",
+                  "Statement": [
+                    {
+                      "Effect": "Allow",
+                      "Resource": "*",
+                      "Action": "iam:*"
+                    }
+                  ]
+                },
+                "document_error": null
+              }
+            ],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "iam_service_wildcard_not_admin",
+      "evaluator": "iam",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "alice",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [
+              {
+                "serial_number": "arn:aws:iam::123456789012:mfa/alice"
+              }
+            ],
+            "mfa_error": null,
+            "access_keys": [],
+            "access_keys_error": null,
+            "policies": [
+              {
+                "policy_name": "PowerUserAccess",
+                "policy_arn": "arn:aws:iam::aws:policy/PowerUserAccess",
+                "source": "user_managed",
+                "group_name": null,
+                "document": {
+                  "Version": "2012-10-17",
+                  "Statement": [
+                    {
+                      "Effect": "Allow",
+                      "Resource": "*",
+                      "Action": "s3:*"
+                    }
+                  ]
+                },
+                "document_error": null
+              }
+            ],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "iam_deny_star",
+      "evaluator": "iam",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "alice",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [
+              {
+                "serial_number": "arn:aws:iam::123456789012:mfa/alice"
+              }
+            ],
+            "mfa_error": null,
+            "access_keys": [],
+            "access_keys_error": null,
+            "policies": [
+              {
+                "policy_name": "deny",
+                "policy_arn": null,
+                "source": "user_inline",
+                "group_name": null,
+                "document": {
+                  "Version": "2012-10-17",
+                  "Statement": [
+                    {
+                      "Effect": "Deny",
+                      "Resource": "*",
+                      "Action": "*"
+                    }
+                  ]
+                },
+                "document_error": null
+              }
+            ],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "iam_notaction_not_indicator",
+      "evaluator": "iam",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "alice",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [
+              {
+                "serial_number": "arn:aws:iam::123456789012:mfa/alice"
+              }
+            ],
+            "mfa_error": null,
+            "access_keys": [],
+            "access_keys_error": null,
+            "policies": [
+              {
+                "policy_name": "not",
+                "policy_arn": null,
+                "source": "user_inline",
+                "group_name": null,
+                "document": {
+                  "Version": "2012-10-17",
+                  "Statement": [
+                    {
+                      "Effect": "Allow",
+                      "Resource": "*",
+                      "NotAction": "iam:CreateUser"
+                    }
+                  ]
+                },
+                "document_error": null
+              }
+            ],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "iam_star_with_unevaluated_condition",
+      "evaluator": "iam",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "alice",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [
+              {
+                "serial_number": "arn:aws:iam::123456789012:mfa/alice"
+              }
+            ],
+            "mfa_error": null,
+            "access_keys": [],
+            "access_keys_error": null,
+            "policies": [
+              {
+                "policy_name": "conditional",
+                "policy_arn": null,
+                "source": "user_inline",
+                "group_name": null,
+                "document": {
+                  "Version": "2012-10-17",
+                  "Statement": [
+                    {
+                      "Effect": "Allow",
+                      "Resource": "*",
+                      "Action": "*",
+                      "Condition": {
+                        "Bool": {
+                          "aws:MultiFactorAuthPresent": "true"
+                        }
+                      }
+                    }
+                  ]
+                },
+                "document_error": null
+              }
+            ],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "iam_policy_access_denied",
+      "evaluator": "iam",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "alice",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [
+              {
+                "serial_number": "arn:aws:iam::123456789012:mfa/alice"
+              }
+            ],
+            "mfa_error": null,
+            "access_keys": [],
+            "access_keys_error": null,
+            "policies": null,
+            "policies_error": {
+              "code": "AccessDenied",
+              "class": "access_denied",
+              "operation": "ListAttachedUserPolicies",
+              "message": "synthetic error",
+              "resource": "alice"
+            },
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "iam_uninterpretable_policy",
+      "evaluator": "iam",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "alice",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [
+              {
+                "serial_number": "arn:aws:iam::123456789012:mfa/alice"
+              }
+            ],
+            "mfa_error": null,
+            "access_keys": [],
+            "access_keys_error": null,
+            "policies": [
+              {
+                "policy_name": "broken",
+                "policy_arn": null,
+                "source": "user_inline",
+                "group_name": null,
+                "document": "not-json",
+                "document_error": null
+              }
+            ],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "iam_key_age_exact_boundary",
+      "evaluator": "iam",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "alice",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [
+              {
+                "serial_number": "arn:aws:iam::123456789012:mfa/alice"
+              }
+            ],
+            "mfa_error": null,
+            "access_keys": [
+              {
+                "access_key_id": "AKIAEXACT",
+                "status": "Active",
+                "create_date": "2026-03-03T00:00:00+00:00"
+              }
+            ],
+            "access_keys_error": null,
+            "policies": [],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "iam_key_age_just_over_boundary",
+      "evaluator": "iam",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "alice",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [
+              {
+                "serial_number": "arn:aws:iam::123456789012:mfa/alice"
+              }
+            ],
+            "mfa_error": null,
+            "access_keys": [
+              {
+                "access_key_id": "AKIAOVER",
+                "status": "Active",
+                "create_date": "2026-03-02T23:59:59+00:00"
+              }
+            ],
+            "access_keys_error": null,
+            "policies": [],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "iam_inactive_old_key",
+      "evaluator": "iam",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "alice",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [
+              {
+                "serial_number": "arn:aws:iam::123456789012:mfa/alice"
+              }
+            ],
+            "mfa_error": null,
+            "access_keys": [
+              {
+                "access_key_id": "AKIAOLD",
+                "status": "Inactive",
+                "create_date": "2020-01-01T00:00:00+00:00"
+              }
+            ],
+            "access_keys_error": null,
+            "policies": [],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "iam_key_missing_create_date",
+      "evaluator": "iam",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "alice",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [
+              {
+                "serial_number": "arn:aws:iam::123456789012:mfa/alice"
+              }
+            ],
+            "mfa_error": null,
+            "access_keys": [
+              {
+                "access_key_id": "AKIADATE",
+                "status": "Active",
+                "create_date": null
+              }
+            ],
+            "access_keys_error": null,
+            "policies": [],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "iam_custom_age_threshold",
+      "evaluator": "iam",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture",
+        "access_key_max_age_days": 10
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "alice",
+            "console_access": true,
+            "console_error": null,
+            "mfa_devices": [
+              {
+                "serial_number": "arn:aws:iam::123456789012:mfa/alice"
+              }
+            ],
+            "mfa_error": null,
+            "access_keys": [
+              {
+                "access_key_id": "AKIA11",
+                "status": "Active",
+                "create_date": "2026-05-21T00:00:00+00:00"
+              },
+              {
+                "access_key_id": "AKIA10",
+                "status": "Active",
+                "create_date": "2026-05-22T00:00:00+00:00"
+              }
+            ],
+            "access_keys_error": null,
+            "policies": [],
+            "policies_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "iam_user_access_denied",
+      "evaluator": "iam",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "user_name": "alice",
+            "identity_error": {
+              "code": "AccessDenied",
+              "class": "access_denied",
+              "operation": "GetUser",
+              "message": "synthetic error",
+              "resource": "alice"
+            }
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "iam_expired_section",
+      "evaluator": "iam",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [],
+        "errors": [
+          {
+            "code": "ExpiredToken",
+            "class": "expired_credentials",
+            "operation": "GetUser",
+            "message": "synthetic error",
+            "resource": "alice"
+          }
+        ],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "iam_empty_scope",
+      "evaluator": "iam",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "iam_scope_not_authorised",
+      "evaluator": "iam",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "none",
+        "account_level_complete": false,
+        "resources": [],
+        "errors": [],
+        "scope_description": "Not authorised."
+      }
+    },
+    {
+      "case_id": "s3_compliant",
+      "evaluator": "s3",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "name": "research-bucket",
+            "region": "eu-west-2",
+            "public_access_block": {
+              "BlockPublicAcls": true,
+              "IgnorePublicAcls": true,
+              "BlockPublicPolicy": true,
+              "RestrictPublicBuckets": true
+            },
+            "public_access_block_absent": false,
+            "public_access_block_collected": true,
+            "public_access_block_error": null,
+            "policy_is_public": false,
+            "policy_absent": false,
+            "policy_collected": true,
+            "policy_error": null,
+            "policy_document": null,
+            "acl_grants": [
+              {
+                "grantee_uri": null,
+                "permission": "FULL_CONTROL"
+              }
+            ],
+            "acl_collected": true,
+            "acl_error": null,
+            "encryption_algorithm": "AES256",
+            "encryption_absent": false,
+            "encryption_collected": true,
+            "encryption_error": null,
+            "versioning": "Enabled",
+            "versioning_collected": true,
+            "versioning_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "s3_default_encryption_absent",
+      "evaluator": "s3",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "name": "research-bucket",
+            "region": "eu-west-2",
+            "public_access_block": {
+              "BlockPublicAcls": true,
+              "IgnorePublicAcls": true,
+              "BlockPublicPolicy": true,
+              "RestrictPublicBuckets": true
+            },
+            "public_access_block_absent": false,
+            "public_access_block_collected": true,
+            "public_access_block_error": null,
+            "policy_is_public": false,
+            "policy_absent": false,
+            "policy_collected": true,
+            "policy_error": null,
+            "policy_document": null,
+            "acl_grants": [
+              {
+                "grantee_uri": null,
+                "permission": "FULL_CONTROL"
+              }
+            ],
+            "acl_collected": true,
+            "acl_error": null,
+            "encryption_algorithm": null,
+            "encryption_absent": true,
+            "encryption_collected": true,
+            "encryption_error": null,
+            "versioning": "Enabled",
+            "versioning_collected": true,
+            "versioning_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "s3_explicit_kms",
+      "evaluator": "s3",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "name": "research-bucket",
+            "region": "eu-west-2",
+            "public_access_block": {
+              "BlockPublicAcls": true,
+              "IgnorePublicAcls": true,
+              "BlockPublicPolicy": true,
+              "RestrictPublicBuckets": true
+            },
+            "public_access_block_absent": false,
+            "public_access_block_collected": true,
+            "public_access_block_error": null,
+            "policy_is_public": false,
+            "policy_absent": false,
+            "policy_collected": true,
+            "policy_error": null,
+            "policy_document": null,
+            "acl_grants": [
+              {
+                "grantee_uri": null,
+                "permission": "FULL_CONTROL"
+              }
+            ],
+            "acl_collected": true,
+            "acl_error": null,
+            "encryption_algorithm": "aws:kms",
+            "encryption_absent": false,
+            "encryption_collected": true,
+            "encryption_error": null,
+            "versioning": "Enabled",
+            "versioning_collected": true,
+            "versioning_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "s3_require_kms_not_met",
+      "evaluator": "s3",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture",
+        "s3_require_kms": true
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "name": "research-bucket",
+            "region": "eu-west-2",
+            "public_access_block": {
+              "BlockPublicAcls": true,
+              "IgnorePublicAcls": true,
+              "BlockPublicPolicy": true,
+              "RestrictPublicBuckets": true
+            },
+            "public_access_block_absent": false,
+            "public_access_block_collected": true,
+            "public_access_block_error": null,
+            "policy_is_public": false,
+            "policy_absent": false,
+            "policy_collected": true,
+            "policy_error": null,
+            "policy_document": null,
+            "acl_grants": [
+              {
+                "grantee_uri": null,
+                "permission": "FULL_CONTROL"
+              }
+            ],
+            "acl_collected": true,
+            "acl_error": null,
+            "encryption_algorithm": "AES256",
+            "encryption_absent": false,
+            "encryption_collected": true,
+            "encryption_error": null,
+            "versioning": "Enabled",
+            "versioning_collected": true,
+            "versioning_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "s3_bogus_algorithm",
+      "evaluator": "s3",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "name": "research-bucket",
+            "region": "eu-west-2",
+            "public_access_block": {
+              "BlockPublicAcls": true,
+              "IgnorePublicAcls": true,
+              "BlockPublicPolicy": true,
+              "RestrictPublicBuckets": true
+            },
+            "public_access_block_absent": false,
+            "public_access_block_collected": true,
+            "public_access_block_error": null,
+            "policy_is_public": false,
+            "policy_absent": false,
+            "policy_collected": true,
+            "policy_error": null,
+            "policy_document": null,
+            "acl_grants": [
+              {
+                "grantee_uri": null,
+                "permission": "FULL_CONTROL"
+              }
+            ],
+            "acl_collected": true,
+            "acl_error": null,
+            "encryption_algorithm": "NONE",
+            "encryption_absent": false,
+            "encryption_collected": true,
+            "encryption_error": null,
+            "versioning": "Enabled",
+            "versioning_collected": true,
+            "versioning_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "s3_encryption_access_denied",
+      "evaluator": "s3",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "name": "research-bucket",
+            "region": "eu-west-2",
+            "public_access_block": {
+              "BlockPublicAcls": true,
+              "IgnorePublicAcls": true,
+              "BlockPublicPolicy": true,
+              "RestrictPublicBuckets": true
+            },
+            "public_access_block_absent": false,
+            "public_access_block_collected": true,
+            "public_access_block_error": null,
+            "policy_is_public": false,
+            "policy_absent": false,
+            "policy_collected": true,
+            "policy_error": null,
+            "policy_document": null,
+            "acl_grants": [
+              {
+                "grantee_uri": null,
+                "permission": "FULL_CONTROL"
+              }
+            ],
+            "acl_collected": true,
+            "acl_error": null,
+            "encryption_algorithm": "AES256",
+            "encryption_absent": false,
+            "encryption_collected": false,
+            "encryption_error": {
+              "code": "AccessDenied",
+              "class": "access_denied",
+              "operation": "GetBucketEncryption",
+              "message": "synthetic error",
+              "resource": "research-bucket"
+            },
+            "versioning": "Enabled",
+            "versioning_collected": true,
+            "versioning_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "s3_encryption_not_collected",
+      "evaluator": "s3",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "name": "research-bucket",
+            "region": "eu-west-2",
+            "public_access_block": {
+              "BlockPublicAcls": true,
+              "IgnorePublicAcls": true,
+              "BlockPublicPolicy": true,
+              "RestrictPublicBuckets": true
+            },
+            "public_access_block_absent": false,
+            "public_access_block_collected": true,
+            "public_access_block_error": null,
+            "policy_is_public": false,
+            "policy_absent": false,
+            "policy_collected": true,
+            "policy_error": null,
+            "policy_document": null,
+            "acl_grants": [
+              {
+                "grantee_uri": null,
+                "permission": "FULL_CONTROL"
+              }
+            ],
+            "acl_collected": true,
+            "acl_error": null,
+            "encryption_algorithm": null,
+            "encryption_absent": false,
+            "encryption_collected": false,
+            "encryption_error": null,
+            "versioning": "Enabled",
+            "versioning_collected": true,
+            "versioning_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "s3_public_policy",
+      "evaluator": "s3",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "name": "research-bucket",
+            "region": "eu-west-2",
+            "public_access_block": {
+              "BlockPublicAcls": false,
+              "IgnorePublicAcls": false,
+              "BlockPublicPolicy": false,
+              "RestrictPublicBuckets": false
+            },
+            "public_access_block_absent": false,
+            "public_access_block_collected": true,
+            "public_access_block_error": null,
+            "policy_is_public": true,
+            "policy_absent": false,
+            "policy_collected": true,
+            "policy_error": null,
+            "policy_document": null,
+            "acl_grants": [
+              {
+                "grantee_uri": null,
+                "permission": "FULL_CONTROL"
+              }
+            ],
+            "acl_collected": true,
+            "acl_error": null,
+            "encryption_algorithm": "AES256",
+            "encryption_absent": false,
+            "encryption_collected": true,
+            "encryption_error": null,
+            "versioning": "Enabled",
+            "versioning_collected": true,
+            "versioning_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope.",
+        "account_public_access_block": {
+          "collected": true,
+          "absent": true,
+          "configuration": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "case_id": "s3_public_policy_account_bpa_unknown",
+      "evaluator": "s3",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "name": "research-bucket",
+            "region": "eu-west-2",
+            "public_access_block": {
+              "BlockPublicAcls": false,
+              "IgnorePublicAcls": false,
+              "BlockPublicPolicy": false,
+              "RestrictPublicBuckets": false
+            },
+            "public_access_block_absent": false,
+            "public_access_block_collected": true,
+            "public_access_block_error": null,
+            "policy_is_public": true,
+            "policy_absent": false,
+            "policy_collected": true,
+            "policy_error": null,
+            "policy_document": null,
+            "acl_grants": [
+              {
+                "grantee_uri": null,
+                "permission": "FULL_CONTROL"
+              }
+            ],
+            "acl_collected": true,
+            "acl_error": null,
+            "encryption_algorithm": "AES256",
+            "encryption_absent": false,
+            "encryption_collected": true,
+            "encryption_error": null,
+            "versioning": "Enabled",
+            "versioning_collected": true,
+            "versioning_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "s3_public_policy_blocked_by_account_bpa",
+      "evaluator": "s3",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "name": "research-bucket",
+            "region": "eu-west-2",
+            "public_access_block": {
+              "BlockPublicAcls": false,
+              "IgnorePublicAcls": false,
+              "BlockPublicPolicy": false,
+              "RestrictPublicBuckets": false
+            },
+            "public_access_block_absent": false,
+            "public_access_block_collected": true,
+            "public_access_block_error": null,
+            "policy_is_public": true,
+            "policy_absent": false,
+            "policy_collected": true,
+            "policy_error": null,
+            "policy_document": null,
+            "acl_grants": [
+              {
+                "grantee_uri": null,
+                "permission": "FULL_CONTROL"
+              }
+            ],
+            "acl_collected": true,
+            "acl_error": null,
+            "encryption_algorithm": "AES256",
+            "encryption_absent": false,
+            "encryption_collected": true,
+            "encryption_error": null,
+            "versioning": "Enabled",
+            "versioning_collected": true,
+            "versioning_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope.",
+        "account_public_access_block": {
+          "collected": true,
+          "absent": false,
+          "configuration": {
+            "BlockPublicAcls": true,
+            "IgnorePublicAcls": true,
+            "BlockPublicPolicy": true,
+            "RestrictPublicBuckets": true
+          },
+          "error": null
+        }
+      }
+    },
+    {
+      "case_id": "s3_public_policy_account_bpa_error",
+      "evaluator": "s3",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "name": "research-bucket",
+            "region": "eu-west-2",
+            "public_access_block": {
+              "BlockPublicAcls": false,
+              "IgnorePublicAcls": false,
+              "BlockPublicPolicy": false,
+              "RestrictPublicBuckets": false
+            },
+            "public_access_block_absent": false,
+            "public_access_block_collected": true,
+            "public_access_block_error": null,
+            "policy_is_public": true,
+            "policy_absent": false,
+            "policy_collected": true,
+            "policy_error": null,
+            "policy_document": null,
+            "acl_grants": [
+              {
+                "grantee_uri": null,
+                "permission": "FULL_CONTROL"
+              }
+            ],
+            "acl_collected": true,
+            "acl_error": null,
+            "encryption_algorithm": "AES256",
+            "encryption_absent": false,
+            "encryption_collected": true,
+            "encryption_error": null,
+            "versioning": "Enabled",
+            "versioning_collected": true,
+            "versioning_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope.",
+        "account_public_access_block": {
+          "collected": false,
+          "absent": false,
+          "configuration": null,
+          "error": {
+            "code": "AccessDenied",
+            "class": "access_denied",
+            "operation": "GetAccountPublicAccessBlock",
+            "message": "synthetic error",
+            "resource": "account"
+          }
+        }
+      }
+    },
+    {
+      "case_id": "s3_public_acl_all_users",
+      "evaluator": "s3",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "name": "research-bucket",
+            "region": "eu-west-2",
+            "public_access_block": {
+              "BlockPublicAcls": false,
+              "IgnorePublicAcls": false,
+              "BlockPublicPolicy": true,
+              "RestrictPublicBuckets": true
+            },
+            "public_access_block_absent": false,
+            "public_access_block_collected": true,
+            "public_access_block_error": null,
+            "policy_is_public": false,
+            "policy_absent": false,
+            "policy_collected": true,
+            "policy_error": null,
+            "policy_document": null,
+            "acl_grants": [
+              {
+                "grantee_uri": "http://acs.amazonaws.com/groups/global/AllUsers",
+                "permission": "READ"
+              }
+            ],
+            "acl_collected": true,
+            "acl_error": null,
+            "encryption_algorithm": "AES256",
+            "encryption_absent": false,
+            "encryption_collected": true,
+            "encryption_error": null,
+            "versioning": "Enabled",
+            "versioning_collected": true,
+            "versioning_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope.",
+        "account_public_access_block": {
+          "collected": true,
+          "absent": true,
+          "configuration": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "case_id": "s3_public_acl_authenticated_users",
+      "evaluator": "s3",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "name": "research-bucket",
+            "region": "eu-west-2",
+            "public_access_block": {
+              "BlockPublicAcls": false,
+              "IgnorePublicAcls": false,
+              "BlockPublicPolicy": true,
+              "RestrictPublicBuckets": true
+            },
+            "public_access_block_absent": false,
+            "public_access_block_collected": true,
+            "public_access_block_error": null,
+            "policy_is_public": false,
+            "policy_absent": false,
+            "policy_collected": true,
+            "policy_error": null,
+            "policy_document": null,
+            "acl_grants": [
+              {
+                "grantee_uri": "http://acs.amazonaws.com/groups/global/AuthenticatedUsers",
+                "permission": "READ"
+              }
+            ],
+            "acl_collected": true,
+            "acl_error": null,
+            "encryption_algorithm": "AES256",
+            "encryption_absent": false,
+            "encryption_collected": true,
+            "encryption_error": null,
+            "versioning": "Enabled",
+            "versioning_collected": true,
+            "versioning_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope.",
+        "account_public_access_block": {
+          "collected": true,
+          "absent": true,
+          "configuration": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "case_id": "s3_log_delivery_acl_not_public",
+      "evaluator": "s3",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "name": "research-bucket",
+            "region": "eu-west-2",
+            "public_access_block": {
+              "BlockPublicAcls": true,
+              "IgnorePublicAcls": true,
+              "BlockPublicPolicy": true,
+              "RestrictPublicBuckets": true
+            },
+            "public_access_block_absent": false,
+            "public_access_block_collected": true,
+            "public_access_block_error": null,
+            "policy_is_public": false,
+            "policy_absent": false,
+            "policy_collected": true,
+            "policy_error": null,
+            "policy_document": null,
+            "acl_grants": [
+              {
+                "grantee_uri": "http://acs.amazonaws.com/groups/s3/LogDelivery",
+                "permission": "WRITE"
+              }
+            ],
+            "acl_collected": true,
+            "acl_error": null,
+            "encryption_algorithm": "AES256",
+            "encryption_absent": false,
+            "encryption_collected": true,
+            "encryption_error": null,
+            "versioning": "Enabled",
+            "versioning_collected": true,
+            "versioning_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "s3_latent_public_policy",
+      "evaluator": "s3",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "name": "research-bucket",
+            "region": "eu-west-2",
+            "public_access_block": {
+              "BlockPublicAcls": true,
+              "IgnorePublicAcls": true,
+              "BlockPublicPolicy": true,
+              "RestrictPublicBuckets": true
+            },
+            "public_access_block_absent": false,
+            "public_access_block_collected": true,
+            "public_access_block_error": null,
+            "policy_is_public": true,
+            "policy_absent": false,
+            "policy_collected": true,
+            "policy_error": null,
+            "policy_document": null,
+            "acl_grants": [
+              {
+                "grantee_uri": null,
+                "permission": "FULL_CONTROL"
+              }
+            ],
+            "acl_collected": true,
+            "acl_error": null,
+            "encryption_algorithm": "AES256",
+            "encryption_absent": false,
+            "encryption_collected": true,
+            "encryption_error": null,
+            "versioning": "Enabled",
+            "versioning_collected": true,
+            "versioning_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "s3_bpa_incomplete",
+      "evaluator": "s3",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "name": "research-bucket",
+            "region": "eu-west-2",
+            "public_access_block": {
+              "BlockPublicAcls": true,
+              "IgnorePublicAcls": true,
+              "BlockPublicPolicy": true,
+              "RestrictPublicBuckets": false
+            },
+            "public_access_block_absent": false,
+            "public_access_block_collected": true,
+            "public_access_block_error": null,
+            "policy_is_public": false,
+            "policy_absent": false,
+            "policy_collected": true,
+            "policy_error": null,
+            "policy_document": null,
+            "acl_grants": [
+              {
+                "grantee_uri": null,
+                "permission": "FULL_CONTROL"
+              }
+            ],
+            "acl_collected": true,
+            "acl_error": null,
+            "encryption_algorithm": "AES256",
+            "encryption_absent": false,
+            "encryption_collected": true,
+            "encryption_error": null,
+            "versioning": "Enabled",
+            "versioning_collected": true,
+            "versioning_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "s3_bpa_absent",
+      "evaluator": "s3",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "name": "research-bucket",
+            "region": "eu-west-2",
+            "public_access_block": null,
+            "public_access_block_absent": true,
+            "public_access_block_collected": true,
+            "public_access_block_error": null,
+            "policy_is_public": false,
+            "policy_absent": false,
+            "policy_collected": true,
+            "policy_error": null,
+            "policy_document": null,
+            "acl_grants": [
+              {
+                "grantee_uri": null,
+                "permission": "FULL_CONTROL"
+              }
+            ],
+            "acl_collected": true,
+            "acl_error": null,
+            "encryption_algorithm": "AES256",
+            "encryption_absent": false,
+            "encryption_collected": true,
+            "encryption_error": null,
+            "versioning": "Enabled",
+            "versioning_collected": true,
+            "versioning_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "s3_acl_not_collected",
+      "evaluator": "s3",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "name": "research-bucket",
+            "region": "eu-west-2",
+            "public_access_block": {
+              "BlockPublicAcls": true,
+              "IgnorePublicAcls": true,
+              "BlockPublicPolicy": true,
+              "RestrictPublicBuckets": true
+            },
+            "public_access_block_absent": false,
+            "public_access_block_collected": true,
+            "public_access_block_error": null,
+            "policy_is_public": false,
+            "policy_absent": false,
+            "policy_collected": true,
+            "policy_error": null,
+            "policy_document": null,
+            "acl_grants": null,
+            "acl_collected": false,
+            "acl_error": null,
+            "encryption_algorithm": "AES256",
+            "encryption_absent": false,
+            "encryption_collected": true,
+            "encryption_error": null,
+            "versioning": "Enabled",
+            "versioning_collected": true,
+            "versioning_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "s3_versioning_disabled",
+      "evaluator": "s3",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "name": "research-bucket",
+            "region": "eu-west-2",
+            "public_access_block": {
+              "BlockPublicAcls": true,
+              "IgnorePublicAcls": true,
+              "BlockPublicPolicy": true,
+              "RestrictPublicBuckets": true
+            },
+            "public_access_block_absent": false,
+            "public_access_block_collected": true,
+            "public_access_block_error": null,
+            "policy_is_public": false,
+            "policy_absent": false,
+            "policy_collected": true,
+            "policy_error": null,
+            "policy_document": null,
+            "acl_grants": [
+              {
+                "grantee_uri": null,
+                "permission": "FULL_CONTROL"
+              }
+            ],
+            "acl_collected": true,
+            "acl_error": null,
+            "encryption_algorithm": "AES256",
+            "encryption_absent": false,
+            "encryption_collected": true,
+            "encryption_error": null,
+            "versioning": "Disabled",
+            "versioning_collected": true,
+            "versioning_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "s3_versioning_suspended",
+      "evaluator": "s3",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "name": "research-bucket",
+            "region": "eu-west-2",
+            "public_access_block": {
+              "BlockPublicAcls": true,
+              "IgnorePublicAcls": true,
+              "BlockPublicPolicy": true,
+              "RestrictPublicBuckets": true
+            },
+            "public_access_block_absent": false,
+            "public_access_block_collected": true,
+            "public_access_block_error": null,
+            "policy_is_public": false,
+            "policy_absent": false,
+            "policy_collected": true,
+            "policy_error": null,
+            "policy_document": null,
+            "acl_grants": [
+              {
+                "grantee_uri": null,
+                "permission": "FULL_CONTROL"
+              }
+            ],
+            "acl_collected": true,
+            "acl_error": null,
+            "encryption_algorithm": "AES256",
+            "encryption_absent": false,
+            "encryption_collected": true,
+            "encryption_error": null,
+            "versioning": "Suspended",
+            "versioning_collected": true,
+            "versioning_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "s3_versioning_throttled",
+      "evaluator": "s3",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "name": "research-bucket",
+            "region": "eu-west-2",
+            "public_access_block": {
+              "BlockPublicAcls": true,
+              "IgnorePublicAcls": true,
+              "BlockPublicPolicy": true,
+              "RestrictPublicBuckets": true
+            },
+            "public_access_block_absent": false,
+            "public_access_block_collected": true,
+            "public_access_block_error": null,
+            "policy_is_public": false,
+            "policy_absent": false,
+            "policy_collected": true,
+            "policy_error": null,
+            "policy_document": null,
+            "acl_grants": [
+              {
+                "grantee_uri": null,
+                "permission": "FULL_CONTROL"
+              }
+            ],
+            "acl_collected": true,
+            "acl_error": null,
+            "encryption_algorithm": "AES256",
+            "encryption_absent": false,
+            "encryption_collected": true,
+            "encryption_error": null,
+            "versioning": "Enabled",
+            "versioning_collected": false,
+            "versioning_error": {
+              "code": "SlowDown",
+              "class": "throttling",
+              "operation": "GetBucketVersioning",
+              "message": "synthetic error",
+              "resource": "research-bucket"
+            },
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "s3_missing_configuration",
+      "evaluator": "s3",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "name": "research-bucket",
+            "region": "eu-west-2",
+            "public_access_block": null,
+            "public_access_block_absent": false,
+            "public_access_block_collected": false,
+            "public_access_block_error": null,
+            "policy_is_public": null,
+            "policy_absent": false,
+            "policy_collected": false,
+            "policy_error": null,
+            "policy_document": null,
+            "acl_grants": null,
+            "acl_collected": false,
+            "acl_error": null,
+            "encryption_algorithm": null,
+            "encryption_absent": false,
+            "encryption_collected": false,
+            "encryption_error": null,
+            "versioning": null,
+            "versioning_collected": false,
+            "versioning_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "s3_empty_scope",
+      "evaluator": "s3",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "s3_scope_not_authorised",
+      "evaluator": "s3",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "none",
+        "account_level_complete": false,
+        "resources": [],
+        "errors": [],
+        "scope_description": "Not authorised."
+      }
+    },
+    {
+      "case_id": "ec2_compliant_private",
+      "evaluator": "ec2",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "instance_id": "i-research",
+            "region": "eu-west-2",
+            "metadata_http_tokens": "required",
+            "metadata_http_endpoint": "enabled",
+            "metadata_hop_limit": 1,
+            "metadata_collected": true,
+            "metadata_error": null,
+            "public_ipv4": null,
+            "ipv6_addresses": [],
+            "network_collected": true,
+            "network_error": null,
+            "volumes": [
+              {
+                "volume_id": "vol-research",
+                "encrypted": true,
+                "encryption_collected": true,
+                "encryption_error": null
+              }
+            ],
+            "volumes_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "ec2_imds_optional",
+      "evaluator": "ec2",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "instance_id": "i-research",
+            "region": "eu-west-2",
+            "metadata_http_tokens": "optional",
+            "metadata_http_endpoint": "enabled",
+            "metadata_hop_limit": 1,
+            "metadata_collected": true,
+            "metadata_error": null,
+            "public_ipv4": null,
+            "ipv6_addresses": [],
+            "network_collected": true,
+            "network_error": null,
+            "volumes": [
+              {
+                "volume_id": "vol-research",
+                "encrypted": true,
+                "encryption_collected": true,
+                "encryption_error": null
+              }
+            ],
+            "volumes_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "ec2_metadata_endpoint_disabled",
+      "evaluator": "ec2",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "instance_id": "i-research",
+            "region": "eu-west-2",
+            "metadata_http_tokens": "optional",
+            "metadata_http_endpoint": "disabled",
+            "metadata_hop_limit": 1,
+            "metadata_collected": true,
+            "metadata_error": null,
+            "public_ipv4": null,
+            "ipv6_addresses": [],
+            "network_collected": true,
+            "network_error": null,
+            "volumes": [
+              {
+                "volume_id": "vol-research",
+                "encrypted": true,
+                "encryption_collected": true,
+                "encryption_error": null
+              }
+            ],
+            "volumes_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "ec2_hop_limit_not_a_failure",
+      "evaluator": "ec2",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "instance_id": "i-research",
+            "region": "eu-west-2",
+            "metadata_http_tokens": "required",
+            "metadata_http_endpoint": "enabled",
+            "metadata_hop_limit": 2,
+            "metadata_collected": true,
+            "metadata_error": null,
+            "public_ipv4": null,
+            "ipv6_addresses": [],
+            "network_collected": true,
+            "network_error": null,
+            "volumes": [
+              {
+                "volume_id": "vol-research",
+                "encrypted": true,
+                "encryption_collected": true,
+                "encryption_error": null
+              }
+            ],
+            "volumes_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "ec2_tokens_required_mixed_case",
+      "evaluator": "ec2",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "instance_id": "i-research",
+            "region": "eu-west-2",
+            "metadata_http_tokens": "Required",
+            "metadata_http_endpoint": "enabled",
+            "metadata_hop_limit": 1,
+            "metadata_collected": true,
+            "metadata_error": null,
+            "public_ipv4": null,
+            "ipv6_addresses": [],
+            "network_collected": true,
+            "network_error": null,
+            "volumes": [
+              {
+                "volume_id": "vol-research",
+                "encrypted": true,
+                "encryption_collected": true,
+                "encryption_error": null
+              }
+            ],
+            "volumes_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "ec2_metadata_not_collected",
+      "evaluator": "ec2",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "instance_id": "i-research",
+            "region": "eu-west-2",
+            "metadata_http_tokens": null,
+            "metadata_http_endpoint": null,
+            "metadata_hop_limit": 1,
+            "metadata_collected": false,
+            "metadata_error": null,
+            "public_ipv4": null,
+            "ipv6_addresses": [],
+            "network_collected": true,
+            "network_error": null,
+            "volumes": [
+              {
+                "volume_id": "vol-research",
+                "encrypted": true,
+                "encryption_collected": true,
+                "encryption_error": null
+              }
+            ],
+            "volumes_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "ec2_unencrypted_volume",
+      "evaluator": "ec2",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "instance_id": "i-research",
+            "region": "eu-west-2",
+            "metadata_http_tokens": "required",
+            "metadata_http_endpoint": "enabled",
+            "metadata_hop_limit": 1,
+            "metadata_collected": true,
+            "metadata_error": null,
+            "public_ipv4": null,
+            "ipv6_addresses": [],
+            "network_collected": true,
+            "network_error": null,
+            "volumes": [
+              {
+                "volume_id": "vol-research",
+                "encrypted": false,
+                "encryption_collected": true,
+                "encryption_error": null
+              }
+            ],
+            "volumes_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "ec2_volume_encryption_missing",
+      "evaluator": "ec2",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "instance_id": "i-research",
+            "region": "eu-west-2",
+            "metadata_http_tokens": "required",
+            "metadata_http_endpoint": "enabled",
+            "metadata_hop_limit": 1,
+            "metadata_collected": true,
+            "metadata_error": null,
+            "public_ipv4": null,
+            "ipv6_addresses": [],
+            "network_collected": true,
+            "network_error": null,
+            "volumes": [
+              {
+                "volume_id": "vol-research",
+                "encrypted": null,
+                "encryption_collected": false,
+                "encryption_error": null
+              }
+            ],
+            "volumes_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "ec2_no_ebs_volumes",
+      "evaluator": "ec2",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "instance_id": "i-research",
+            "region": "eu-west-2",
+            "metadata_http_tokens": "required",
+            "metadata_http_endpoint": "enabled",
+            "metadata_hop_limit": 1,
+            "metadata_collected": true,
+            "metadata_error": null,
+            "public_ipv4": null,
+            "ipv6_addresses": [],
+            "network_collected": true,
+            "network_error": null,
+            "volumes": [],
+            "volumes_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "ec2_public_ipv4",
+      "evaluator": "ec2",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "instance_id": "i-research",
+            "region": "eu-west-2",
+            "metadata_http_tokens": "required",
+            "metadata_http_endpoint": "enabled",
+            "metadata_hop_limit": 1,
+            "metadata_collected": true,
+            "metadata_error": null,
+            "public_ipv4": "203.0.113.10",
+            "ipv6_addresses": [],
+            "network_collected": true,
+            "network_error": null,
+            "volumes": [
+              {
+                "volume_id": "vol-research",
+                "encrypted": true,
+                "encryption_collected": true,
+                "encryption_error": null
+              }
+            ],
+            "volumes_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "ec2_public_ipv6",
+      "evaluator": "ec2",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "instance_id": "i-research",
+            "region": "eu-west-2",
+            "metadata_http_tokens": "required",
+            "metadata_http_endpoint": "enabled",
+            "metadata_hop_limit": 1,
+            "metadata_collected": true,
+            "metadata_error": null,
+            "public_ipv4": null,
+            "ipv6_addresses": [
+              "2001:db8::1"
+            ],
+            "network_collected": true,
+            "network_error": null,
+            "volumes": [
+              {
+                "volume_id": "vol-research",
+                "encrypted": true,
+                "encryption_collected": true,
+                "encryption_error": null
+              }
+            ],
+            "volumes_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "ec2_unique_local_ipv6",
+      "evaluator": "ec2",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "instance_id": "i-research",
+            "region": "eu-west-2",
+            "metadata_http_tokens": "required",
+            "metadata_http_endpoint": "enabled",
+            "metadata_hop_limit": 1,
+            "metadata_collected": true,
+            "metadata_error": null,
+            "public_ipv4": null,
+            "ipv6_addresses": [
+              "fd00::1",
+              "fe80::1"
+            ],
+            "network_collected": true,
+            "network_error": null,
+            "volumes": [
+              {
+                "volume_id": "vol-research",
+                "encrypted": true,
+                "encryption_collected": true,
+                "encryption_error": null
+              }
+            ],
+            "volumes_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "ec2_instance_access_denied",
+      "evaluator": "ec2",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "instance_id": "i-research",
+            "region": "eu-west-2",
+            "identity_error": {
+              "code": "UnauthorizedOperation",
+              "class": "access_denied",
+              "operation": "DescribeInstances",
+              "message": "synthetic error",
+              "resource": "i-research"
+            }
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "ec2_empty_scope",
+      "evaluator": "ec2",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "network_restricted_ssh",
+      "evaluator": "network",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "group_id": "sg-research",
+            "group_name": "research",
+            "region": "eu-west-2",
+            "vpc_id": "vpc-research",
+            "vpc_cidr": "10.0.0.0/16",
+            "vpc_error": null,
+            "inbound_rules": [
+              {
+                "ip_protocol": "tcp",
+                "from_port": 22,
+                "to_port": 22,
+                "ipv4_cidrs": [
+                  "10.0.0.0/8"
+                ],
+                "ipv6_cidrs": [],
+                "prefix_list_ids": [],
+                "source_security_group_ids": [],
+                "interpretable": true,
+                "unresolved_cidr": false
+              }
+            ],
+            "outbound_rule_count": 0,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "network_ssh_ipv4_world",
+      "evaluator": "network",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "group_id": "sg-research",
+            "group_name": "research",
+            "region": "eu-west-2",
+            "vpc_id": "vpc-research",
+            "vpc_cidr": "10.0.0.0/16",
+            "vpc_error": null,
+            "inbound_rules": [
+              {
+                "ip_protocol": "tcp",
+                "from_port": 22,
+                "to_port": 22,
+                "ipv4_cidrs": [
+                  "0.0.0.0/0"
+                ],
+                "ipv6_cidrs": [],
+                "prefix_list_ids": [],
+                "source_security_group_ids": [],
+                "interpretable": true,
+                "unresolved_cidr": false
+              }
+            ],
+            "outbound_rule_count": 0,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "network_ssh_ipv6_world",
+      "evaluator": "network",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "group_id": "sg-research",
+            "group_name": "research",
+            "region": "eu-west-2",
+            "vpc_id": "vpc-research",
+            "vpc_cidr": "10.0.0.0/16",
+            "vpc_error": null,
+            "inbound_rules": [
+              {
+                "ip_protocol": "tcp",
+                "from_port": 22,
+                "to_port": 22,
+                "ipv4_cidrs": [],
+                "ipv6_cidrs": [
+                  "::/0"
+                ],
+                "prefix_list_ids": [],
+                "source_security_group_ids": [],
+                "interpretable": true,
+                "unresolved_cidr": false
+              }
+            ],
+            "outbound_rule_count": 0,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "network_rdp_ipv4_world",
+      "evaluator": "network",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "group_id": "sg-research",
+            "group_name": "research",
+            "region": "eu-west-2",
+            "vpc_id": "vpc-research",
+            "vpc_cidr": "10.0.0.0/16",
+            "vpc_error": null,
+            "inbound_rules": [
+              {
+                "ip_protocol": "tcp",
+                "from_port": 3389,
+                "to_port": 3389,
+                "ipv4_cidrs": [
+                  "0.0.0.0/0"
+                ],
+                "ipv6_cidrs": [],
+                "prefix_list_ids": [],
+                "source_security_group_ids": [],
+                "interpretable": true,
+                "unresolved_cidr": false
+              }
+            ],
+            "outbound_rule_count": 0,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "network_all_protocols_world",
+      "evaluator": "network",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "group_id": "sg-research",
+            "group_name": "research",
+            "region": "eu-west-2",
+            "vpc_id": "vpc-research",
+            "vpc_cidr": "10.0.0.0/16",
+            "vpc_error": null,
+            "inbound_rules": [
+              {
+                "ip_protocol": "-1",
+                "from_port": null,
+                "to_port": null,
+                "ipv4_cidrs": [
+                  "0.0.0.0/0"
+                ],
+                "ipv6_cidrs": [],
+                "prefix_list_ids": [],
+                "source_security_group_ids": [],
+                "interpretable": true,
+                "unresolved_cidr": false
+              }
+            ],
+            "outbound_rule_count": 0,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "network_tcp_all_ports_world",
+      "evaluator": "network",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "group_id": "sg-research",
+            "group_name": "research",
+            "region": "eu-west-2",
+            "vpc_id": "vpc-research",
+            "vpc_cidr": "10.0.0.0/16",
+            "vpc_error": null,
+            "inbound_rules": [
+              {
+                "ip_protocol": "tcp",
+                "from_port": 0,
+                "to_port": 65535,
+                "ipv4_cidrs": [
+                  "0.0.0.0/0"
+                ],
+                "ipv6_cidrs": [],
+                "prefix_list_ids": [],
+                "source_security_group_ids": [],
+                "interpretable": true,
+                "unresolved_cidr": false
+              }
+            ],
+            "outbound_rule_count": 0,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "network_wide_range_not_all_ports",
+      "evaluator": "network",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "group_id": "sg-research",
+            "group_name": "research",
+            "region": "eu-west-2",
+            "vpc_id": "vpc-research",
+            "vpc_cidr": "10.0.0.0/16",
+            "vpc_error": null,
+            "inbound_rules": [
+              {
+                "ip_protocol": "tcp",
+                "from_port": 22,
+                "to_port": 3389,
+                "ipv4_cidrs": [
+                  "0.0.0.0/0"
+                ],
+                "ipv6_cidrs": [],
+                "prefix_list_ids": [],
+                "source_security_group_ids": [],
+                "interpretable": true,
+                "unresolved_cidr": false
+              }
+            ],
+            "outbound_rule_count": 0,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "network_udp_22_not_ssh",
+      "evaluator": "network",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "group_id": "sg-research",
+            "group_name": "research",
+            "region": "eu-west-2",
+            "vpc_id": "vpc-research",
+            "vpc_cidr": "10.0.0.0/16",
+            "vpc_error": null,
+            "inbound_rules": [
+              {
+                "ip_protocol": "udp",
+                "from_port": 22,
+                "to_port": 22,
+                "ipv4_cidrs": [
+                  "0.0.0.0/0"
+                ],
+                "ipv6_cidrs": [],
+                "prefix_list_ids": [],
+                "source_security_group_ids": [],
+                "interpretable": true,
+                "unresolved_cidr": false
+              }
+            ],
+            "outbound_rule_count": 0,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "network_outbound_world_ignored",
+      "evaluator": "network",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "group_id": "sg-research",
+            "group_name": "research",
+            "region": "eu-west-2",
+            "vpc_id": "vpc-research",
+            "vpc_cidr": "10.0.0.0/16",
+            "vpc_error": null,
+            "inbound_rules": [],
+            "outbound_rule_count": 1,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "network_self_reference",
+      "evaluator": "network",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "group_id": "sg-research",
+            "group_name": "research",
+            "region": "eu-west-2",
+            "vpc_id": "vpc-research",
+            "vpc_cidr": "10.0.0.0/16",
+            "vpc_error": null,
+            "inbound_rules": [
+              {
+                "ip_protocol": "tcp",
+                "from_port": 22,
+                "to_port": 22,
+                "ipv4_cidrs": [],
+                "ipv6_cidrs": [],
+                "prefix_list_ids": [],
+                "source_security_group_ids": [
+                  "sg-research"
+                ],
+                "interpretable": true,
+                "unresolved_cidr": false
+              }
+            ],
+            "outbound_rule_count": 0,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "network_prefix_list_unresolved",
+      "evaluator": "network",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "group_id": "sg-research",
+            "group_name": "research",
+            "region": "eu-west-2",
+            "vpc_id": "vpc-research",
+            "vpc_cidr": "10.0.0.0/16",
+            "vpc_error": null,
+            "inbound_rules": [
+              {
+                "ip_protocol": "tcp",
+                "from_port": 22,
+                "to_port": 22,
+                "ipv4_cidrs": [],
+                "ipv6_cidrs": [],
+                "prefix_list_ids": [
+                  "pl-world"
+                ],
+                "source_security_group_ids": [],
+                "interpretable": true,
+                "unresolved_cidr": false
+              }
+            ],
+            "outbound_rule_count": 0,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "network_http_world_out_of_scope",
+      "evaluator": "network",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "group_id": "sg-research",
+            "group_name": "research",
+            "region": "eu-west-2",
+            "vpc_id": "vpc-research",
+            "vpc_cidr": "10.0.0.0/16",
+            "vpc_error": null,
+            "inbound_rules": [
+              {
+                "ip_protocol": "tcp",
+                "from_port": 80,
+                "to_port": 80,
+                "ipv4_cidrs": [
+                  "0.0.0.0/0"
+                ],
+                "ipv6_cidrs": [],
+                "prefix_list_ids": [],
+                "source_security_group_ids": [],
+                "interpretable": true,
+                "unresolved_cidr": false
+              }
+            ],
+            "outbound_rule_count": 0,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "network_port_22_boundary",
+      "evaluator": "network",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "group_id": "sg-research",
+            "group_name": "research",
+            "region": "eu-west-2",
+            "vpc_id": "vpc-research",
+            "vpc_cidr": "10.0.0.0/16",
+            "vpc_error": null,
+            "inbound_rules": [
+              {
+                "ip_protocol": "tcp",
+                "from_port": 22,
+                "to_port": 22,
+                "ipv4_cidrs": [
+                  "0.0.0.0/0"
+                ],
+                "ipv6_cidrs": [],
+                "prefix_list_ids": [],
+                "source_security_group_ids": [],
+                "interpretable": true,
+                "unresolved_cidr": false
+              }
+            ],
+            "outbound_rule_count": 0,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "network_port_23_not_ssh",
+      "evaluator": "network",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [
+          {
+            "group_id": "sg-research",
+            "group_name": "research",
+            "region": "eu-west-2",
+            "vpc_id": "vpc-research",
+            "vpc_cidr": "10.0.0.0/16",
+            "vpc_error": null,
+            "inbound_rules": [
+              {
+                "ip_protocol": "tcp",
+                "from_port": 23,
+                "to_port": 23,
+                "ipv4_cidrs": [
+                  "0.0.0.0/0"
+                ],
+                "ipv6_cidrs": [],
+                "prefix_list_ids": [],
+                "source_security_group_ids": [],
+                "interpretable": true,
+                "unresolved_cidr": false
+              }
+            ],
+            "outbound_rule_count": 0,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "network_empty_scope",
+      "evaluator": "network",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "network_access_denied",
+      "evaluator": "network",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [],
+        "errors": [
+          {
+            "code": "UnauthorizedOperation",
+            "class": "access_denied",
+            "operation": "DescribeSecurityGroups",
+            "message": "synthetic error",
+            "resource": "sg-research"
+          }
+        ],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "cloudtrail_compliant",
+      "evaluator": "cloudtrail",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "account",
+        "account_level_complete": true,
+        "resources": [
+          {
+            "name": "research-trail",
+            "home_region": "eu-west-2",
+            "is_multi_region": true,
+            "log_file_validation_enabled": true,
+            "is_logging": true,
+            "status_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic account-complete CloudTrail scope."
+      }
+    },
+    {
+      "case_id": "cloudtrail_absent",
+      "evaluator": "cloudtrail",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "account",
+        "account_level_complete": true,
+        "resources": [],
+        "errors": [],
+        "scope_description": "Synthetic account-complete CloudTrail scope."
+      }
+    },
+    {
+      "case_id": "cloudtrail_logging_disabled_validation_enabled",
+      "evaluator": "cloudtrail",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "account",
+        "account_level_complete": true,
+        "resources": [
+          {
+            "name": "research-trail",
+            "home_region": "eu-west-2",
+            "is_multi_region": true,
+            "log_file_validation_enabled": true,
+            "is_logging": false,
+            "status_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic account-complete CloudTrail scope."
+      }
+    },
+    {
+      "case_id": "cloudtrail_single_region",
+      "evaluator": "cloudtrail",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "account",
+        "account_level_complete": true,
+        "resources": [
+          {
+            "name": "research-trail",
+            "home_region": "eu-west-2",
+            "is_multi_region": false,
+            "log_file_validation_enabled": true,
+            "is_logging": true,
+            "status_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic account-complete CloudTrail scope."
+      }
+    },
+    {
+      "case_id": "cloudtrail_validation_disabled",
+      "evaluator": "cloudtrail",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "account",
+        "account_level_complete": true,
+        "resources": [
+          {
+            "name": "research-trail",
+            "home_region": "eu-west-2",
+            "is_multi_region": true,
+            "log_file_validation_enabled": false,
+            "is_logging": true,
+            "status_error": null,
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic account-complete CloudTrail scope."
+      }
+    },
+    {
+      "case_id": "cloudtrail_status_access_denied",
+      "evaluator": "cloudtrail",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "account",
+        "account_level_complete": true,
+        "resources": [
+          {
+            "name": "research-trail",
+            "home_region": "eu-west-2",
+            "is_multi_region": true,
+            "log_file_validation_enabled": true,
+            "is_logging": null,
+            "status_error": {
+              "code": "AccessDenied",
+              "class": "access_denied",
+              "operation": "GetTrailStatus",
+              "message": "synthetic error",
+              "resource": "research-trail"
+            },
+            "identity_error": null
+          }
+        ],
+        "errors": [],
+        "scope_description": "Synthetic account-complete CloudTrail scope."
+      }
+    },
+    {
+      "case_id": "cloudtrail_scope_not_authorised",
+      "evaluator": "cloudtrail",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "none",
+        "account_level_complete": false,
+        "resources": [],
+        "errors": [],
+        "scope_description": "Not authorised."
+      }
+    },
+    {
+      "case_id": "cloudtrail_named_empty_not_absence",
+      "evaluator": "cloudtrail",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "named",
+        "account_level_complete": false,
+        "resources": [],
+        "errors": [],
+        "scope_description": "Synthetic named scope."
+      }
+    },
+    {
+      "case_id": "cloudtrail_expired_credentials",
+      "evaluator": "cloudtrail",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "section": {
+        "scope_mode": "account",
+        "account_level_complete": false,
+        "resources": [],
+        "errors": [
+          {
+            "code": "ExpiredToken",
+            "class": "expired_credentials",
+            "operation": "DescribeTrails",
+            "message": "synthetic error",
+            "resource": null
+          }
+        ],
+        "scope_description": "Synthetic account-complete CloudTrail scope."
+      }
+    },
+    {
+      "case_id": "account_mixed_indicators",
+      "evaluator": "account",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "account": {
+        "iam": {
+          "scope_mode": "named",
+          "account_level_complete": false,
+          "resources": [
+            {
+              "user_name": "alice",
+              "console_access": true,
+              "console_error": null,
+              "mfa_devices": [],
+              "mfa_error": null,
+              "access_keys": [
+                {
+                  "access_key_id": "AKIAOLD",
+                  "status": "Active",
+                  "create_date": "2020-01-01T00:00:00+00:00"
+                }
+              ],
+              "access_keys_error": null,
+              "policies": [
+                {
+                  "policy_name": "wide",
+                  "policy_arn": null,
+                  "source": "user_inline",
+                  "group_name": null,
+                  "document": {
+                    "Version": "2012-10-17",
+                    "Statement": [
+                      {
+                        "Effect": "Allow",
+                        "Resource": "*",
+                        "Action": "*"
+                      }
+                    ]
+                  },
+                  "document_error": null
+                }
+              ],
+              "policies_error": null,
+              "identity_error": null
+            }
+          ],
+          "errors": [],
+          "scope_description": "Synthetic named scope."
+        },
+        "s3": {
+          "scope_mode": "named",
+          "account_level_complete": false,
+          "resources": [
+            {
+              "name": "public-bucket",
+              "region": "eu-west-2",
+              "public_access_block": {
+                "BlockPublicAcls": false,
+                "IgnorePublicAcls": false,
+                "BlockPublicPolicy": false,
+                "RestrictPublicBuckets": false
+              },
+              "public_access_block_absent": false,
+              "public_access_block_collected": true,
+              "public_access_block_error": null,
+              "policy_is_public": true,
+              "policy_absent": false,
+              "policy_collected": true,
+              "policy_error": null,
+              "policy_document": null,
+              "acl_grants": [
+                {
+                  "grantee_uri": null,
+                  "permission": "FULL_CONTROL"
+                }
+              ],
+              "acl_collected": true,
+              "acl_error": null,
+              "encryption_algorithm": null,
+              "encryption_absent": true,
+              "encryption_collected": true,
+              "encryption_error": null,
+              "versioning": "Suspended",
+              "versioning_collected": true,
+              "versioning_error": null,
+              "identity_error": null
+            }
+          ],
+          "errors": [],
+          "scope_description": "Synthetic named scope.",
+          "account_public_access_block": {
+            "collected": true,
+            "absent": true,
+            "configuration": null,
+            "error": null
+          }
+        },
+        "ec2": {
+          "scope_mode": "named",
+          "account_level_complete": false,
+          "resources": [
+            {
+              "instance_id": "i-research",
+              "region": "eu-west-2",
+              "metadata_http_tokens": "optional",
+              "metadata_http_endpoint": "enabled",
+              "metadata_hop_limit": 1,
+              "metadata_collected": true,
+              "metadata_error": null,
+              "public_ipv4": "203.0.113.8",
+              "ipv6_addresses": [],
+              "network_collected": true,
+              "network_error": null,
+              "volumes": [
+                {
+                  "volume_id": "vol-open",
+                  "encrypted": false,
+                  "encryption_collected": true,
+                  "encryption_error": null
+                }
+              ],
+              "volumes_error": null,
+              "identity_error": null
+            }
+          ],
+          "errors": [],
+          "scope_description": "Synthetic named scope."
+        },
+        "network": {
+          "scope_mode": "named",
+          "account_level_complete": false,
+          "resources": [
+            {
+              "group_id": "sg-ssh",
+              "group_name": "research",
+              "region": "eu-west-2",
+              "vpc_id": "vpc-research",
+              "vpc_cidr": "10.0.0.0/16",
+              "vpc_error": null,
+              "inbound_rules": [
+                {
+                  "ip_protocol": "tcp",
+                  "from_port": 22,
+                  "to_port": 22,
+                  "ipv4_cidrs": [
+                    "0.0.0.0/0"
+                  ],
+                  "ipv6_cidrs": [],
+                  "prefix_list_ids": [],
+                  "source_security_group_ids": [],
+                  "interpretable": true,
+                  "unresolved_cidr": false
+                }
+              ],
+              "outbound_rule_count": 0,
+              "identity_error": null
+            }
+          ],
+          "errors": [],
+          "scope_description": "Synthetic named scope."
+        },
+        "cloudtrail": {
+          "scope_mode": "account",
+          "account_level_complete": true,
+          "resources": [],
+          "errors": [],
+          "scope_description": "Synthetic account-complete CloudTrail scope."
+        }
+      }
+    },
+    {
+      "case_id": "account_compliant_configuration",
+      "evaluator": "account",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "account": {
+        "iam": {
+          "scope_mode": "named",
+          "account_level_complete": false,
+          "resources": [
+            {
+              "user_name": "alice",
+              "console_access": true,
+              "console_error": null,
+              "mfa_devices": [
+                {
+                  "serial_number": "arn:aws:iam::123456789012:mfa/alice"
+                }
+              ],
+              "mfa_error": null,
+              "access_keys": [
+                {
+                  "access_key_id": "AKIANEW",
+                  "status": "Active",
+                  "create_date": "2026-05-01T00:00:00+00:00"
+                }
+              ],
+              "access_keys_error": null,
+              "policies": [],
+              "policies_error": null,
+              "identity_error": null
+            }
+          ],
+          "errors": [],
+          "scope_description": "Synthetic named scope."
+        },
+        "s3": {
+          "scope_mode": "named",
+          "account_level_complete": false,
+          "resources": [
+            {
+              "name": "research-bucket",
+              "region": "eu-west-2",
+              "public_access_block": {
+                "BlockPublicAcls": true,
+                "IgnorePublicAcls": true,
+                "BlockPublicPolicy": true,
+                "RestrictPublicBuckets": true
+              },
+              "public_access_block_absent": false,
+              "public_access_block_collected": true,
+              "public_access_block_error": null,
+              "policy_is_public": false,
+              "policy_absent": false,
+              "policy_collected": true,
+              "policy_error": null,
+              "policy_document": null,
+              "acl_grants": [
+                {
+                  "grantee_uri": null,
+                  "permission": "FULL_CONTROL"
+                }
+              ],
+              "acl_collected": true,
+              "acl_error": null,
+              "encryption_algorithm": "AES256",
+              "encryption_absent": false,
+              "encryption_collected": true,
+              "encryption_error": null,
+              "versioning": "Enabled",
+              "versioning_collected": true,
+              "versioning_error": null,
+              "identity_error": null
+            }
+          ],
+          "errors": [],
+          "scope_description": "Synthetic named scope."
+        },
+        "ec2": {
+          "scope_mode": "named",
+          "account_level_complete": false,
+          "resources": [
+            {
+              "instance_id": "i-research",
+              "region": "eu-west-2",
+              "metadata_http_tokens": "required",
+              "metadata_http_endpoint": "enabled",
+              "metadata_hop_limit": 1,
+              "metadata_collected": true,
+              "metadata_error": null,
+              "public_ipv4": null,
+              "ipv6_addresses": [],
+              "network_collected": true,
+              "network_error": null,
+              "volumes": [
+                {
+                  "volume_id": "vol-research",
+                  "encrypted": true,
+                  "encryption_collected": true,
+                  "encryption_error": null
+                }
+              ],
+              "volumes_error": null,
+              "identity_error": null
+            }
+          ],
+          "errors": [],
+          "scope_description": "Synthetic named scope."
+        },
+        "network": {
+          "scope_mode": "named",
+          "account_level_complete": false,
+          "resources": [
+            {
+              "group_id": "sg-research",
+              "group_name": "research",
+              "region": "eu-west-2",
+              "vpc_id": "vpc-research",
+              "vpc_cidr": "10.0.0.0/16",
+              "vpc_error": null,
+              "inbound_rules": [
+                {
+                  "ip_protocol": "tcp",
+                  "from_port": 22,
+                  "to_port": 22,
+                  "ipv4_cidrs": [
+                    "10.0.0.0/8"
+                  ],
+                  "ipv6_cidrs": [],
+                  "prefix_list_ids": [],
+                  "source_security_group_ids": [],
+                  "interpretable": true,
+                  "unresolved_cidr": false
+                }
+              ],
+              "outbound_rule_count": 0,
+              "identity_error": null
+            }
+          ],
+          "errors": [],
+          "scope_description": "Synthetic named scope."
+        },
+        "cloudtrail": {
+          "scope_mode": "account",
+          "account_level_complete": true,
+          "resources": [
+            {
+              "name": "research-trail",
+              "home_region": "eu-west-2",
+              "is_multi_region": true,
+              "log_file_validation_enabled": true,
+              "is_logging": true,
+              "status_error": null,
+              "identity_error": null
+            }
+          ],
+          "errors": [],
+          "scope_description": "Synthetic account-complete CloudTrail scope."
+        }
+      }
+    },
+    {
+      "case_id": "account_not_authorised",
+      "evaluator": "account",
+      "config": {
+        "as_of": "2026-06-01T00:00:00+00:00",
+        "evidence_source": "synthetic_fixture"
+      },
+      "account": {
+        "iam": {
+          "scope_mode": "none",
+          "account_level_complete": false,
+          "resources": [],
+          "errors": [],
+          "scope_description": "Not authorised."
+        },
+        "s3": {
+          "scope_mode": "none",
+          "account_level_complete": false,
+          "resources": [],
+          "errors": [],
+          "scope_description": "Not authorised."
+        },
+        "ec2": {
+          "scope_mode": "none",
+          "account_level_complete": false,
+          "resources": [],
+          "errors": [],
+          "scope_description": "Not authorised."
+        },
+        "network": {
+          "scope_mode": "none",
+          "account_level_complete": false,
+          "resources": [],
+          "errors": [],
+          "scope_description": "Not authorised."
+        },
+        "cloudtrail": {
+          "scope_mode": "none",
+          "account_level_complete": false,
+          "resources": [],
+          "errors": [],
+          "scope_description": "Not authorised."
+        }
+      }
+    }
+  ]
+}

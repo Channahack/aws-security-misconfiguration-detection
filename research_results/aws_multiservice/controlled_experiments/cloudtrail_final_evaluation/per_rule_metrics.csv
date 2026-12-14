@@ -1,0 +1,7 @@
+evidence_class,rule_id,true_positives,true_negatives,false_positives,false_negatives,precision,recall,specificity,false_positive_rate,false_negative_rate
+live_aws,CT-001,1,0,0,0,1.000 (1/1),1.000 (1/1),undefined,undefined,0.000 (0/1)
+live_aws,CT-002,1,0,0,0,1.000 (1/1),1.000 (1/1),undefined,undefined,0.000 (0/1)
+live_aws,CT-003,0,0,0,0,undefined,undefined,undefined,undefined,undefined
+offline_fixture,CT-001,4,9,0,0,1.000 (4/4),1.000 (4/4),1.000 (9/9),0.000 (0/9),0.000 (0/4)
+offline_fixture,CT-002,4,6,0,0,1.000 (4/4),1.000 (4/4),1.000 (6/6),0.000 (0/6),0.000 (0/4)
+offline_fixture,CT-003,4,12,0,0,1.000 (4/4),1.000 (4/4),1.000 (12/12),0.000 (0/12),0.000 (0/4)

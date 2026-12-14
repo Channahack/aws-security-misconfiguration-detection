@@ -1,0 +1,6 @@
+evidence_class,experiment_id,inbound_state,valid_for_accuracy,end_to_end_ms,time_meaning
+live_baseline,EXP-VPC-A,none,True,1012.274,preserved live runner interval
+offline_configuration_fixture,EXP-VPC-B,ssh_world,True,0.057,local fixture interval after one warm-up
+offline_configuration_fixture,EXP-VPC-C,rdp_world,True,0.045,local fixture interval after one warm-up
+offline_configuration_fixture,EXP-VPC-D,all_traffic_world,True,0.040,local fixture interval after one warm-up
+offline_configuration_fixture,EXP-VPC-E,none,True,0.033,local fixture interval after one warm-up

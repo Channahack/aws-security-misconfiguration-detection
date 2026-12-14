@@ -1,0 +1,29 @@
+{
+  "evidence_label": "S3 EXPERIMENT AGGREGATION. Metrics are omitted until a valid completed run exists.",
+  "metrics_calculated": true,
+  "metrics": {
+    "positive_class": "FAIL",
+    "negative_class": "PASS",
+    "true_positives": 2,
+    "true_negatives": 7,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "assessments_in_metrics": 9,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.0,
+    "repeated_observation_note": "The nine planned rule assessments are repeated observations of one bucket across three configuration states, not nine independent resources."
+  },
+  "excluded_assessments": [],
+  "excluded_count": 0,
+  "unexecuted_or_not_yet_valid": [],
+  "completed_run_directories": [
+    "E:\\desertation'\\research_results\\aws_multiservice\\controlled_experiments\\runs\\EXP-S3-A\\20261207T004303Z",
+    "E:\\desertation'\\research_results\\aws_multiservice\\controlled_experiments\\runs\\EXP-S3-B\\20261207T005014Z",
+    "E:\\desertation'\\research_results\\aws_multiservice\\controlled_experiments\\runs\\EXP-S3-C\\20261207T010635Z"
+  ],
+  "repeated_observation_note": "The nine planned rule assessments are repeated observations of one bucket across three configuration states, not nine independent resources."
+}

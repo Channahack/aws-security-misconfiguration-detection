@@ -1,0 +1,4 @@
+case_id,rule_id,resource_id,expected_status,actual_status,classification,metrics_inclusion,exclusion_reason
+EXP-CT-LIVE,CT-001,account,FAIL,FAIL,TP,binary,
+EXP-CT-LIVE,CT-002,account,FAIL,FAIL,TP,binary,
+EXP-CT-LIVE,CT-003,account,NOT_APPLICABLE,NOT_APPLICABLE,,excluded,NOT_APPLICABLE is excluded from the binary confusion matrix

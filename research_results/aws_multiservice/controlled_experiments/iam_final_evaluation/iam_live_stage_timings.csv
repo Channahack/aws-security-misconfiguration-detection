@@ -1,0 +1,8 @@
+stage,duration_ms,percent_of_end_to_end
+authentication,424.688,19.071869
+collection,1792.063,80.477884
+configuration_verification,0.001,0.000045
+rule_evaluation,0.079,0.003548
+risk_scoring,0.042,0.001886
+unallocated_overhead,9.904,0.444768
+end_to_end,2226.777,100.0000

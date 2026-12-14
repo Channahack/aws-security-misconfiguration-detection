@@ -1,0 +1,16 @@
+metric,value,status
+evidence_class,live_aws,EXP-EC2-A
+valid_for_accuracy,true,recorded
+assessments,3,binary
+true_positives,0,count
+true_negatives,3,count
+false_positives,0,count
+false_negatives,0,count
+accuracy,1.000 (3/3),defined
+precision,undefined,undefined
+recall,undefined,undefined
+f1_score,undefined,undefined
+specificity,1.000 (3/3),defined
+false_positive_rate,0.000 (0/3),defined
+false_negative_rate,undefined,undefined
+aws_api_calls,6,recorded

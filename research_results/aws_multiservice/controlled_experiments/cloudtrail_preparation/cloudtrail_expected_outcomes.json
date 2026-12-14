@@ -1,0 +1,825 @@
+{
+  "label": "INDEPENDENT CLOUDTRAIL GROUND TRUTH. Assigned from the written rule specifications and the published weight table. Not scanner output.",
+  "positive_class": "FAIL",
+  "negative_class": "PASS",
+  "repeated_observation_note": "These rows are separate offline fixtures. They are not independent AWS accounts and they are not a live CloudTrail sample.",
+  "score_basis": "FAIL rows use the unchanged weights. CT-001 adds 25 and 6. CT-002 adds 15 and 6. CT-003 adds 12 and 6. The control-gap cap is 49. PASS, UNKNOWN, ERROR and NOT_APPLICABLE are not scored.",
+  "cases": [
+    {
+      "case_id": "EXP-CT-A",
+      "title": "No configured trails and a complete account list",
+      "expected": [
+        {
+          "rule_id": "CT-001",
+          "resource_id": "account",
+          "status": "FAIL",
+          "finding_class": "control_gap",
+          "priority_score": 31,
+          "priority_band": "Medium",
+          "metrics": "binary",
+          "rationale": "A complete empty account list is absence of a configured trail, not absence of event history."
+        },
+        {
+          "rule_id": "CT-002",
+          "resource_id": "account",
+          "status": "FAIL",
+          "finding_class": "control_gap",
+          "priority_score": 21,
+          "priority_band": "Low",
+          "metrics": "binary",
+          "rationale": "A complete list with no logging multi-region trail fails coverage when every status was readable."
+        },
+        {
+          "rule_id": "CT-003",
+          "resource_id": "account",
+          "status": "NOT_APPLICABLE",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "Validation does not apply when a complete list contains no trail."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-CT-B",
+      "title": "No trails returned and the account list is incomplete",
+      "expected": [
+        {
+          "rule_id": "CT-001",
+          "resource_id": "authorised-scope",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "An incomplete empty list is not a confirmed absence and is not a pass."
+        },
+        {
+          "rule_id": "CT-002",
+          "resource_id": "authorised-scope",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "A partial list cannot prove that multi-region coverage is absent."
+        },
+        {
+          "rule_id": "CT-003",
+          "resource_id": "authorised-scope",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "Validation is not assessed as passing or failing when the trail list is incomplete and empty."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-CT-C",
+      "title": "Single-region trail with logging and validation enabled",
+      "expected": [
+        {
+          "rule_id": "CT-001",
+          "resource_id": "london-single",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "IsLogging true is a pass for the logging rule."
+        },
+        {
+          "rule_id": "CT-002",
+          "resource_id": "account",
+          "status": "FAIL",
+          "finding_class": "control_gap",
+          "priority_score": 21,
+          "priority_band": "Low",
+          "metrics": "binary",
+          "rationale": "A single-region logging trail does not satisfy multi-region coverage."
+        },
+        {
+          "rule_id": "CT-003",
+          "resource_id": "london-single",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "LogFileValidationEnabled true is a pass for the validation rule."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-CT-D",
+      "title": "Multi-region trail with logging and validation enabled",
+      "expected": [
+        {
+          "rule_id": "CT-001",
+          "resource_id": "london-multi",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "IsLogging true is a pass for the logging rule."
+        },
+        {
+          "rule_id": "CT-002",
+          "resource_id": "account",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "One collected trail is multi-region and logging."
+        },
+        {
+          "rule_id": "CT-003",
+          "resource_id": "london-multi",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "LogFileValidationEnabled true is a pass for the validation rule."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-CT-E",
+      "title": "Multi-region trail with logging disabled and validation enabled",
+      "expected": [
+        {
+          "rule_id": "CT-001",
+          "resource_id": "london-stopped",
+          "status": "FAIL",
+          "finding_class": "control_gap",
+          "priority_score": 31,
+          "priority_band": "Medium",
+          "metrics": "binary",
+          "rationale": "IsLogging false fails the logging rule for that trail."
+        },
+        {
+          "rule_id": "CT-002",
+          "resource_id": "account",
+          "status": "FAIL",
+          "finding_class": "control_gap",
+          "priority_score": 21,
+          "priority_band": "Low",
+          "metrics": "binary",
+          "rationale": "A multi-region trail that is not logging does not supply coverage."
+        },
+        {
+          "rule_id": "CT-003",
+          "resource_id": "london-stopped",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "Validation can pass while logging is off. Logging remains CT-001."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-CT-F",
+      "title": "Multi-region logging trail with validation disabled",
+      "expected": [
+        {
+          "rule_id": "CT-001",
+          "resource_id": "london-unvalidated",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "IsLogging true is a pass for the logging rule."
+        },
+        {
+          "rule_id": "CT-002",
+          "resource_id": "account",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "The trail is multi-region and logging."
+        },
+        {
+          "rule_id": "CT-003",
+          "resource_id": "london-unvalidated",
+          "status": "FAIL",
+          "finding_class": "control_gap",
+          "priority_score": 18,
+          "priority_band": "Low",
+          "metrics": "binary",
+          "rationale": "LogFileValidationEnabled false fails the validation rule."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-CT-G",
+      "title": "Multi-region logging trail with validation not returned",
+      "expected": [
+        {
+          "rule_id": "CT-001",
+          "resource_id": "london-unknown-validation",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "IsLogging true is a pass for the logging rule."
+        },
+        {
+          "rule_id": "CT-002",
+          "resource_id": "account",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "The trail is multi-region and logging."
+        },
+        {
+          "rule_id": "CT-003",
+          "resource_id": "london-unknown-validation",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "A missing validation field is unknown, not a pass and not a fail."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-CT-H",
+      "title": "Multiple trails with mixed logging states",
+      "expected": [
+        {
+          "rule_id": "CT-001",
+          "resource_id": "alpha",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "The first trail is logging."
+        },
+        {
+          "rule_id": "CT-003",
+          "resource_id": "alpha",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "The first trail has validation enabled."
+        },
+        {
+          "rule_id": "CT-001",
+          "resource_id": "beta",
+          "status": "FAIL",
+          "finding_class": "control_gap",
+          "priority_score": 31,
+          "priority_band": "Medium",
+          "metrics": "binary",
+          "rationale": "The second trail reports IsLogging false."
+        },
+        {
+          "rule_id": "CT-003",
+          "resource_id": "beta",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "The second trail has validation enabled."
+        },
+        {
+          "rule_id": "CT-002",
+          "resource_id": "account",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "Coverage passes when any collected trail is multi-region and logging."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-CT-I",
+      "title": "Multiple trails with mixed validation states",
+      "expected": [
+        {
+          "rule_id": "CT-001",
+          "resource_id": "alpha",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "The first trail is logging."
+        },
+        {
+          "rule_id": "CT-003",
+          "resource_id": "alpha",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "The first trail has validation enabled."
+        },
+        {
+          "rule_id": "CT-001",
+          "resource_id": "beta",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "The second trail is logging."
+        },
+        {
+          "rule_id": "CT-003",
+          "resource_id": "beta",
+          "status": "FAIL",
+          "finding_class": "control_gap",
+          "priority_score": 18,
+          "priority_band": "Low",
+          "metrics": "binary",
+          "rationale": "The second trail has validation disabled."
+        },
+        {
+          "rule_id": "CT-002",
+          "resource_id": "account",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "Both trails are multi-region and logging."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-CT-J",
+      "title": "Cross-region trail whose logging status is not read",
+      "expected": [
+        {
+          "rule_id": "CT-001",
+          "resource_id": "foreign-multi",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "Logging status was not read because the home region is outside eu-west-2. That is not a pass."
+        },
+        {
+          "rule_id": "CT-003",
+          "resource_id": "foreign-multi",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "Validation was present on the DescribeTrails record and does not require GetTrailStatus."
+        },
+        {
+          "rule_id": "CT-002",
+          "resource_id": "account",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "An unread logging status leaves coverage unresolved. The gap is not confirmed and not passed."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-CT-J2",
+      "title": "Unread cross-region trail beside a local single-region logging trail",
+      "expected": [
+        {
+          "rule_id": "CT-001",
+          "resource_id": "foreign-multi",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "The foreign trail status was not read."
+        },
+        {
+          "rule_id": "CT-003",
+          "resource_id": "foreign-multi",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "Validation was present on the foreign trail record."
+        },
+        {
+          "rule_id": "CT-001",
+          "resource_id": "london-single",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "The local trail is logging."
+        },
+        {
+          "rule_id": "CT-003",
+          "resource_id": "london-single",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "The local trail has validation enabled."
+        },
+        {
+          "rule_id": "CT-002",
+          "resource_id": "account",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "The local trail is single-region. The foreign status is unread, so absence of coverage is not confirmed."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-CT-K",
+      "title": "DescribeTrails returns AccessDenied",
+      "expected": [
+        {
+          "rule_id": "CT-001",
+          "resource_id": "authorised-scope",
+          "status": "ERROR",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "AccessDenied on the account list is an error, not a pass and not evidence of absence."
+        },
+        {
+          "rule_id": "CT-002",
+          "resource_id": "authorised-scope",
+          "status": "ERROR",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "Coverage is not assessed after the account list fails."
+        },
+        {
+          "rule_id": "CT-003",
+          "resource_id": "authorised-scope",
+          "status": "ERROR",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "Validation is not assessed after the account list fails."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-CT-L",
+      "title": "GetTrailStatus returns AccessDenied",
+      "expected": [
+        {
+          "rule_id": "CT-001",
+          "resource_id": "status-denied",
+          "status": "ERROR",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "AccessDenied on GetTrailStatus is an error for the logging rule."
+        },
+        {
+          "rule_id": "CT-003",
+          "resource_id": "status-denied",
+          "status": "FAIL",
+          "finding_class": "control_gap",
+          "priority_score": 18,
+          "priority_band": "Low",
+          "metrics": "binary",
+          "rationale": "Validation was collected as false and does not depend on the status call."
+        },
+        {
+          "rule_id": "CT-002",
+          "resource_id": "account",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "A failed status leaves coverage unresolved."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-CT-M",
+      "title": "GetTrailStatus returns an API error",
+      "expected": [
+        {
+          "rule_id": "CT-001",
+          "resource_id": "status-failed",
+          "status": "ERROR",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "An API error on GetTrailStatus is an error for the logging rule."
+        },
+        {
+          "rule_id": "CT-003",
+          "resource_id": "status-failed",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "Validation was collected as true."
+        },
+        {
+          "rule_id": "CT-002",
+          "resource_id": "account",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "A failed status leaves coverage unresolved."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-CT-N",
+      "title": "Trail configuration fields were not returned",
+      "expected": [
+        {
+          "rule_id": "CT-001",
+          "resource_id": "incomplete-fields",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "A missing IsLogging value is unknown, not a pass."
+        },
+        {
+          "rule_id": "CT-003",
+          "resource_id": "incomplete-fields",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "A missing validation value is unknown, not a pass."
+        },
+        {
+          "rule_id": "CT-002",
+          "resource_id": "account",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "Missing multi-region and logging fields leave coverage unresolved."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-CT-O",
+      "title": "Combined logging, region and validation gaps",
+      "expected": [
+        {
+          "rule_id": "CT-001",
+          "resource_id": "combined",
+          "status": "FAIL",
+          "finding_class": "control_gap",
+          "priority_score": 31,
+          "priority_band": "Medium",
+          "metrics": "binary",
+          "rationale": "Logging is disabled."
+        },
+        {
+          "rule_id": "CT-002",
+          "resource_id": "account",
+          "status": "FAIL",
+          "finding_class": "control_gap",
+          "priority_score": 21,
+          "priority_band": "Low",
+          "metrics": "binary",
+          "rationale": "The only trail is single-region and not logging."
+        },
+        {
+          "rule_id": "CT-003",
+          "resource_id": "combined",
+          "status": "FAIL",
+          "finding_class": "control_gap",
+          "priority_score": 18,
+          "priority_band": "Low",
+          "metrics": "binary",
+          "rationale": "Validation is disabled."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-CT-P",
+      "title": "Named scope with no trails",
+      "expected": [
+        {
+          "rule_id": "CT-001",
+          "resource_id": "authorised-scope",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "A named empty scope is not account absence."
+        },
+        {
+          "rule_id": "CT-002",
+          "resource_id": "authorised-scope",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "A named empty scope cannot prove missing coverage."
+        },
+        {
+          "rule_id": "CT-003",
+          "resource_id": "authorised-scope",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "A named empty scope is not a complete absence, so validation is not marked inapplicable."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-CT-Q",
+      "title": "Named trail identity call returns AccessDenied",
+      "expected": [
+        {
+          "rule_id": "CT-001",
+          "resource_id": "denied-trail",
+          "status": "ERROR",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "An identity error on the trail is an error for the logging rule."
+        },
+        {
+          "rule_id": "CT-003",
+          "resource_id": "denied-trail",
+          "status": "ERROR",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "An identity error on the trail is an error for the validation rule."
+        },
+        {
+          "rule_id": "CT-002",
+          "resource_id": "account",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "An identity error leaves coverage unresolved."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-CT-R",
+      "title": "CloudTrail collection was not authorised",
+      "expected": [
+        {
+          "rule_id": "CT-001",
+          "resource_id": "authorised-scope",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "An unauthorised service is not treated as compliant."
+        },
+        {
+          "rule_id": "CT-002",
+          "resource_id": "authorised-scope",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "Coverage is not assessed when collection was not authorised."
+        },
+        {
+          "rule_id": "CT-003",
+          "resource_id": "authorised-scope",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "Validation is not assessed when collection was not authorised."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-CT-S",
+      "title": "Named subset that contains one logging multi-region trail",
+      "expected": [
+        {
+          "rule_id": "CT-001",
+          "resource_id": "partial-multi",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "The collected trail is logging. The partial list does not turn that fact into a pass for uncollected trails."
+        },
+        {
+          "rule_id": "CT-002",
+          "resource_id": "account",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "Seeing one logging multi-region trail is enough for a coverage pass. The partial list does not create an absence finding."
+        },
+        {
+          "rule_id": "CT-003",
+          "resource_id": "partial-multi",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "Validation is enabled on the collected trail."
+        }
+      ]
+    },
+    {
+      "case_id": "EXP-CT-T",
+      "title": "Status error whose class is not an API failure",
+      "expected": [
+        {
+          "rule_id": "CT-001",
+          "resource_id": "odd-status",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "A status error outside the API failure classes is unknown, not a pass."
+        },
+        {
+          "rule_id": "CT-003",
+          "resource_id": "odd-status",
+          "status": "PASS",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "binary",
+          "rationale": "Validation was collected as true."
+        },
+        {
+          "rule_id": "CT-002",
+          "resource_id": "account",
+          "status": "UNKNOWN",
+          "finding_class": "none",
+          "priority_score": null,
+          "priority_band": "not_scored",
+          "metrics": "excluded",
+          "rationale": "The unresolved status blocks a coverage fail and a coverage pass."
+        }
+      ]
+    }
+  ]
+}

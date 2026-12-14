@@ -1,0 +1,1452 @@
+{
+  "label": "OFFLINE S3 CONTROLLED-EXPERIMENT EVALUATION. Computed from saved evidence. Not a new AWS observation.",
+  "generated_at_utc": "2026-12-07T01:20:58Z",
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "aws_calls_made": false,
+  "live_experiments_rerun": false,
+  "operator_approved": false,
+  "positive_class": "FAIL",
+  "negative_class": "PASS",
+  "repeated_observation_note": "The nine planned rule assessments are repeated observations of one bucket across three configuration states, not nine independent resources.",
+  "generalisability_statement": "The pooled rates describe nine repeated assessments of one bucket. They do not establish generalisable AWS detection accuracy.",
+  "checks": [
+    {
+      "check": "EXP-S3-A authenticated",
+      "expected": "authenticated",
+      "observed": "authenticated",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A account matched",
+      "expected": "True",
+      "observed": "True",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A scanner user",
+      "expected": "dissertation-scanner",
+      "observed": "dissertation-scanner",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A region",
+      "expected": "eu-west-2",
+      "observed": "eu-west-2",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A bucket",
+      "expected": "dissertation-security-lab-20261207",
+      "observed": "dissertation-security-lab-20261207",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A observation status",
+      "expected": "observed",
+      "observed": "observed",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A expected versioning",
+      "expected": "Disabled",
+      "observed": "Disabled",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A observed versioning",
+      "expected": "Disabled",
+      "observed": "Disabled",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A configuration versioning",
+      "expected": "Disabled",
+      "observed": "Disabled",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A valid for accuracy",
+      "expected": "True",
+      "observed": "True",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A invalid reason empty",
+      "expected": "",
+      "observed": "",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A live evidence",
+      "expected": "True",
+      "observed": "True",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A S3-001",
+      "expected": "PASS",
+      "observed": "PASS",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A S3-001 comparison",
+      "expected": "PASS",
+      "observed": "PASS",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A S3-001 expected label",
+      "expected": "PASS",
+      "observed": "PASS",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A S3-002",
+      "expected": "PASS",
+      "observed": "PASS",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A S3-002 comparison",
+      "expected": "PASS",
+      "observed": "PASS",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A S3-002 expected label",
+      "expected": "PASS",
+      "observed": "PASS",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A S3-003",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A S3-003 comparison",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A S3-003 expected label",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A scored finding count",
+      "expected": "1",
+      "observed": "1",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A priority score",
+      "expected": "18",
+      "observed": "18",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A priority band",
+      "expected": "Low",
+      "observed": "Low",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A finding class",
+      "expected": "control_gap",
+      "observed": "control_gap",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A cap applied",
+      "expected": "",
+      "observed": "",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A end-to-end ms",
+      "expected": "1528.840",
+      "observed": "1528.840",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A API sum matches summary",
+      "expected": "1393.189",
+      "observed": "1393.189",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A residual non-negative",
+      "expected": "yes",
+      "observed": "yes",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A bucket BPA fully enabled",
+      "expected": "True",
+      "observed": "True",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A policy absent",
+      "expected": "True",
+      "observed": "True",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A policy error empty",
+      "expected": "None",
+      "observed": "None",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A account BPA absent",
+      "expected": "True",
+      "observed": "True",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A account BPA error empty",
+      "expected": "None",
+      "observed": "None",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A encryption",
+      "expected": "AES256",
+      "observed": "AES256",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A public ACL grant",
+      "expected": "False",
+      "observed": "False",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A unexpected API errors",
+      "expected": "0",
+      "observed": "0",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-A access denied",
+      "expected": "0",
+      "observed": "0",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B authenticated",
+      "expected": "authenticated",
+      "observed": "authenticated",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B account matched",
+      "expected": "True",
+      "observed": "True",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B scanner user",
+      "expected": "dissertation-scanner",
+      "observed": "dissertation-scanner",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B region",
+      "expected": "eu-west-2",
+      "observed": "eu-west-2",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B bucket",
+      "expected": "dissertation-security-lab-20261207",
+      "observed": "dissertation-security-lab-20261207",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B observation status",
+      "expected": "observed",
+      "observed": "observed",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B expected versioning",
+      "expected": "Enabled",
+      "observed": "Enabled",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B observed versioning",
+      "expected": "Enabled",
+      "observed": "Enabled",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B configuration versioning",
+      "expected": "Enabled",
+      "observed": "Enabled",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B valid for accuracy",
+      "expected": "True",
+      "observed": "True",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B invalid reason empty",
+      "expected": "",
+      "observed": "",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B live evidence",
+      "expected": "True",
+      "observed": "True",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B S3-001",
+      "expected": "PASS",
+      "observed": "PASS",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B S3-001 comparison",
+      "expected": "PASS",
+      "observed": "PASS",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B S3-001 expected label",
+      "expected": "PASS",
+      "observed": "PASS",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B S3-002",
+      "expected": "PASS",
+      "observed": "PASS",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B S3-002 comparison",
+      "expected": "PASS",
+      "observed": "PASS",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B S3-002 expected label",
+      "expected": "PASS",
+      "observed": "PASS",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B S3-003",
+      "expected": "PASS",
+      "observed": "PASS",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B S3-003 comparison",
+      "expected": "PASS",
+      "observed": "PASS",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B S3-003 expected label",
+      "expected": "PASS",
+      "observed": "PASS",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B scored finding count",
+      "expected": "0",
+      "observed": "0",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B all bands unscored",
+      "expected": "yes",
+      "observed": "yes",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B end-to-end ms",
+      "expected": "1473.575",
+      "observed": "1473.575",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B API sum matches summary",
+      "expected": "1332.405",
+      "observed": "1332.405",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B residual non-negative",
+      "expected": "yes",
+      "observed": "yes",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B bucket BPA fully enabled",
+      "expected": "True",
+      "observed": "True",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B policy absent",
+      "expected": "True",
+      "observed": "True",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B policy error empty",
+      "expected": "None",
+      "observed": "None",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B account BPA absent",
+      "expected": "True",
+      "observed": "True",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B account BPA error empty",
+      "expected": "None",
+      "observed": "None",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B encryption",
+      "expected": "AES256",
+      "observed": "AES256",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B public ACL grant",
+      "expected": "False",
+      "observed": "False",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B unexpected API errors",
+      "expected": "0",
+      "observed": "0",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-B access denied",
+      "expected": "0",
+      "observed": "0",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C authenticated",
+      "expected": "authenticated",
+      "observed": "authenticated",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C account matched",
+      "expected": "True",
+      "observed": "True",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C scanner user",
+      "expected": "dissertation-scanner",
+      "observed": "dissertation-scanner",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C region",
+      "expected": "eu-west-2",
+      "observed": "eu-west-2",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C bucket",
+      "expected": "dissertation-security-lab-20261207",
+      "observed": "dissertation-security-lab-20261207",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C observation status",
+      "expected": "observed",
+      "observed": "observed",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C expected versioning",
+      "expected": "Suspended",
+      "observed": "Suspended",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C observed versioning",
+      "expected": "Suspended",
+      "observed": "Suspended",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C configuration versioning",
+      "expected": "Suspended",
+      "observed": "Suspended",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C valid for accuracy",
+      "expected": "True",
+      "observed": "True",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C invalid reason empty",
+      "expected": "",
+      "observed": "",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C live evidence",
+      "expected": "True",
+      "observed": "True",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C S3-001",
+      "expected": "PASS",
+      "observed": "PASS",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C S3-001 comparison",
+      "expected": "PASS",
+      "observed": "PASS",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C S3-001 expected label",
+      "expected": "PASS",
+      "observed": "PASS",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C S3-002",
+      "expected": "PASS",
+      "observed": "PASS",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C S3-002 comparison",
+      "expected": "PASS",
+      "observed": "PASS",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C S3-002 expected label",
+      "expected": "PASS",
+      "observed": "PASS",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C S3-003",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C S3-003 comparison",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C S3-003 expected label",
+      "expected": "FAIL",
+      "observed": "FAIL",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C scored finding count",
+      "expected": "1",
+      "observed": "1",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C priority score",
+      "expected": "18",
+      "observed": "18",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C priority band",
+      "expected": "Low",
+      "observed": "Low",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C finding class",
+      "expected": "control_gap",
+      "observed": "control_gap",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C cap applied",
+      "expected": "",
+      "observed": "",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C end-to-end ms",
+      "expected": "2909.882",
+      "observed": "2909.882",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C API sum matches summary",
+      "expected": "2773.498",
+      "observed": "2773.498",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C residual non-negative",
+      "expected": "yes",
+      "observed": "yes",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C bucket BPA fully enabled",
+      "expected": "True",
+      "observed": "True",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C policy absent",
+      "expected": "True",
+      "observed": "True",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C policy error empty",
+      "expected": "None",
+      "observed": "None",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C account BPA absent",
+      "expected": "True",
+      "observed": "True",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C account BPA error empty",
+      "expected": "None",
+      "observed": "None",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C encryption",
+      "expected": "AES256",
+      "observed": "AES256",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C public ACL grant",
+      "expected": "False",
+      "observed": "False",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C unexpected API errors",
+      "expected": "0",
+      "observed": "0",
+      "match": "yes"
+    },
+    {
+      "check": "EXP-S3-C access denied",
+      "expected": "0",
+      "observed": "0",
+      "match": "yes"
+    }
+  ],
+  "discrepancies": [],
+  "aggregator_stdout": "Metrics calculated: True\nThe nine planned rule assessments are repeated observations of one bucket across three configuration states, not nine independent resources.\nAggregation status written to aggregation_status.json\n",
+  "aggregator_match": true,
+  "aggregator_metrics": {
+    "positive_class": "FAIL",
+    "negative_class": "PASS",
+    "true_positives": 2,
+    "true_negatives": 7,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "assessments_in_metrics": 9,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.0,
+    "repeated_observation_note": "The nine planned rule assessments are repeated observations of one bucket across three configuration states, not nine independent resources."
+  },
+  "pooled": {
+    "true_positives": 2,
+    "true_negatives": 7,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "assessments": 9,
+    "accuracy": "1",
+    "precision": "1",
+    "recall": "1",
+    "f1_score": "1",
+    "specificity": "1",
+    "false_positive_rate": "0",
+    "false_negative_rate": "0",
+    "positive_ground_truth": 2,
+    "negative_ground_truth": 7,
+    "agreement": 9
+  },
+  "per_rule": [
+    {
+      "true_positives": 0,
+      "true_negatives": 3,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "assessments": 3,
+      "accuracy": "1",
+      "precision": null,
+      "recall": null,
+      "f1_score": null,
+      "specificity": "1",
+      "false_positive_rate": "0",
+      "false_negative_rate": null,
+      "positive_ground_truth": 0,
+      "negative_ground_truth": 3,
+      "agreement": 3,
+      "rule_id": "S3-001",
+      "note": "No positive ground-truth case. Positive-class recall, false-negative rate, precision and F1 are undefined."
+    },
+    {
+      "true_positives": 0,
+      "true_negatives": 3,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "assessments": 3,
+      "accuracy": "1",
+      "precision": null,
+      "recall": null,
+      "f1_score": null,
+      "specificity": "1",
+      "false_positive_rate": "0",
+      "false_negative_rate": null,
+      "positive_ground_truth": 0,
+      "negative_ground_truth": 3,
+      "agreement": 3,
+      "rule_id": "S3-002",
+      "note": "No positive ground-truth case. Positive-class recall, false-negative rate, precision and F1 are undefined."
+    },
+    {
+      "true_positives": 2,
+      "true_negatives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "assessments": 3,
+      "accuracy": "1",
+      "precision": "1",
+      "recall": "1",
+      "f1_score": "1",
+      "specificity": "1",
+      "false_positive_rate": "0",
+      "false_negative_rate": "0",
+      "positive_ground_truth": 2,
+      "negative_ground_truth": 1,
+      "agreement": 3,
+      "rule_id": "S3-003",
+      "note": ""
+    }
+  ],
+  "timing": {
+    "by_experiment": [
+      {
+        "experiment_id": "EXP-S3-A",
+        "authentication_ms": "442.958",
+        "configuration_collection_ms": "1059.878",
+        "rule_evaluation_ms": "0.053",
+        "risk_scoring_ms": "0.045",
+        "inter_stage_residual_ms": "25.906",
+        "end_to_end_ms": "1528.84",
+        "api_duration_sum_ms": "1393.189",
+        "collection_share": "0.6932563250569058894325109233",
+        "collection_minus_named_api_ms": "0.126",
+        "end_to_end_minus_api_sum_ms": "135.651"
+      },
+      {
+        "experiment_id": "EXP-S3-B",
+        "authentication_ms": "424.394",
+        "configuration_collection_ms": "1021.289",
+        "rule_evaluation_ms": "0.056",
+        "risk_scoring_ms": "0.04",
+        "inter_stage_residual_ms": "27.796",
+        "end_to_end_ms": "1473.575",
+        "api_duration_sum_ms": "1332.405",
+        "collection_share": "0.6930688970700507269735167874",
+        "collection_minus_named_api_ms": "0.139",
+        "end_to_end_minus_api_sum_ms": "141.170"
+      },
+      {
+        "experiment_id": "EXP-S3-C",
+        "authentication_ms": "478.899",
+        "configuration_collection_ms": "2404.504",
+        "rule_evaluation_ms": "0.055",
+        "risk_scoring_ms": "0.045",
+        "inter_stage_residual_ms": "26.379",
+        "end_to_end_ms": "2909.882",
+        "api_duration_sum_ms": "2773.498",
+        "collection_share": "0.8263235416418947572444518369",
+        "collection_minus_named_api_ms": "0.156",
+        "end_to_end_minus_api_sum_ms": "136.384"
+      }
+    ],
+    "summary": {
+      "end_to_end": {
+        "n": "3",
+        "mean_ms": "1970.766",
+        "median_ms": "1528.840",
+        "minimum_ms": "1473.575",
+        "maximum_ms": "2909.882",
+        "range_ms": "1436.307",
+        "sample_standard_deviation_ms": "813.768"
+      },
+      "authentication": {
+        "n": "3",
+        "mean_ms": "448.750",
+        "median_ms": "442.958",
+        "minimum_ms": "424.394",
+        "maximum_ms": "478.899",
+        "range_ms": "54.505",
+        "sample_standard_deviation_ms": "27.710"
+      },
+      "configuration_collection": {
+        "n": "3",
+        "mean_ms": "1495.224",
+        "median_ms": "1059.878",
+        "minimum_ms": "1021.289",
+        "maximum_ms": "2404.504",
+        "range_ms": "1383.215",
+        "sample_standard_deviation_ms": "787.696"
+      },
+      "rule_evaluation": {
+        "n": "3",
+        "mean_ms": "0.055",
+        "median_ms": "0.055",
+        "minimum_ms": "0.053",
+        "maximum_ms": "0.056",
+        "range_ms": "0.003",
+        "sample_standard_deviation_ms": "0.002"
+      },
+      "risk_scoring": {
+        "n": "3",
+        "mean_ms": "0.043",
+        "median_ms": "0.045",
+        "minimum_ms": "0.040",
+        "maximum_ms": "0.045",
+        "range_ms": "0.005",
+        "sample_standard_deviation_ms": "0.003"
+      },
+      "inter_stage_residual": {
+        "n": "3",
+        "mean_ms": "26.694",
+        "median_ms": "26.379",
+        "minimum_ms": "25.906",
+        "maximum_ms": "27.796",
+        "range_ms": "1.890",
+        "sample_standard_deviation_ms": "0.984"
+      },
+      "api_duration_sum": {
+        "n": "3",
+        "mean_ms": "1833.031",
+        "median_ms": "1393.189",
+        "minimum_ms": "1332.405",
+        "maximum_ms": "2773.498",
+        "range_ms": "1441.093",
+        "sample_standard_deviation_ms": "815.035"
+      }
+    },
+    "api_rows": [
+      {
+        "experiment_id": "EXP-S3-A",
+        "versioning_observed": "Disabled",
+        "call_index": "1",
+        "service": "sts",
+        "operation": "get_caller_identity",
+        "outcome": "success",
+        "error_class": "",
+        "elapsed_ms": "333.437"
+      },
+      {
+        "experiment_id": "EXP-S3-B",
+        "versioning_observed": "Enabled",
+        "call_index": "1",
+        "service": "sts",
+        "operation": "get_caller_identity",
+        "outcome": "success",
+        "error_class": "",
+        "elapsed_ms": "311.255"
+      },
+      {
+        "experiment_id": "EXP-S3-C",
+        "versioning_observed": "Suspended",
+        "call_index": "1",
+        "service": "sts",
+        "operation": "get_caller_identity",
+        "outcome": "success",
+        "error_class": "",
+        "elapsed_ms": "369.15"
+      },
+      {
+        "experiment_id": "EXP-S3-A",
+        "versioning_observed": "Disabled",
+        "call_index": "2",
+        "service": "s3",
+        "operation": "get_bucket_location",
+        "outcome": "success",
+        "error_class": "",
+        "elapsed_ms": "297.114"
+      },
+      {
+        "experiment_id": "EXP-S3-B",
+        "versioning_observed": "Enabled",
+        "call_index": "2",
+        "service": "s3",
+        "operation": "get_bucket_location",
+        "outcome": "success",
+        "error_class": "",
+        "elapsed_ms": "273.173"
+      },
+      {
+        "experiment_id": "EXP-S3-C",
+        "versioning_observed": "Suspended",
+        "call_index": "2",
+        "service": "s3",
+        "operation": "get_bucket_location",
+        "outcome": "success",
+        "error_class": "",
+        "elapsed_ms": "374.698"
+      },
+      {
+        "experiment_id": "EXP-S3-A",
+        "versioning_observed": "Disabled",
+        "call_index": "3",
+        "service": "s3",
+        "operation": "get_public_access_block",
+        "outcome": "success",
+        "error_class": "",
+        "elapsed_ms": "293.76"
+      },
+      {
+        "experiment_id": "EXP-S3-B",
+        "versioning_observed": "Enabled",
+        "call_index": "3",
+        "service": "s3",
+        "operation": "get_public_access_block",
+        "outcome": "success",
+        "error_class": "",
+        "elapsed_ms": "293.298"
+      },
+      {
+        "experiment_id": "EXP-S3-C",
+        "versioning_observed": "Suspended",
+        "call_index": "3",
+        "service": "s3",
+        "operation": "get_public_access_block",
+        "outcome": "success",
+        "error_class": "",
+        "elapsed_ms": "398.549"
+      },
+      {
+        "experiment_id": "EXP-S3-A",
+        "versioning_observed": "Disabled",
+        "call_index": "4",
+        "service": "s3",
+        "operation": "get_bucket_policy_status",
+        "outcome": "error",
+        "error_class": "not_found",
+        "elapsed_ms": "27.874"
+      },
+      {
+        "experiment_id": "EXP-S3-B",
+        "versioning_observed": "Enabled",
+        "call_index": "4",
+        "service": "s3",
+        "operation": "get_bucket_policy_status",
+        "outcome": "error",
+        "error_class": "not_found",
+        "elapsed_ms": "30.258"
+      },
+      {
+        "experiment_id": "EXP-S3-C",
+        "versioning_observed": "Suspended",
+        "call_index": "4",
+        "service": "s3",
+        "operation": "get_bucket_policy_status",
+        "outcome": "error",
+        "error_class": "not_found",
+        "elapsed_ms": "204.422"
+      },
+      {
+        "experiment_id": "EXP-S3-A",
+        "versioning_observed": "Disabled",
+        "call_index": "5",
+        "service": "s3",
+        "operation": "get_bucket_policy",
+        "outcome": "error",
+        "error_class": "not_found",
+        "elapsed_ms": "41.584"
+      },
+      {
+        "experiment_id": "EXP-S3-B",
+        "versioning_observed": "Enabled",
+        "call_index": "5",
+        "service": "s3",
+        "operation": "get_bucket_policy",
+        "outcome": "error",
+        "error_class": "not_found",
+        "elapsed_ms": "36.74"
+      },
+      {
+        "experiment_id": "EXP-S3-C",
+        "versioning_observed": "Suspended",
+        "call_index": "5",
+        "service": "s3",
+        "operation": "get_bucket_policy",
+        "outcome": "error",
+        "error_class": "not_found",
+        "elapsed_ms": "44.926"
+      },
+      {
+        "experiment_id": "EXP-S3-A",
+        "versioning_observed": "Disabled",
+        "call_index": "6",
+        "service": "s3",
+        "operation": "get_bucket_acl",
+        "outcome": "success",
+        "error_class": "",
+        "elapsed_ms": "29.878"
+      },
+      {
+        "experiment_id": "EXP-S3-B",
+        "versioning_observed": "Enabled",
+        "call_index": "6",
+        "service": "s3",
+        "operation": "get_bucket_acl",
+        "outcome": "success",
+        "error_class": "",
+        "elapsed_ms": "28.434"
+      },
+      {
+        "experiment_id": "EXP-S3-C",
+        "versioning_observed": "Suspended",
+        "call_index": "6",
+        "service": "s3",
+        "operation": "get_bucket_acl",
+        "outcome": "success",
+        "error_class": "",
+        "elapsed_ms": "140.026"
+      },
+      {
+        "experiment_id": "EXP-S3-A",
+        "versioning_observed": "Disabled",
+        "call_index": "7",
+        "service": "s3",
+        "operation": "get_bucket_encryption",
+        "outcome": "success",
+        "error_class": "",
+        "elapsed_ms": "38.98"
+      },
+      {
+        "experiment_id": "EXP-S3-B",
+        "versioning_observed": "Enabled",
+        "call_index": "7",
+        "service": "s3",
+        "operation": "get_bucket_encryption",
+        "outcome": "success",
+        "error_class": "",
+        "elapsed_ms": "38.147"
+      },
+      {
+        "experiment_id": "EXP-S3-C",
+        "versioning_observed": "Suspended",
+        "call_index": "7",
+        "service": "s3",
+        "operation": "get_bucket_encryption",
+        "outcome": "success",
+        "error_class": "",
+        "elapsed_ms": "735.575"
+      },
+      {
+        "experiment_id": "EXP-S3-A",
+        "versioning_observed": "Disabled",
+        "call_index": "8",
+        "service": "s3",
+        "operation": "get_bucket_versioning",
+        "outcome": "success",
+        "error_class": "",
+        "elapsed_ms": "31.954"
+      },
+      {
+        "experiment_id": "EXP-S3-B",
+        "versioning_observed": "Enabled",
+        "call_index": "8",
+        "service": "s3",
+        "operation": "get_bucket_versioning",
+        "outcome": "success",
+        "error_class": "",
+        "elapsed_ms": "31.637"
+      },
+      {
+        "experiment_id": "EXP-S3-C",
+        "versioning_observed": "Suspended",
+        "call_index": "8",
+        "service": "s3",
+        "operation": "get_bucket_versioning",
+        "outcome": "success",
+        "error_class": "",
+        "elapsed_ms": "125.559"
+      },
+      {
+        "experiment_id": "EXP-S3-A",
+        "versioning_observed": "Disabled",
+        "call_index": "9",
+        "service": "s3control",
+        "operation": "get_public_access_block",
+        "outcome": "error",
+        "error_class": "not_found",
+        "elapsed_ms": "298.608"
+      },
+      {
+        "experiment_id": "EXP-S3-B",
+        "versioning_observed": "Enabled",
+        "call_index": "9",
+        "service": "s3control",
+        "operation": "get_public_access_block",
+        "outcome": "error",
+        "error_class": "not_found",
+        "elapsed_ms": "289.463"
+      },
+      {
+        "experiment_id": "EXP-S3-C",
+        "versioning_observed": "Suspended",
+        "call_index": "9",
+        "service": "s3control",
+        "operation": "get_public_access_block",
+        "outcome": "error",
+        "error_class": "not_found",
+        "elapsed_ms": "380.593"
+      }
+    ],
+    "operation_comparison": [
+      {
+        "call_index": "7",
+        "operation": "get_bucket_encryption",
+        "service": "s3",
+        "label": "s3 get_bucket_encryption",
+        "experiment_a_ms": "38.98",
+        "experiment_b_ms": "38.147",
+        "experiment_c_ms": "735.575",
+        "c_minus_a_ms": "696.595",
+        "outcome": "success",
+        "error_class": ""
+      },
+      {
+        "call_index": "4",
+        "operation": "get_bucket_policy_status",
+        "service": "s3",
+        "label": "s3 get_bucket_policy_status",
+        "experiment_a_ms": "27.874",
+        "experiment_b_ms": "30.258",
+        "experiment_c_ms": "204.422",
+        "c_minus_a_ms": "176.548",
+        "outcome": "error",
+        "error_class": "not_found"
+      },
+      {
+        "call_index": "6",
+        "operation": "get_bucket_acl",
+        "service": "s3",
+        "label": "s3 get_bucket_acl",
+        "experiment_a_ms": "29.878",
+        "experiment_b_ms": "28.434",
+        "experiment_c_ms": "140.026",
+        "c_minus_a_ms": "110.148",
+        "outcome": "success",
+        "error_class": ""
+      },
+      {
+        "call_index": "3",
+        "operation": "get_public_access_block",
+        "service": "s3",
+        "label": "s3 get_public_access_block",
+        "experiment_a_ms": "293.76",
+        "experiment_b_ms": "293.298",
+        "experiment_c_ms": "398.549",
+        "c_minus_a_ms": "104.789",
+        "outcome": "success",
+        "error_class": ""
+      },
+      {
+        "call_index": "8",
+        "operation": "get_bucket_versioning",
+        "service": "s3",
+        "label": "s3 get_bucket_versioning",
+        "experiment_a_ms": "31.954",
+        "experiment_b_ms": "31.637",
+        "experiment_c_ms": "125.559",
+        "c_minus_a_ms": "93.605",
+        "outcome": "success",
+        "error_class": ""
+      },
+      {
+        "call_index": "9",
+        "operation": "get_public_access_block",
+        "service": "s3control",
+        "label": "s3control get_public_access_block",
+        "experiment_a_ms": "298.608",
+        "experiment_b_ms": "289.463",
+        "experiment_c_ms": "380.593",
+        "c_minus_a_ms": "81.985",
+        "outcome": "error",
+        "error_class": "not_found"
+      },
+      {
+        "call_index": "2",
+        "operation": "get_bucket_location",
+        "service": "s3",
+        "label": "s3 get_bucket_location",
+        "experiment_a_ms": "297.114",
+        "experiment_b_ms": "273.173",
+        "experiment_c_ms": "374.698",
+        "c_minus_a_ms": "77.584",
+        "outcome": "success",
+        "error_class": ""
+      },
+      {
+        "call_index": "1",
+        "operation": "get_caller_identity",
+        "service": "sts",
+        "label": "sts get_caller_identity",
+        "experiment_a_ms": "333.437",
+        "experiment_b_ms": "311.255",
+        "experiment_c_ms": "369.15",
+        "c_minus_a_ms": "35.713",
+        "outcome": "success",
+        "error_class": ""
+      },
+      {
+        "call_index": "5",
+        "operation": "get_bucket_policy",
+        "service": "s3",
+        "label": "s3 get_bucket_policy",
+        "experiment_a_ms": "41.584",
+        "experiment_b_ms": "36.74",
+        "experiment_c_ms": "44.926",
+        "c_minus_a_ms": "3.342",
+        "outcome": "error",
+        "error_class": "not_found"
+      }
+    ],
+    "outcome_classes_identical": true
+  },
+  "risk_formula": {
+    "resource_component": "resource_data",
+    "resource_weight": 10,
+    "impact_component": "impact_s3_versioning",
+    "impact_weight": 8,
+    "raw_score": 18,
+    "control_gap_cap": 49,
+    "cap_applied": false,
+    "formula_score": 18,
+    "formula_band": "Low",
+    "low_band_lower": 10,
+    "low_band_upper": 24,
+    "methodology_note": "These weights are a transparent research proposal for the multi-service rule findings. They are not the dissertation IAM notebook risk engine, they were not fitted to the IAM dataset, and they are not an externally validated severity scale.",
+    "why_bands_differ": "The notebook IAM engine scores one user profile with weights 30, 25, 20, 20, 10, 10, 10 and 5, and bands Low 0-19, Medium 20-39, High 40-69 and Critical 70-100. The multi-service scale scores a single rule finding from exposure, permission breadth, resource type and impact, then caps the total by finding class: contextual_indicator 24, control_gap 49, permission_indicator 74, misconfiguration 100. Its bands are Informational 0-9, Low 10-24, Medium 25-49, High 50-74 and Critical 75-100. The scales differ because they answer different questions and were not fitted to the same labelled rows. A score of 70 is Critical on the notebook scale and High on this scale. The two numbers are not the same severity."
+  },
+  "restoration": {
+    "status": "present",
+    "path": "research_results/aws_multiservice/evidence/S3/EXP_S3_04_Secure_Configuration_Restored.png",
+    "sha256": "56a75f1a62ffaea317beb455d951da23cf64ea5fa0a51fe287d0251e82ebbf65",
+    "bytes": 165150,
+    "shown": [
+      "Properties tab for bucket dissertation-security-lab-20261207",
+      "AWS Region Europe (London) eu-west-2",
+      "Creation date December 7, 2026, 00:25:53 (UTC+00:00)",
+      "Bucket Versioning Enabled",
+      "Multi-factor authentication (MFA) delete Disabled",
+      "ABAC status Disabled",
+      "User-defined tags (3): Environment = Research, Experiment = S3-Versioning, Project = Dissertation",
+      "An informational console note about tagging API actions is visible and is not a recorded permission failure"
+    ],
+    "not_shown": [
+      "Block Public Access",
+      "bucket policy",
+      "ACL grants",
+      "default encryption",
+      "Object Lock",
+      "stored object count",
+      "static website hosting",
+      "transfer acceleration",
+      "a scanner execution or an AWS API response"
+    ],
+    "api_verified": false
+  },
+  "source_hashes_before": {
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-A/20261207T004303Z/execution_summary.json": "4d6424b034f7a5775d8f341c7881ca3b1a3bff2e0f4ebbecbd7a64100cd19ed1",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-A/20261207T004303Z/configuration_evidence.json": "a16351985685e89c1a529413ef485f0853095c66ad68907868e28fe37c849694",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-A/20261207T004303Z/actual_rule_outcomes.csv": "90894007a4705074d3b7abbccbbd3724d34514d4378fec80f988363ca1ad1366",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-A/20261207T004303Z/expected_vs_actual.csv": "192dd818475ce2d78e90b1bf4f5b5a8bdc2f6b803be70144b0fa9c70857b6458",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-A/20261207T004303Z/risk_findings.csv": "4584d6e4ad7189ce62a84cb67778d6e3287fba5817175a15923ce555e7736f32",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-A/20261207T004303Z/api_performance.csv": "a9050704328f13c70d41e6f17ec64066eb2d218afbf7c4e2e519d72f03d2706e",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-B/20261207T005014Z/execution_summary.json": "0ba50e2df441075bccb5d557d46801f61efe751405cc7a6eeb03fb236bb7683b",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-B/20261207T005014Z/configuration_evidence.json": "80eab2e361b7e925d8dd20422f5b11ad1a233791c7a8691d74f311b753380b9e",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-B/20261207T005014Z/actual_rule_outcomes.csv": "c77a56bc099d373587814d7928e5ae43151231a67595fbd4278be7a8dc765f54",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-B/20261207T005014Z/expected_vs_actual.csv": "443e5cf0db31d706ee4635267c4f30fc592573930a4bc642abd46b9301361c33",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-B/20261207T005014Z/risk_findings.csv": "49cd40bd206e883ffa8110e28f5b31d5cc8fd4fee4cc60c184b9bffe6624dec1",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-B/20261207T005014Z/api_performance.csv": "54c9075ad1c8a8b2fb8e75a8dee45b7ed678257f7e896c0d0ad7f2f6dd5edb37",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-C/20261207T010635Z/execution_summary.json": "bc12a58338ffdba7119e89d8216ecf46404f5f241bd68066a97d7a21ec1266cd",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-C/20261207T010635Z/configuration_evidence.json": "239130131729155f695651e533cd0f573ed22e79c189c404ae3f9d79909db6b5",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-C/20261207T010635Z/actual_rule_outcomes.csv": "aca633ed9af0fa25aaa3b01020c6f76b6d75bb4920395f2abeac6fb80ca980b1",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-C/20261207T010635Z/expected_vs_actual.csv": "da007b0a6b935162fb9b0315cbd7bfff66f7de2fadd536406930737221d776e9",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-C/20261207T010635Z/risk_findings.csv": "4527f9e9a2aa64d3d25f292b8f1c8e840124dc977241fe1decac68bfac2759fe",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-C/20261207T010635Z/api_performance.csv": "ba0742cff845056a63c481d39bb8ee27095b7360926a4dfdc09b5c620b641f6b"
+  },
+  "source_hashes_after": {
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-A/20261207T004303Z/execution_summary.json": "4d6424b034f7a5775d8f341c7881ca3b1a3bff2e0f4ebbecbd7a64100cd19ed1",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-A/20261207T004303Z/configuration_evidence.json": "a16351985685e89c1a529413ef485f0853095c66ad68907868e28fe37c849694",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-A/20261207T004303Z/actual_rule_outcomes.csv": "90894007a4705074d3b7abbccbbd3724d34514d4378fec80f988363ca1ad1366",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-A/20261207T004303Z/expected_vs_actual.csv": "192dd818475ce2d78e90b1bf4f5b5a8bdc2f6b803be70144b0fa9c70857b6458",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-A/20261207T004303Z/risk_findings.csv": "4584d6e4ad7189ce62a84cb67778d6e3287fba5817175a15923ce555e7736f32",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-A/20261207T004303Z/api_performance.csv": "a9050704328f13c70d41e6f17ec64066eb2d218afbf7c4e2e519d72f03d2706e",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-B/20261207T005014Z/execution_summary.json": "0ba50e2df441075bccb5d557d46801f61efe751405cc7a6eeb03fb236bb7683b",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-B/20261207T005014Z/configuration_evidence.json": "80eab2e361b7e925d8dd20422f5b11ad1a233791c7a8691d74f311b753380b9e",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-B/20261207T005014Z/actual_rule_outcomes.csv": "c77a56bc099d373587814d7928e5ae43151231a67595fbd4278be7a8dc765f54",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-B/20261207T005014Z/expected_vs_actual.csv": "443e5cf0db31d706ee4635267c4f30fc592573930a4bc642abd46b9301361c33",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-B/20261207T005014Z/risk_findings.csv": "49cd40bd206e883ffa8110e28f5b31d5cc8fd4fee4cc60c184b9bffe6624dec1",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-B/20261207T005014Z/api_performance.csv": "54c9075ad1c8a8b2fb8e75a8dee45b7ed678257f7e896c0d0ad7f2f6dd5edb37",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-C/20261207T010635Z/execution_summary.json": "bc12a58338ffdba7119e89d8216ecf46404f5f241bd68066a97d7a21ec1266cd",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-C/20261207T010635Z/configuration_evidence.json": "239130131729155f695651e533cd0f573ed22e79c189c404ae3f9d79909db6b5",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-C/20261207T010635Z/actual_rule_outcomes.csv": "aca633ed9af0fa25aaa3b01020c6f76b6d75bb4920395f2abeac6fb80ca980b1",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-C/20261207T010635Z/expected_vs_actual.csv": "da007b0a6b935162fb9b0315cbd7bfff66f7de2fadd536406930737221d776e9",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-C/20261207T010635Z/risk_findings.csv": "4527f9e9a2aa64d3d25f292b8f1c8e840124dc977241fe1decac68bfac2759fe",
+    "research_results/aws_multiservice/controlled_experiments/runs/EXP-S3-C/20261207T010635Z/api_performance.csv": "ba0742cff845056a63c481d39bb8ee27095b7360926a4dfdc09b5c620b641f6b"
+  },
+  "source_hashes_unchanged": true,
+  "protected_file_count": 109,
+  "protected_hashes_match": true,
+  "tables": {
+    "experiment_summary": [
+      {
+        "experiment_id": "EXP-S3-A",
+        "run_stamp": "20261207T004303Z",
+        "started_at_utc": "2026-12-07T00:43:03Z",
+        "finished_at_utc": "2026-12-07T00:43:04Z",
+        "identity_status": "authenticated",
+        "user_name": "dissertation-scanner",
+        "account_matched": true,
+        "region": "eu-west-2",
+        "bucket_name": "dissertation-security-lab-20261207",
+        "observation_status": "observed",
+        "versioning_expected": "Disabled",
+        "versioning_observed": "Disabled",
+        "valid_for_accuracy": true,
+        "S3-001": "PASS",
+        "S3-002": "PASS",
+        "S3-003": "FAIL",
+        "scored_findings": 1,
+        "priority_score": "18",
+        "priority_band": "Low",
+        "authentication_ms": "442.958",
+        "configuration_collection_ms": "1059.878",
+        "rule_evaluation_ms": "0.053",
+        "risk_scoring_ms": "0.045",
+        "inter_stage_residual_ms": "25.906",
+        "end_to_end_ms": "1528.840",
+        "api_duration_sum_ms": "1393.189",
+        "policy_absent": true,
+        "account_public_access_block_absent": true,
+        "encryption_algorithm": "AES256",
+        "public_acl_grant_seen": false
+      },
+      {
+        "experiment_id": "EXP-S3-B",
+        "run_stamp": "20261207T005014Z",
+        "started_at_utc": "2026-12-07T00:50:14Z",
+        "finished_at_utc": "2026-12-07T00:50:16Z",
+        "identity_status": "authenticated",
+        "user_name": "dissertation-scanner",
+        "account_matched": true,
+        "region": "eu-west-2",
+        "bucket_name": "dissertation-security-lab-20261207",
+        "observation_status": "observed",
+        "versioning_expected": "Enabled",
+        "versioning_observed": "Enabled",
+        "valid_for_accuracy": true,
+        "S3-001": "PASS",
+        "S3-002": "PASS",
+        "S3-003": "PASS",
+        "scored_findings": 0,
+        "priority_score": "",
+        "priority_band": "",
+        "authentication_ms": "424.394",
+        "configuration_collection_ms": "1021.289",
+        "rule_evaluation_ms": "0.056",
+        "risk_scoring_ms": "0.040",
+        "inter_stage_residual_ms": "27.796",
+        "end_to_end_ms": "1473.575",
+        "api_duration_sum_ms": "1332.405",
+        "policy_absent": true,
+        "account_public_access_block_absent": true,
+        "encryption_algorithm": "AES256",
+        "public_acl_grant_seen": false
+      },
+      {
+        "experiment_id": "EXP-S3-C",
+        "run_stamp": "20261207T010635Z",
+        "started_at_utc": "2026-12-07T01:06:35Z",
+        "finished_at_utc": "2026-12-07T01:06:38Z",
+        "identity_status": "authenticated",
+        "user_name": "dissertation-scanner",
+        "account_matched": true,
+        "region": "eu-west-2",
+        "bucket_name": "dissertation-security-lab-20261207",
+        "observation_status": "observed",
+        "versioning_expected": "Suspended",
+        "versioning_observed": "Suspended",
+        "valid_for_accuracy": true,
+        "S3-001": "PASS",
+        "S3-002": "PASS",
+        "S3-003": "FAIL",
+        "scored_findings": 1,
+        "priority_score": "18",
+        "priority_band": "Low",
+        "authentication_ms": "478.899",
+        "configuration_collection_ms": "2404.504",
+        "rule_evaluation_ms": "0.055",
+        "risk_scoring_ms": "0.045",
+        "inter_stage_residual_ms": "26.379",
+        "end_to_end_ms": "2909.882",
+        "api_duration_sum_ms": "2773.498",
+        "policy_absent": true,
+        "account_public_access_block_absent": true,
+        "encryption_algorithm": "AES256",
+        "public_acl_grant_seen": false
+      }
+    ]
+  }
+}

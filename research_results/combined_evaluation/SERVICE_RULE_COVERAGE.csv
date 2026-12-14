@@ -1,0 +1,16 @@
+rule_id,service,implemented,live_aws_evaluated,offline_fixture_evaluated,evidence_note
+IAM-001,IAM,yes,no,no,Implemented rule. No live IAM collection was evaluated.
+IAM-002,IAM,yes,no,no,Permission indicator. Not an effective-permission analysis and not the machine-learning study.
+IAM-003,IAM,yes,no,no,Implemented rule. Age threshold defaults to 90 days. No live key inventory was evaluated.
+S3-001,S3,yes,yes,no,"Three repeated PASS observations. No positive live case, so positive-class rates are undefined for this rule."
+S3-002,S3,yes,yes,no,Three repeated PASS observations. No positive live case.
+S3-003,S3,yes,yes,no,Disabled and suspended versioning were FAIL; enabled versioning was PASS.
+VPC-001,VPC,yes,yes,yes,Live baseline was PASS. Positive cases are offline fixtures only.
+VPC-002,VPC,yes,yes,yes,Live baseline was PASS. Positive cases are offline fixtures only.
+VPC-003,VPC,yes,yes,yes,Live baseline was PASS. Positive cases are offline fixtures only.
+EC2-001,EC2,yes,yes,yes,Live baseline was PASS. The offline case EXP-EC2-A is a different resource from the live run of the same name.
+EC2-002,EC2,yes,yes,yes,Live baseline was PASS.
+EC2-003,EC2,yes,yes,yes,Live baseline was PASS. A public-address finding is a contextual indicator.
+CT-001,CloudTrail,yes,yes,yes,Live empty inventory was a true positive against the pre-registered label.
+CT-002,CloudTrail,yes,yes,yes,Live empty inventory was a true positive. No secure multi-region trail was present.
+CT-003,CloudTrail,yes,yes,yes,Live result was NOT_APPLICABLE and excluded. Offline disabled-validation cases were scored.

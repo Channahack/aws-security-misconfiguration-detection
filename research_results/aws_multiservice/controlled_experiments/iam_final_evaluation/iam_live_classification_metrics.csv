@@ -1,0 +1,13 @@
+metric,value,status
+true_positives,0,count
+true_negatives,2,count
+false_positives,0,count
+false_negatives,0,count
+accuracy,1.0,defined
+specificity,1.0,defined
+false_positive_rate,0,defined
+precision,undefined,undefined
+recall,undefined,undefined
+f1,undefined,undefined
+false_negative_rate,undefined,undefined
+valid_for_accuracy,true,protocol

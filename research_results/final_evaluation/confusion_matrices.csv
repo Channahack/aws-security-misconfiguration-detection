@@ -1,0 +1,17 @@
+model,actual_label,predicted_label,actual_class,predicted_class,count
+Logistic Regression,0,0,Compliant,Compliant,140
+Logistic Regression,0,1,Compliant,Misconfigured,0
+Logistic Regression,1,0,Misconfigured,Compliant,11
+Logistic Regression,1,1,Misconfigured,Misconfigured,49
+Decision Tree,0,0,Compliant,Compliant,127
+Decision Tree,0,1,Compliant,Misconfigured,13
+Decision Tree,1,0,Misconfigured,Compliant,7
+Decision Tree,1,1,Misconfigured,Misconfigured,53
+Random Forest,0,0,Compliant,Compliant,134
+Random Forest,0,1,Compliant,Misconfigured,6
+Random Forest,1,0,Misconfigured,Compliant,8
+Random Forest,1,1,Misconfigured,Misconfigured,52
+Gradient Boosting,0,0,Compliant,Compliant,139
+Gradient Boosting,0,1,Compliant,Misconfigured,1
+Gradient Boosting,1,0,Misconfigured,Compliant,9
+Gradient Boosting,1,1,Misconfigured,Misconfigured,51

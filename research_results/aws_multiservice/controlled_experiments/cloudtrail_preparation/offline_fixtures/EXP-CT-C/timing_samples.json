@@ -1,0 +1,187 @@
+{
+  "warmup_iterations": 5,
+  "measured_iterations": 30,
+  "samples": [
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.016,
+      "risk_scoring_ms": 0.023,
+      "end_to_end_local_ms": 0.043
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.015,
+      "risk_scoring_ms": 0.025,
+      "end_to_end_local_ms": 0.043
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.015,
+      "risk_scoring_ms": 0.024,
+      "end_to_end_local_ms": 0.041
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.015,
+      "risk_scoring_ms": 0.024,
+      "end_to_end_local_ms": 0.041
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.014,
+      "risk_scoring_ms": 0.023,
+      "end_to_end_local_ms": 0.04
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.014,
+      "risk_scoring_ms": 0.023,
+      "end_to_end_local_ms": 0.04
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.014,
+      "risk_scoring_ms": 0.023,
+      "end_to_end_local_ms": 0.039
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.014,
+      "risk_scoring_ms": 0.023,
+      "end_to_end_local_ms": 0.039
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.014,
+      "risk_scoring_ms": 0.022,
+      "end_to_end_local_ms": 0.039
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.014,
+      "risk_scoring_ms": 0.022,
+      "end_to_end_local_ms": 0.038
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.015,
+      "risk_scoring_ms": 0.022,
+      "end_to_end_local_ms": 0.04
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.014,
+      "risk_scoring_ms": 0.023,
+      "end_to_end_local_ms": 0.039
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.015,
+      "risk_scoring_ms": 0.022,
+      "end_to_end_local_ms": 0.039
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.014,
+      "risk_scoring_ms": 0.022,
+      "end_to_end_local_ms": 0.039
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.014,
+      "risk_scoring_ms": 0.022,
+      "end_to_end_local_ms": 0.038
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.014,
+      "risk_scoring_ms": 0.022,
+      "end_to_end_local_ms": 0.038
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.014,
+      "risk_scoring_ms": 0.022,
+      "end_to_end_local_ms": 0.038
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.014,
+      "risk_scoring_ms": 0.024,
+      "end_to_end_local_ms": 0.04
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.014,
+      "risk_scoring_ms": 0.022,
+      "end_to_end_local_ms": 0.039
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.014,
+      "risk_scoring_ms": 0.024,
+      "end_to_end_local_ms": 0.039
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.014,
+      "risk_scoring_ms": 0.023,
+      "end_to_end_local_ms": 0.039
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.015,
+      "risk_scoring_ms": 0.023,
+      "end_to_end_local_ms": 0.04
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.014,
+      "risk_scoring_ms": 0.047,
+      "end_to_end_local_ms": 0.066
+    },
+    {
+      "fixture_construction_ms": 0.003,
+      "rule_evaluation_ms": 0.023,
+      "risk_scoring_ms": 0.028,
+      "end_to_end_local_ms": 0.056
+    },
+    {
+      "fixture_construction_ms": 0.002,
+      "rule_evaluation_ms": 0.016,
+      "risk_scoring_ms": 0.023,
+      "end_to_end_local_ms": 0.043
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.013,
+      "risk_scoring_ms": 0.022,
+      "end_to_end_local_ms": 0.037
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.019,
+      "end_to_end_local_ms": 0.033
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.02,
+      "end_to_end_local_ms": 0.034
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.019,
+      "end_to_end_local_ms": 0.033
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.021,
+      "end_to_end_local_ms": 0.035
+    }
+  ],
+  "timer_note": "5 untimed warm-up iterations are excluded. 30 measured iterations follow. File writing and AWS calls are outside the samples. There were no AWS calls."
+}

@@ -1,0 +1,45 @@
+{
+  "evidence_label": "OFFLINE IAM RULE FIXTURE EVIDENCE. Not a live AWS read. Not the synthetic IAM machine-learning dataset. Not S3, VPC, EC2 or CloudTrail evidence.",
+  "outcomes": [
+    {
+      "case_id": "EXP-IAM-N",
+      "rule_id": "IAM-001",
+      "resource_id": "fixture-notaction",
+      "assessment_status": "FAIL",
+      "finding_class": "misconfiguration",
+      "exposure": "none",
+      "priority_score": 53,
+      "priority_band": "High",
+      "priority_cap_applied": "",
+      "components": {
+        "permission_console_without_mfa": 15,
+        "impact_iam_001": 30,
+        "resource_identity": 8
+      }
+    },
+    {
+      "case_id": "EXP-IAM-N",
+      "rule_id": "IAM-002",
+      "resource_id": "fixture-notaction",
+      "assessment_status": "PASS",
+      "finding_class": "none",
+      "exposure": "none",
+      "priority_score": null,
+      "priority_band": "not_scored",
+      "priority_cap_applied": "",
+      "components": {}
+    },
+    {
+      "case_id": "EXP-IAM-N",
+      "rule_id": "IAM-003",
+      "resource_id": "fixture-notaction/synthetic-key-inactive",
+      "assessment_status": "NOT_APPLICABLE",
+      "finding_class": "none",
+      "exposure": "none",
+      "priority_score": null,
+      "priority_band": "not_scored",
+      "priority_cap_applied": "",
+      "components": {}
+    }
+  ]
+}

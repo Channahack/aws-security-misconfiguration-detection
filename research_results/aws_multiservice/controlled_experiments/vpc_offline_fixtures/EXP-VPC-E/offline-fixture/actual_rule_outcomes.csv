@@ -1,0 +1,4 @@
+experiment_id,rule_id,assessment_status,finding_class,resource
+EXP-VPC-E,VPC-001,PASS,none,sg-02abcab7b91af7dd5
+EXP-VPC-E,VPC-002,PASS,none,sg-02abcab7b91af7dd5
+EXP-VPC-E,VPC-003,PASS,none,sg-02abcab7b91af7dd5

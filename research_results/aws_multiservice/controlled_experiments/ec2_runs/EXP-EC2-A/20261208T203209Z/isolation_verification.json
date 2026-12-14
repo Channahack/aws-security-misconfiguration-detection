@@ -1,0 +1,12 @@
+{
+  "historical_vpc_run": "research_results/aws_multiservice/controlled_experiments/vpc_runs/EXP-VPC-A/20261207T231209Z",
+  "historical_interface_count": 0,
+  "historical_evidence_modified": false,
+  "this_read_interface_count": 1,
+  "attached_instance_ids": [
+    "i-0e1a4f1e57494a259"
+  ],
+  "interface_collection_reason": "",
+  "interpretation": "Attaching the instance adds a network interface to sg-02abcab7b91af7dd5. The historical VPC isolation result remains interface_count 0 and is not rewritten. This read expects the named instance to be the only attachment while the group rules stay empty.",
+  "rules_closed": true
+}

@@ -1,0 +1,18 @@
+{
+  "label": "CONTROLLED S3 EXPERIMENT SCOPE — NOT APPROVED",
+  "operator_approved": false,
+  "region": "eu-west-2",
+  "bucket_name": "dissertation-security-lab-20261207",
+  "collect_account_public_access_block": true,
+  "notes": [
+    "This file does not authorise a live scan.",
+    "The only bucket this runner may read is dissertation-security-lab-20261207.",
+    "Set operator_approved to true only for a later, separately approved read of that bucket.",
+    "Do not put the account id in this file. Supply it on the command line.",
+    "The scanner identity remains dissertation-scanner and remains read-only.",
+    "Do not use this scope to change versioning, public access, objects, IAM, or account controls.",
+    "EXP-S3-B versioning Enabled was observed on 2026-12-07. This file still does not authorise the read.",
+    "EXP-S3-C versioning Suspended was observed on 2026-12-07. This file still does not authorise the read.",
+    "Results go to a new timestamped directory. Do not overwrite the live-validation archive or the synthetic fixtures."
+  ]
+}

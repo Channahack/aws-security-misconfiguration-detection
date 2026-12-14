@@ -1,0 +1,418 @@
+{
+  "held_out_profiles": 200,
+  "held_out_misconfigured": 60,
+  "held_out_compliant": 140,
+  "default_threshold": 0.5,
+  "weight_sum_before_cap": 130,
+  "cap": 100,
+  "profiles_at_cap": 0,
+  "profiles_whose_raw_sum_exceeds_cap": 0,
+  "band_counts": {
+    "Low": 93,
+    "Medium": 81,
+    "High": 22,
+    "Critical": 4
+  },
+  "high_and_critical": {
+    "profiles": 26,
+    "actual_misconfigured": 26,
+    "actual_compliant": 0,
+    "score_min": 40.0,
+    "score_max": 95.0,
+    "factor_combinations": [
+      [
+        "Full administrator access",
+        "PassRole wildcard",
+        "Privilege escalation actions",
+        "Production environment",
+        "Wildcard action",
+        "Wildcard resource"
+      ],
+      [
+        "Full administrator access",
+        "Privilege escalation actions",
+        "Wildcard action",
+        "Wildcard resource"
+      ],
+      [
+        "Full administrator access",
+        "Public principal",
+        "Wildcard action",
+        "Wildcard resource"
+      ],
+      [
+        "Full administrator access",
+        "Wildcard action",
+        "Wildcard resource"
+      ],
+      [
+        "MFA disabled",
+        "Privilege escalation actions",
+        "Production environment",
+        "Wildcard action",
+        "Wildcard resource"
+      ],
+      [
+        "MFA disabled",
+        "Privilege escalation actions",
+        "Wildcard resource"
+      ],
+      [
+        "PassRole wildcard",
+        "Privilege escalation actions",
+        "Wildcard action",
+        "Wildcard resource"
+      ],
+      [
+        "PassRole wildcard",
+        "Privilege escalation actions",
+        "Wildcard resource"
+      ],
+      [
+        "Privilege escalation actions",
+        "Production environment",
+        "Wildcard action",
+        "Wildcard resource"
+      ],
+      [
+        "Privilege escalation actions",
+        "Public principal",
+        "Wildcard action",
+        "Wildcard resource"
+      ],
+      [
+        "Privilege escalation actions",
+        "Wildcard action",
+        "Wildcard resource"
+      ],
+      [
+        "Production environment",
+        "Public principal",
+        "Wildcard action",
+        "Wildcard resource"
+      ]
+    ],
+    "heavy_flag_present": 26,
+    "full_admin": 8,
+    "public_principal": 3,
+    "passrole": 9,
+    "privilege_escalation": 20,
+    "wildcard_action": 17,
+    "wildcard_resource": 26,
+    "mfa_disabled": 3,
+    "production": 5,
+    "rule_baseline_flagged": 19,
+    "models": {
+      "Logistic Regression": {
+        "minimum_score_on_high_or_critical": 0.9507964234958767,
+        "maximum_score_on_high_or_critical": 0.9999999947776992,
+        "predicted_positive": 26,
+        "false_negatives_in_high_or_critical": 0
+      },
+      "Decision Tree": {
+        "minimum_score_on_high_or_critical": 1.0,
+        "maximum_score_on_high_or_critical": 1.0,
+        "predicted_positive": 26,
+        "false_negatives_in_high_or_critical": 0
+      },
+      "Random Forest": {
+        "minimum_score_on_high_or_critical": 0.785,
+        "maximum_score_on_high_or_critical": 1.0,
+        "predicted_positive": 26,
+        "false_negatives_in_high_or_critical": 0
+      },
+      "Gradient Boosting": {
+        "minimum_score_on_high_or_critical": 0.743981940264037,
+        "maximum_score_on_high_or_critical": 0.9992942184409994,
+        "predicted_positive": 26,
+        "false_negatives_in_high_or_critical": 0
+      }
+    },
+    "tags": {
+      "wildcard_resource": 25,
+      "wildcard_action": 12,
+      "cross_account_no_externalid": 8,
+      "full_admin": 8,
+      "passrole_wildcard": 8,
+      "privilege_escalation": 5,
+      "no_condition_constraints": 3,
+      "no_mfa_on_privileged": 3,
+      "public_principal": 3,
+      "missing_encryption": 1,
+      "notaction_allow": 1
+    }
+  },
+  "compliant_score_max": 35.0,
+  "compliant_at_or_above_40": 0,
+  "compliant_with_deny_and_wildcard_flag": 60,
+  "compliant_wildcard_score_max": 35.0,
+  "zero_score_misconfigured": {
+    "count": 5,
+    "tags": {
+      "no_condition_constraints": 3,
+      "no_mfa_on_privileged": 2,
+      "missing_encryption": 1
+    },
+    "mfa_enabled": 5,
+    "is_prod": 0,
+    "has_encryption_condition": 0,
+    "has_mfa_condition": 0,
+    "detected_by_model": {
+      "Logistic Regression": 0,
+      "Decision Tree": 1,
+      "Random Forest": 2,
+      "Gradient Boosting": 1
+    },
+    "detected_by_rule": 0
+  },
+  "missing_encryption_tag": {
+    "held_out_profiles": 10,
+    "misconfigured": 10,
+    "risk_score_min": 0.0,
+    "risk_score_max": 40.0,
+    "risk_score_zero": 1,
+    "has_encryption_condition_still_one": 0,
+    "band_counts": {
+      "Low": 5,
+      "Medium": 4,
+      "High": 1,
+      "Critical": 0
+    },
+    "false_negatives": {
+      "Logistic Regression": 5,
+      "Decision Tree": 2,
+      "Random Forest": 4,
+      "Gradient Boosting": 4
+    }
+  },
+  "account_versus_statement_mfa": {
+    "mfa_enabled_zero": 23,
+    "has_mfa_condition": 21,
+    "mfa_disabled_but_statement_requires_mfa": 2,
+    "mfa_enabled_but_no_statement_condition": 158,
+    "no_mfa_on_privileged_tag": 8,
+    "tag_with_account_mfa_still_enabled": 8,
+    "tag_with_statement_mfa_condition": 0,
+    "tag_risk_score_zero": 2
+  },
+  "low_medium_false_negatives": {
+    "Logistic Regression": {
+      "count": 11,
+      "risk_zero": 5,
+      "tags": {
+        "missing_encryption": 5,
+        "no_condition_constraints": 4,
+        "no_mfa_on_privileged": 2,
+        "wildcard_resource": 2
+      }
+    },
+    "Decision Tree": {
+      "count": 7,
+      "risk_zero": 4,
+      "tags": {
+        "missing_encryption": 2,
+        "no_condition_constraints": 2,
+        "wildcard_resource": 2,
+        "no_mfa_on_privileged": 1
+      }
+    },
+    "Random Forest": {
+      "count": 8,
+      "risk_zero": 3,
+      "tags": {
+        "missing_encryption": 4,
+        "wildcard_resource": 2,
+        "no_condition_constraints": 1,
+        "no_mfa_on_privileged": 1
+      }
+    },
+    "Gradient Boosting": {
+      "count": 9,
+      "risk_zero": 4,
+      "tags": {
+        "missing_encryption": 4,
+        "no_condition_constraints": 2,
+        "wildcard_resource": 2,
+        "no_mfa_on_privileged": 1
+      }
+    }
+  },
+  "model_input_columns": [
+    "entity_type",
+    "environment",
+    "num_statements",
+    "num_allow",
+    "num_deny",
+    "has_wildcard_action",
+    "has_wildcard_resource",
+    "has_full_admin",
+    "has_public_principal",
+    "has_passrole_wildcard",
+    "priv_esc_action_count",
+    "has_mfa_condition",
+    "has_ip_condition",
+    "has_encryption_condition",
+    "num_conditions",
+    "uses_notaction",
+    "total_action_count",
+    "cross_account_trust",
+    "mfa_enabled",
+    "access_key_age_days",
+    "is_prod"
+  ],
+  "risk_input_columns": [
+    "has_full_admin",
+    "has_public_principal",
+    "has_passrole_wildcard",
+    "priv_esc_action_count",
+    "has_wildcard_resource",
+    "has_wildcard_action",
+    "mfa_enabled",
+    "is_prod"
+  ],
+  "model_inputs_not_in_the_risk_score": [
+    "entity_type",
+    "num_statements",
+    "num_allow",
+    "num_deny",
+    "has_mfa_condition",
+    "has_ip_condition",
+    "has_encryption_condition",
+    "num_conditions",
+    "uses_notaction",
+    "total_action_count",
+    "cross_account_trust",
+    "access_key_age_days"
+  ],
+  "risk_weight_constants_match_engine": true,
+  "detection_rates": [
+    {
+      "risk_level": "Low",
+      "model": "Logistic Regression",
+      "actual_misconfigured": 13,
+      "true_positives": 7,
+      "false_negatives": 6,
+      "detection_rate": 0.5384615384615384
+    },
+    {
+      "risk_level": "Low",
+      "model": "Decision Tree",
+      "actual_misconfigured": 13,
+      "true_positives": 9,
+      "false_negatives": 4,
+      "detection_rate": 0.6923076923076923
+    },
+    {
+      "risk_level": "Low",
+      "model": "Random Forest",
+      "actual_misconfigured": 13,
+      "true_positives": 9,
+      "false_negatives": 4,
+      "detection_rate": 0.6923076923076923
+    },
+    {
+      "risk_level": "Low",
+      "model": "Gradient Boosting",
+      "actual_misconfigured": 13,
+      "true_positives": 8,
+      "false_negatives": 5,
+      "detection_rate": 0.6153846153846154
+    },
+    {
+      "risk_level": "Medium",
+      "model": "Logistic Regression",
+      "actual_misconfigured": 21,
+      "true_positives": 16,
+      "false_negatives": 5,
+      "detection_rate": 0.7619047619047619
+    },
+    {
+      "risk_level": "Medium",
+      "model": "Decision Tree",
+      "actual_misconfigured": 21,
+      "true_positives": 18,
+      "false_negatives": 3,
+      "detection_rate": 0.8571428571428571
+    },
+    {
+      "risk_level": "Medium",
+      "model": "Random Forest",
+      "actual_misconfigured": 21,
+      "true_positives": 17,
+      "false_negatives": 4,
+      "detection_rate": 0.8095238095238095
+    },
+    {
+      "risk_level": "Medium",
+      "model": "Gradient Boosting",
+      "actual_misconfigured": 21,
+      "true_positives": 17,
+      "false_negatives": 4,
+      "detection_rate": 0.8095238095238095
+    },
+    {
+      "risk_level": "High",
+      "model": "Logistic Regression",
+      "actual_misconfigured": 22,
+      "true_positives": 22,
+      "false_negatives": 0,
+      "detection_rate": 1.0
+    },
+    {
+      "risk_level": "High",
+      "model": "Decision Tree",
+      "actual_misconfigured": 22,
+      "true_positives": 22,
+      "false_negatives": 0,
+      "detection_rate": 1.0
+    },
+    {
+      "risk_level": "High",
+      "model": "Random Forest",
+      "actual_misconfigured": 22,
+      "true_positives": 22,
+      "false_negatives": 0,
+      "detection_rate": 1.0
+    },
+    {
+      "risk_level": "High",
+      "model": "Gradient Boosting",
+      "actual_misconfigured": 22,
+      "true_positives": 22,
+      "false_negatives": 0,
+      "detection_rate": 1.0
+    },
+    {
+      "risk_level": "Critical",
+      "model": "Logistic Regression",
+      "actual_misconfigured": 4,
+      "true_positives": 4,
+      "false_negatives": 0,
+      "detection_rate": 1.0
+    },
+    {
+      "risk_level": "Critical",
+      "model": "Decision Tree",
+      "actual_misconfigured": 4,
+      "true_positives": 4,
+      "false_negatives": 0,
+      "detection_rate": 1.0
+    },
+    {
+      "risk_level": "Critical",
+      "model": "Random Forest",
+      "actual_misconfigured": 4,
+      "true_positives": 4,
+      "false_negatives": 0,
+      "detection_rate": 1.0
+    },
+    {
+      "risk_level": "Critical",
+      "model": "Gradient Boosting",
+      "actual_misconfigured": 4,
+      "true_positives": 4,
+      "false_negatives": 0,
+      "detection_rate": 1.0
+    }
+  ]
+}

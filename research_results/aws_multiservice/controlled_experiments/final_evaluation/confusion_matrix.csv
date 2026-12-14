@@ -1,0 +1,5 @@
+ground_truth_class,scanner_class,count,cell
+FAIL,FAIL,2,TP
+FAIL,PASS,0,FN
+PASS,FAIL,0,FP
+PASS,PASS,7,TN

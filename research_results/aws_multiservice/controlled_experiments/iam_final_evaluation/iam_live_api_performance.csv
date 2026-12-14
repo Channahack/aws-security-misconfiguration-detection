@@ -1,0 +1,11 @@
+sequence,operation,duration_ms,individual_sts_duration
+1,get_user,658.471,not_recorded
+2,get_login_profile,145.302,not_recorded
+3,list_mfa_devices,162.839,not_recorded
+4,list_access_keys,138.694,not_recorded
+5,list_attached_user_policies,130.007,not_recorded
+6,get_policy,151.984,not_recorded
+7,get_policy_version,138.623,not_recorded
+8,list_user_policies,128.283,not_recorded
+9,list_groups_for_user,137.672,not_recorded
+,recorded_iam_total,1791.875,not_recorded

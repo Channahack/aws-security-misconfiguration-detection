@@ -1,0 +1,186 @@
+{
+  "warmup_iterations": 5,
+  "measured_iterations": 30,
+  "samples": [
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.013,
+      "risk_scoring_ms": 0.018,
+      "end_to_end_local_ms": 0.034
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.013,
+      "risk_scoring_ms": 0.018,
+      "end_to_end_local_ms": 0.033
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.019,
+      "end_to_end_local_ms": 0.033
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.018,
+      "end_to_end_local_ms": 0.031
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.022,
+      "end_to_end_local_ms": 0.035
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.017,
+      "end_to_end_local_ms": 0.031
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.018,
+      "end_to_end_local_ms": 0.031
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.018,
+      "end_to_end_local_ms": 0.031
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.017,
+      "end_to_end_local_ms": 0.031
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.017,
+      "end_to_end_local_ms": 0.031
+    },
+    {
+      "fixture_construction_ms": 0.0,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.018,
+      "end_to_end_local_ms": 0.031
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.017,
+      "end_to_end_local_ms": 0.031
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.017,
+      "end_to_end_local_ms": 0.031
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.017,
+      "end_to_end_local_ms": 0.031
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.017,
+      "end_to_end_local_ms": 0.03
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.017,
+      "end_to_end_local_ms": 0.031
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.016,
+      "risk_scoring_ms": 0.018,
+      "end_to_end_local_ms": 0.035
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.019,
+      "end_to_end_local_ms": 0.032
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.013,
+      "risk_scoring_ms": 0.018,
+      "end_to_end_local_ms": 0.032
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.018,
+      "end_to_end_local_ms": 0.032
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.017,
+      "end_to_end_local_ms": 0.031
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.017,
+      "end_to_end_local_ms": 0.031
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.017,
+      "risk_scoring_ms": 0.018,
+      "end_to_end_local_ms": 0.036
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.018,
+      "end_to_end_local_ms": 0.031
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.018,
+      "end_to_end_local_ms": 0.031
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.018,
+      "end_to_end_local_ms": 0.031
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.018,
+      "end_to_end_local_ms": 0.031
+    },
+    {
+      "fixture_construction_ms": 0.0,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.018,
+      "end_to_end_local_ms": 0.032
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.018,
+      "end_to_end_local_ms": 0.032
+    },
+    {
+      "fixture_construction_ms": 0.001,
+      "rule_evaluation_ms": 0.012,
+      "risk_scoring_ms": 0.017,
+      "end_to_end_local_ms": 0.031
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "evidence_label": "CONTROLLED S3 EXPERIMENT EVIDENCE. Not initial live-validation evidence. Not a synthetic fixture.",
+  "experiment_id": "EXP-S3-B",
+  "bucket_name": "dissertation-security-lab-20261207",
+  "region": "eu-west-2",
+  "started_at_utc": "2026-12-07T00:50:14Z",
+  "finished_at_utc": "2026-12-07T00:50:16Z",
+  "identity": {
+    "status": "authenticated",
+    "user_name": "dissertation-scanner",
+    "account_matched": true
+  },
+  "observation_status_at_run": "observed",
+  "versioning_expected": "Enabled",
+  "versioning_observed": "Enabled",
+  "valid_for_accuracy": true,
+  "invalid_reason": "",
+  "expected_outcomes_used": {
+    "S3-001": "PASS",
+    "S3-002": "PASS",
+    "S3-003": "PASS"
+  },
+  "authentication_ms": 424.394,
+  "configuration_collection_ms": 1021.289,
+  "rule_evaluation_ms": 0.056,
+  "risk_scoring_ms": 0.04,
+  "end_to_end_ms": 1473.575,
+  "api_duration_sum_ms": 1332.405,
+  "timer_definitions": {
+    "authentication_ms": "STS GetCallerIdentity and the scanner identity checks.",
+    "configuration_collection_ms": "Named-bucket S3 configuration reads and the account Block Public Access read.",
+    "rule_evaluation_ms": "evaluate_s3 only. This step does not call AWS and does not reimplement the rules.",
+    "risk_scoring_ms": "apply_severity from aws_security.risk_prioritisation. This is not src.risk_engine.",
+    "end_to_end_ms": "authentication_ms + configuration_collection_ms + rule_evaluation_ms + risk_scoring_ms, including only the Python between those steps. Writing the result files is excluded. The sum of API durations is a different measurement."
+  },
+  "client_source": "boto3_session",
+  "live_aws_evidence": true,
+  "metrics_calculated": false,
+  "repeated_observation_note": "The nine planned rule assessments are repeated observations of one bucket across three configuration states, not nine independent resources.",
+  "public_acl_grant_seen": false,
+  "policy_absent": true
+}

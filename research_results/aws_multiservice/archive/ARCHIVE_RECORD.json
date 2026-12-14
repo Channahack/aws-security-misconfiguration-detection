@@ -1,0 +1,9 @@
+{
+  "label": "ACTUAL LIVE AWS VALIDATION EVIDENCE",
+  "source_file": "research_results/aws_multiservice/live_validation_evidence.json",
+  "archive_file": "live_validation_evidence_20261207T000304Z.json",
+  "sha256": "6aae0110854639f6726297a50c5fd7b03fcd45f1f3e407acd19970047330bd5a",
+  "bytes": 4820,
+  "archived_at_utc": "20261207T000304Z",
+  "note": "Byte-for-byte copy of the first authorised live read-only validation. Do not overwrite this file or the source evidence."
+}

@@ -1,0 +1,7 @@
+evidence_class,rule_id,true_positives,true_negatives,false_positives,false_negatives,recall,precision,specificity,false_negative_rate,agreement,sample_note
+offline_fixtures,VPC-001,2,2,0,0,1.000 (2/2),1.000 (2/2),1.000 (2/2),0.000 (0/2),4/4,"Twelve repeated fixture assessments of one security group across four offline states. Not twelve independent resources, and not a live AWS sample."
+offline_fixtures,VPC-002,2,2,0,0,1.000 (2/2),1.000 (2/2),1.000 (2/2),0.000 (0/2),4/4,"Twelve repeated fixture assessments of one security group across four offline states. Not twelve independent resources, and not a live AWS sample."
+offline_fixtures,VPC-003,1,3,0,0,1.000 (1/1),1.000 (1/1),1.000 (3/3),0.000 (0/1),4/4,"Twelve repeated fixture assessments of one security group across four offline states. Not twelve independent resources, and not a live AWS sample."
+live_baseline,VPC-001,0,1,0,0,undefined,undefined,1.000 (1/1),undefined,1/1,Three repeated assessments from one live read of one closed security group. Not three independent resources.
+live_baseline,VPC-002,0,1,0,0,undefined,undefined,1.000 (1/1),undefined,1/1,Three repeated assessments from one live read of one closed security group. Not three independent resources.
+live_baseline,VPC-003,0,1,0,0,undefined,undefined,1.000 (1/1),undefined,1/1,Three repeated assessments from one live read of one closed security group. Not three independent resources.

@@ -1,0 +1,13 @@
+{
+  "evidence_label": "CONTROLLED VPC EXPERIMENT EVIDENCE. Not S3 experiment evidence. Not a synthetic fixture.",
+  "security_group_id": "sg-02abcab7b91af7dd5",
+  "filter": "group-id",
+  "verified": true,
+  "interface_count": 0,
+  "reason": "",
+  "error_class": "",
+  "error_code": "",
+  "error_operation": "",
+  "console_screenshot_is_not_this_check": true,
+  "note": "An attached interface, a permission denial, an API error, or incomplete pagination aborts the run. Console related-resources panels are not a substitute."
+}

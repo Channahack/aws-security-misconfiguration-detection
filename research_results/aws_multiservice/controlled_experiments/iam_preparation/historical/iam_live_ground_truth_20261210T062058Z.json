@@ -1,0 +1,90 @@
+{
+  "label": "EXP-IAM-LIVE expected outcomes registered from console evidence and a separate CLI key read, before the detector",
+  "experiment_id": "EXP-IAM-LIVE",
+  "observation_status": "partially_registered",
+  "registration_timestamp": "2026-12-10T06:20:58+00:00",
+  "original_observation_timestamp": null,
+  "original_observation_timestamp_note": "The screenshots and the access-key JSON do not contain an observation clock. The relative phrases '5 days old', 'Created 5 days ago' and 'Used today' are not used as a timestamp. The registration timestamp is the clock used for the key-age calculation.",
+  "registered_before_detector": true,
+  "derived_from_detector": false,
+  "detector_executed": false,
+  "ready_for_execution": false,
+  "operator_approved": false,
+  "live_execution_authorised": false,
+  "scanner_user": "dissertation-scanner",
+  "region": "eu-west-2",
+  "console_access": "disabled",
+  "console_password_enabled": false,
+  "mfa_device_count": 1,
+  "mfa_note": "One virtual MFA device named dissertation-scanner-mfa is assigned. IAM-001 remains NOT_APPLICABLE because console access is disabled. The MFA device ARN is omitted.",
+  "group_count": 0,
+  "group_policy_coverage": "complete_none",
+  "attached_policy_identity": "DissertationSecurityReadOnly",
+  "explicit_admin_indicator_in_saved_document": false,
+  "policy_coverage": {
+    "saved_customer_managed_document": "complete",
+    "user_attached_policy_inventory": "missing",
+    "inline_user_policies": "missing",
+    "group_membership": "complete",
+    "group_policies": "complete_none",
+    "iam_002_registration": "withheld"
+  },
+  "missing_evidence": [
+    "A user-level attached-policy inventory proving DissertationSecurityReadOnly is the only attached policy. The saved screenshot is the policy page, not the user's attached-policy list.",
+    "The user's inline policy list. No ListUserPolicies result or Permissions-tab inline-policy evidence was supplied."
+  ],
+  "access_key": {
+    "status": "Active",
+    "create_date": "2026-12-05T00:16:27+00:00",
+    "elapsed_seconds": 453871,
+    "age_days": 5.253136574074074,
+    "threshold_days": 90.0,
+    "age_formula": "(registration_timestamp - create_date).total_seconds() / 86400",
+    "age_greater_than_threshold": false,
+    "key_count": 1,
+    "access_key_identifier_recorded": false,
+    "collection_method": "manual_aws_cli",
+    "identity": "dissertation-scanner",
+    "authentication": "mfa_temporary_credentials",
+    "api": "iam:ListAccessKeys",
+    "same_identity_as_detector": true,
+    "same_api_as_detector": true,
+    "fully_independent_validation": false,
+    "limitation": "The access-key metadata was obtained through a separately executed AWS CLI request. That request used the same scanner identity and the same ListAccessKeys API as the planned detector. It is not fully independent validation."
+  },
+  "expected_assessments": [
+    {
+      "rule_id": "IAM-001",
+      "resource_id": "dissertation-scanner",
+      "status": "NOT_APPLICABLE",
+      "metrics": "excluded",
+      "registration": "registered",
+      "reason": "Console access is disabled, so the console-MFA rule does not apply. The assigned MFA device does not change that outcome."
+    },
+    {
+      "rule_id": "IAM-002",
+      "resource_id": "dissertation-scanner",
+      "status": "",
+      "metrics": "not_registered",
+      "registration": "incomplete",
+      "reason": "The saved DissertationSecurityReadOnly document has no AdministratorAccess name, no Action *, and no iam:* on Resource *. Group membership is empty. Inline user policies and the user-level attached-policy inventory are missing, so a PASS label is not registered."
+    },
+    {
+      "rule_id": "IAM-003",
+      "resource_id": "dissertation-scanner/active-key",
+      "status": "PASS",
+      "metrics": "binary",
+      "registration": "registered",
+      "reason": "The single key is Active and its exact age at registration is 453871 seconds, which is 5.253136574074074 days. That is not greater than 90 days."
+    }
+  ],
+  "evidence_provenance": [
+    {"file": "evidence/IAM/EXP_IAM_LIVE_01_Console_Access.png", "sha256": "a81e5468cc0a87a743b08d86b63964b05c6f0b3686428e018726d8f0bf14e0a8", "bytes": 62085, "role": "console access disabled"},
+    {"file": "evidence/IAM/EXP_IAM_LIVE_02_MFA_Devices.png", "sha256": "3051d48eea6629c6eb4b338fa37dafa219639d41775fcb55410e8a67d3774997", "bytes": 36080, "role": "one MFA device"},
+    {"file": "evidence/IAM/EXP_IAM_LIVE_03_Access_Key_Status.png", "sha256": "16af494aaca53c6376f25f6e23a339d53e277d877ab5c524a0cfa859a1adbeb4", "bytes": 44622, "role": "active key status; relative age only"},
+    {"file": "evidence/IAM/EXP_IAM_LIVE_04_Attached_Policies.png", "sha256": "65e968c5f95626e3bbea7e87362d02735d53e300a39e47a9bfdf0606e52666ae", "bytes": 104075, "role": "policy page, not a user attachment inventory"},
+    {"file": "evidence/IAM/EXP_IAM_LIVE_05_Policy_Document.json", "sha256": "01393e3652824cf657419db2548f9510f1ff1ff4e8e7c5a7a677722f136f1245", "bytes": 3738, "role": "DissertationSecurityReadOnly document"},
+    {"file": "evidence/IAM/EXP_IAM_LIVE_06_Group_Membership.png", "sha256": "74b3556fdb09987b9a9d89934fd68462c03436f08a897f71877e91062af33fd7", "bytes": 72093, "role": "no groups"},
+    {"file": "evidence/IAM/EXP_IAM_LIVE_07_Access_Key_Metadata.json", "sha256": "0b197c7a3c055e9a7cfc3096105067e5a60f2ca32c200f6fe546d0686303fc30", "bytes": 103, "role": "CLI key status and exact CreateDate"}
+  ]
+}

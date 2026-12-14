@@ -1,0 +1,4 @@
+rule_id,assessments,true_positives,true_negatives,false_positives,false_negatives,agreement_count,positive_ground_truth_count,accuracy,precision,recall,f1_score,specificity,false_positive_rate,false_negative_rate,note
+S3-001,3,0,3,0,0,3,0,1.000 (3/3),undefined,undefined,undefined,1.000 (3/3),0.000 (0/3),undefined,"No positive ground-truth case. Positive-class recall, false-negative rate, precision and F1 are undefined."
+S3-002,3,0,3,0,0,3,0,1.000 (3/3),undefined,undefined,undefined,1.000 (3/3),0.000 (0/3),undefined,"No positive ground-truth case. Positive-class recall, false-negative rate, precision and F1 are undefined."
+S3-003,3,2,1,0,0,3,2,1.000 (3/3),1.000 (2/2),1.000 (2/2),1.000,1.000 (1/1),0.000 (0/1),0.000 (0/2),

@@ -1,0 +1,61 @@
+{
+  "evidence_label": "OFFLINE IAM RULE FIXTURE EVIDENCE. Not a live AWS read. Not the synthetic IAM machine-learning dataset. Not S3, VPC, EC2 or CloudTrail evidence.",
+  "outcomes": [
+    {
+      "case_id": "EXP-IAM-G",
+      "rule_id": "IAM-002",
+      "resource_id": "fixture-attached-star",
+      "assessment_status": "FAIL",
+      "finding_class": "permission_indicator",
+      "exposure": "none",
+      "priority_score": 63,
+      "priority_band": "High",
+      "priority_cap_applied": "",
+      "components": {
+        "permission_broad_admin_indicator": 30,
+        "impact_iam_002": 25,
+        "resource_identity": 8
+      }
+    },
+    {
+      "case_id": "EXP-IAM-G",
+      "rule_id": "IAM-003",
+      "resource_id": "fixture-attached-star/synthetic-key-old",
+      "assessment_status": "FAIL",
+      "finding_class": "misconfiguration",
+      "exposure": "none",
+      "priority_score": 33,
+      "priority_band": "Medium",
+      "priority_cap_applied": "",
+      "components": {
+        "permission_stale_access_key": 10,
+        "impact_iam_003": 15,
+        "resource_identity": 8
+      }
+    },
+    {
+      "case_id": "EXP-IAM-G",
+      "rule_id": "IAM-001",
+      "resource_id": "fixture-attached-star",
+      "assessment_status": "PASS",
+      "finding_class": "none",
+      "exposure": "none",
+      "priority_score": null,
+      "priority_band": "not_scored",
+      "priority_cap_applied": "",
+      "components": {}
+    },
+    {
+      "case_id": "EXP-IAM-G",
+      "rule_id": "IAM-003",
+      "resource_id": "fixture-attached-star/synthetic-key-recent",
+      "assessment_status": "PASS",
+      "finding_class": "none",
+      "exposure": "none",
+      "priority_score": null,
+      "priority_band": "not_scored",
+      "priority_cap_applied": "",
+      "components": {}
+    }
+  ]
+}

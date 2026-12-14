@@ -1,0 +1,8 @@
+experiment,workload,authentication_ms,collection_ms,verification_ms,rule_evaluation_ms,risk_scoring_ms,residual_or_overhead_ms,end_to_end_ms,individual_sts_ms,comparable_across_services
+EXP-S3-A,S3 disabled versioning,442.958,1059.878,not recorded,0.053,0.045,25.906,1528.840,not exported,no
+EXP-S3-B,S3 enabled versioning,424.394,1021.289,not recorded,0.056,0.040,27.796,1473.575,not exported,no
+EXP-S3-C,S3 suspended versioning,478.899,2404.504,not recorded,0.055,0.045,26.379,2909.882,not exported,no
+EXP-VPC-A,VPC secure baseline,423.805,479.592,63.452,0.049,0.049,45.327,1012.274,not exported,no
+EXP-EC2-A,EC2 secure baseline,638.409,588.203,357.179,0.056,0.054,49.685,1633.586,not exported,no
+EXP-CT-LIVE,CloudTrail empty inventory,420.008,348.956,0.003,0.060,0.064,4.997,774.088,not exported,no
+EXP-IAM-LIVE,IAM named user,424.688,1792.063,0.001,0.079,0.042,9.904,2226.777,not exported,no

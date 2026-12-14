@@ -1,0 +1,6 @@
+model,accuracy,precision,recall,f1,true_positives,false_positives,true_negatives,false_negatives,support,positive_support,negative_support,decision_rule
+Logistic Regression,0.945,1.0,0.8166666666666667,0.8990825688073395,49,0,140,11,200,60,140,"Saved pipeline predict(), equivalent to probability >= 0.50."
+Decision Tree,0.9,0.803030303030303,0.8833333333333333,0.8412698412698413,53,13,127,7,200,60,140,"Saved pipeline predict(), equivalent to probability >= 0.50."
+Random Forest,0.93,0.896551724137931,0.8666666666666667,0.8813559322033898,52,6,134,8,200,60,140,"Saved pipeline predict(), equivalent to probability >= 0.50."
+Gradient Boosting,0.95,0.9807692307692307,0.85,0.9107142857142857,51,1,139,9,200,60,140,"Saved pipeline predict(), equivalent to probability >= 0.50."
+Rule-based baseline,0.855,1.0,0.5166666666666667,0.6813186813186813,31,0,140,29,200,60,140,"Flag the profile when any of has_full_admin, has_public_principal, has_passrole_wildcard, or uses_notaction equals 1. No rule was added or tuned on this test partition."

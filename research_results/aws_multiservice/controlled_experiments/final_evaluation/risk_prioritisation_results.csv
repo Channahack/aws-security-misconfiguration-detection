@@ -1,0 +1,10 @@
+experiment_id,versioning_observed,rule_id,assessment_status,finding_class,priority_score,priority_band,priority_cap_applied
+EXP-S3-A,Disabled,S3-003,FAIL,control_gap,18,Low,
+EXP-S3-A,Disabled,S3-001,PASS,none,,not_scored,
+EXP-S3-A,Disabled,S3-002,PASS,none,,not_scored,
+EXP-S3-B,Enabled,S3-001,PASS,none,,not_scored,
+EXP-S3-B,Enabled,S3-002,PASS,none,,not_scored,
+EXP-S3-B,Enabled,S3-003,PASS,none,,not_scored,
+EXP-S3-C,Suspended,S3-003,FAIL,control_gap,18,Low,
+EXP-S3-C,Suspended,S3-001,PASS,none,,not_scored,
+EXP-S3-C,Suspended,S3-002,PASS,none,,not_scored,

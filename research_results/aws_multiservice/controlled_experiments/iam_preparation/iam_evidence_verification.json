@@ -1,0 +1,56 @@
+{
+  "verification_timestamp": "2026-12-10T06:32:30+00:00",
+  "iam_002_registered": false,
+  "iam_live_ground_truth_updated": false,
+  "reason": "The attached-policy inventory and the inline-policy inventory were collected. They do not identify the current default version of DissertationSecurityReadOnly, so IAM-002 was not registered and iam_live_ground_truth.json was not changed.",
+  "historical_registration": "research_results/aws_multiservice/controlled_experiments/iam_preparation/historical/iam_live_ground_truth_20261210T062058Z.json",
+  "attached_policy_inventory": {
+    "file": "evidence/IAM/EXP_IAM_LIVE_08_Attached_Policy_Inventory.json",
+    "sha256": "d0ecda546cce397a0f547b73fd86af0bebeef7164dafbac64af07fec56e6d461",
+    "bytes": 214,
+    "valid_json": true,
+    "attached_policy_count": 1,
+    "policy_name": "DissertationSecurityReadOnly",
+    "arn_suffix": "policy/DissertationSecurityReadOnly",
+    "account_identifier_recorded_here": false,
+    "default_version_id_present": false,
+    "is_truncated_present": false,
+    "continuation_marker_present": false
+  },
+  "inline_policy_inventory": {
+    "file": "evidence/IAM/EXP_IAM_LIVE_09_Inline_Policy_Inventory.json",
+    "sha256": "cbe0dc138ed24296cf5f9cd3d3eb64fb47768743759c79f44df806f1a00b8d93",
+    "bytes": 32,
+    "valid_json": true,
+    "policy_names": [],
+    "is_truncated_present": false
+  },
+  "saved_policy_document": {
+    "file": "evidence/IAM/EXP_IAM_LIVE_05_Policy_Document.json",
+    "sha256": "01393e3652824cf657419db2548f9510f1ff1ff4e8e7c5a7a677722f136f1245",
+    "policy_language_version": "2012-10-17",
+    "iam_policy_version_id_present": false,
+    "statement_count": 4,
+    "action_star": false,
+    "iam_star": false,
+    "corresponds_to_current_default_version": "not_verified"
+  },
+  "group_membership": "Previously verified as zero groups. No new group evidence was supplied.",
+  "explicit_indicator_versus_effective_permissions": "IAM-002 detects an explicit indicator: a policy named AdministratorAccess, an ARN ending in /AdministratorAccess, or an Allow of Action * or iam:* on Resource *. It does not calculate effective permissions. Resource * with a finite action list is not that indicator. Conditions, permission boundaries, service-control policies and session policies are not evaluated.",
+  "cli_independence": "The separately executed CLI transcripts use the same dissertation-scanner identity and the same IAM read APIs the detector will call, including ListAccessKeys, ListAttachedUserPolicies and ListUserPolicies. They are not fully independent validation.",
+  "key_age_at_this_audit_not_registered": {
+    "create_date": "2026-12-05T00:16:27+00:00",
+    "audit_timestamp": "2026-12-10T06:32:30+00:00",
+    "elapsed_seconds": 454563,
+    "age_days": 5.261145833333333,
+    "threshold_days": 90.0,
+    "age_greater_than_threshold": false,
+    "adopted_as_registration_clock": false,
+    "reason": "The registration timestamp was not replaced because IAM-002 was not registered."
+  },
+  "registered_outcomes_unchanged": {
+    "IAM-001": "NOT_APPLICABLE",
+    "IAM-002": "not_registered",
+    "IAM-003": "PASS at the earlier registration clock 2026-12-10T06:20:58Z"
+  }
+}

@@ -1,0 +1,13 @@
+original_path,proposed_destination,bytes,sha256,action,reason,uniqueness
+E:\dashboard.zip,E:\desertation'\supervisor_package\dashboard.zip,14737512,180eea8c9116dedaa7e32577a4631b6b032285ce7baf2dd8348cdcce1cb58189,moved,Latest verified supervisor package after the SOC redesign.,unique
+E:\dashboard_before_soc_redesign.zip,E:\desertation'\backups\dashboard_before_soc_redesign.zip,12961649,4b4f47ce3d267c082704b08bc0c576cd98c92d8981cba4c8ac491f01abb3ce57,moved,Supervisor package immediately before the SOC presentation redesign.,unique
+E:\dashboard_before_detection_time_evaluation.zip,E:\desertation'\backups\dashboard_before_detection_time_evaluation.zip,10731255,81c526392fb646c9831731b1c0f8b749e0609a3c87a97377fd3fa550940bc912,moved,Supervisor package from before the detection-time evaluation. Retained historical version.,unique
+E:\desertation' (2).zip,E:\desertation'\backups\desertation' (2).zip,5604613,ea1ae9878db123ecf5764e517b7b9efad48e7d838f70af62ec43ad096115ef2a,moved,Earlier snapshot of the working project folder. Original filename preserved.,unique
+E:\soc_ui_backup_before,E:\desertation'\backups\soc_ui_backup_before,370900,a2474aaec63b2d7c3affb730982d9b70ca370943654b1031d0cfc94b5036af18,moved,Presentation-layer copy taken immediately before the SOC redesign.,unique
+E:\dashboard_build,E:\desertation'\documentation\package_tools,7437697,f359bcb94b920502ac6d7439de3d77bf5e4e712f38d5b6b8df888f87af3da8b4,moved,"Package builders, generated PDFs, and the extracted historical risk engine.",unique
+E:\dashboard_previous.zip,,10731255,81c526392fb646c9831731b1c0f8b749e0609a3c87a97377fd3fa550940bc912,recycled,Approved duplicate of backups/dashboard_before_detection_time_evaluation.zip. Sent to the Recycle Bin.,duplicate
+E:\dashboard_stage,,25900370,,recycled,Approved temporary staging folder. Sent to the Recycle Bin.,generated_duplicate
+E:\final one,,103548139,,left_in_place,Different project: hospital readmission models and diabetic_data.csv. Not part of the IAM dissertation.,unrelated
+E:\final one.zip,,31076196,9277fca6284e933eeb99135d92359e2ec3e92046da6c71417d534a664f3246ac,left_in_place,Archive of the unrelated hospital project in E:\final one.,unrelated
+E:\ai\7CS133_ProblemA_code_FINAL.zip,,24658831,08b4aaa38ee78d40bc9c5563dda53a0be1e38c9cb7077d62a29a4184e9a34d31,left_in_place,Different module archive under E:\ai. Not opened beyond the filename and checksum.,unrelated
+E:\ai\ai.zip,,467434508,c38522f7c3e645ba3db3ab9aefedb1c86d1bfb296e55335f6c40ee6715658ebd,left_in_place,Different module archive under E:\ai. Not opened beyond the filename and checksum.,unrelated

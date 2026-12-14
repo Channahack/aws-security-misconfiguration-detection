@@ -1,0 +1,20 @@
+metric,value,status
+evidence_class,offline_fixture,21 constructed fixtures
+assessments,69,all
+binary_assessments,39,included
+excluded_assessments,30,non-binary
+unknown_excluded,22,excluded
+error_excluded,7,excluded
+not_applicable_excluded,1,excluded
+true_positives,12,count
+true_negatives,27,count
+false_positives,0,count
+false_negatives,0,count
+accuracy,1.000 (39/39),defined
+precision,1.000 (12/12),defined
+recall,1.000 (12/12),defined
+f1_score,1.000,defined
+specificity,1.000 (27/27),defined
+false_positive_rate,0.000 (0/27),defined
+false_negative_rate,0.000 (0/12),defined
+assessment_coverage,0.565 (39/69),56.52 percent

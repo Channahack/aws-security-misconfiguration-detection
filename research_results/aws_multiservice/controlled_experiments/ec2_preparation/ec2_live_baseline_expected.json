@@ -1,0 +1,12 @@
+{
+  "label": "LIVE EC2 SECURE BASELINE EXPECTED OUTCOMES. The instance has not been launched. Not an offline fixture result.",
+  "experiment_id": "EXP-EC2-A",
+  "observation_status": "planned",
+  "instance_id": null,
+  "expected": {
+    "EC2-001": "PASS",
+    "EC2-002": "PASS",
+    "EC2-003": "PASS"
+  },
+  "note": "Resource ids are bound at read time from the registered instance and its single volume. These rows are not added to the offline fixture metrics."
+}

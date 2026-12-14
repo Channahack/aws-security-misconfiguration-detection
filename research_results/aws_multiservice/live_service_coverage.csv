@@ -1,0 +1,6 @@
+evidence_label,service,catalogue_rules,evaluated_rules,applicable_rules,not_applicable_rules,not_evaluated_absent_resources,pass_count,fail_count,unknown_count,error_count,inspection
+ACTUAL LIVE AWS VALIDATION EVIDENCE,IAM,3,3,2,1,0,2,0,0,0,Named user dissertation-scanner was collected.
+ACTUAL LIVE AWS VALIDATION EVIDENCE,S3,3,0,0,0,3,0,0,0,0,"ListBuckets count only. Inventory empty, count 0. Configuration rules were not run."
+ACTUAL LIVE AWS VALIDATION EVIDENCE,EC2,3,0,0,0,3,0,0,0,0,"DescribeInstances count in eu-west-2 only. Inventory empty, count 0. Instance rules were not run."
+ACTUAL LIVE AWS VALIDATION EVIDENCE,VPC,3,3,3,0,0,3,0,0,0,Default security group inspected. default_group_count=1.
+ACTUAL LIVE AWS VALIDATION EVIDENCE,CloudTrail,3,3,2,1,0,0,2,0,0,Account trail list inspected. trail_count=0. status_skipped_count=0.

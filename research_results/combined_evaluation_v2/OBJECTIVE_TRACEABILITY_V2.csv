@@ -1,0 +1,5 @@
+identifier,original_wording,achievement,unachieved_scope,evidence
+OBJ-1,Identify selected AWS security misconfigurations.,Partially achieved,"No live positive IAM, VPC or EC2 misconfiguration.",Live S3 versioning FAILs; live empty CloudTrail; IAM live true negatives; offline positives.
+OBJ-2,Develop an automated rule-based detection framework.,Partially achieved,Live IAM run does not exercise a failing rule case. ML study is a separate detector.,"Fifteen rules; IAM, S3, VPC, EC2 and CloudTrail evaluations."
+OBJ-3,Prioritise findings using contextual security factors.,Partially achieved,No external severity validation. No live IAM risk score.,Notebook bands and multi-service component scores.
+OBJ-4,Evaluate detection performance and risk-prioritisation effectiveness.,Partially achieved,"Undefined live rates, small samples, no pooled effectiveness.","Held-out metrics, fixture tables, live tables, timing files."

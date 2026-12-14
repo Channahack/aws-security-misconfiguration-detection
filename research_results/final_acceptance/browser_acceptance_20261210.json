@@ -1,0 +1,83 @@
+{
+  "pages": {
+    "/": {
+      "heading": true,
+      "historical_or_prototype": true
+    },
+    "/service-assessment": {
+      "heading": true,
+      "historical_or_prototype": true
+    },
+    "/rule-catalogue": {
+      "heading": true,
+      "historical_or_prototype": true
+    },
+    "/experimental-findings": {
+      "heading": true,
+      "historical_or_prototype": true
+    },
+    "/risk-heuristics": {
+      "heading": true,
+      "historical_or_prototype": true
+    },
+    "/combined-evaluation": {
+      "heading": true,
+      "historical_or_prototype": true
+    },
+    "/detection-time": {
+      "heading": true,
+      "historical_or_prototype": true
+    },
+    "/iam-overview": {
+      "heading": true,
+      "historical_or_prototype": true
+    },
+    "/model-evaluation": {
+      "heading": true,
+      "historical_or_prototype": true
+    },
+    "/model-comparison": {
+      "heading": true,
+      "historical_or_prototype": true
+    },
+    "/iam-scanner": {
+      "heading": true,
+      "historical_or_prototype": true
+    },
+    "/iam-risk": {
+      "heading": true,
+      "historical_or_prototype": true
+    },
+    "/policy-explorer": {
+      "heading": true,
+      "historical_or_prototype": true
+    },
+    "/explainable-ai": {
+      "heading": true,
+      "historical_or_prototype": true
+    },
+    "/methodology": {
+      "heading": true,
+      "historical_or_prototype": true
+    },
+    "/objective-traceability": {
+      "heading": false,
+      "historical_or_prototype": true
+    }
+  },
+  "upload": {
+    "valid_rows_assessed": false,
+    "valid_text_has_rows_assessed": false,
+    "missing_column": true,
+    "unreadable": true
+  },
+  "latency": {
+    "error": "Locator.wait_for: Timeout 90000ms exceeded."
+  },
+  "combined": {
+    "version_2": true,
+    "partial_objectives": false,
+    "historical_mode": true,
+    "methodology_mentioned": true
+  }
+}

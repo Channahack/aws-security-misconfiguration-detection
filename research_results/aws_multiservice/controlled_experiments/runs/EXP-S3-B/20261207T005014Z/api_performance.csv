@@ -1,0 +1,10 @@
+call_index,service,operation,outcome,error_class,elapsed_ms
+1,sts,get_caller_identity,success,,311.255
+2,s3,get_bucket_location,success,,273.173
+3,s3,get_public_access_block,success,,293.298
+4,s3,get_bucket_policy_status,error,not_found,30.258
+5,s3,get_bucket_policy,error,not_found,36.74
+6,s3,get_bucket_acl,success,,28.434
+7,s3,get_bucket_encryption,success,,38.147
+8,s3,get_bucket_versioning,success,,31.637
+9,s3control,get_public_access_block,error,not_found,289.463

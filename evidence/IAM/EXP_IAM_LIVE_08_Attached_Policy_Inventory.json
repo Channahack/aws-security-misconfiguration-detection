@@ -1,0 +1,9 @@
+{
+  "AttachedPolicies": [
+    {
+      "PolicyName": "DissertationSecurityReadOnly",
+      "PolicyArn": "arn:aws:iam::[redacted]:policy/DissertationSecurityReadOnly"
+    }
+  ],
+  "redaction": "The account identifier in the original PolicyArn was removed. The original file is unchanged."
+}

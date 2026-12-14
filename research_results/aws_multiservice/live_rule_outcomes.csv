@@ -1,0 +1,16 @@
+evidence_label,rule_id,service,resource_type,evaluation_state,assessment_status,finding_class,resource,applicability,analysis_note
+ACTUAL LIVE AWS VALIDATION EVIDENCE,IAM-001,IAM,AWS::IAM::User,evaluated,NOT_APPLICABLE,none,dissertation-scanner,not_applicable,Scanner finding recorded in the live evidence.
+ACTUAL LIVE AWS VALIDATION EVIDENCE,IAM-002,IAM,AWS::IAM::User,evaluated,PASS,none,dissertation-scanner,applicable,Scanner finding recorded in the live evidence.
+ACTUAL LIVE AWS VALIDATION EVIDENCE,IAM-003,IAM,AWS::IAM::AccessKey,evaluated,PASS,none,access-key,applicable,Scanner finding recorded in the live evidence.
+ACTUAL LIVE AWS VALIDATION EVIDENCE,S3-001,S3,AWS::S3::Bucket,not_evaluated_absent_resources,,,,not_evaluated,"S3 ListBuckets succeeded and the bucket count was 0. Bucket configuration rules were not run. NOT_EVALUATED is an analysis label, not a scanner assessment status."
+ACTUAL LIVE AWS VALIDATION EVIDENCE,S3-002,S3,AWS::S3::Bucket,not_evaluated_absent_resources,,,,not_evaluated,"S3 ListBuckets succeeded and the bucket count was 0. Bucket configuration rules were not run. NOT_EVALUATED is an analysis label, not a scanner assessment status."
+ACTUAL LIVE AWS VALIDATION EVIDENCE,S3-003,S3,AWS::S3::Bucket,not_evaluated_absent_resources,,,,not_evaluated,"S3 ListBuckets succeeded and the bucket count was 0. Bucket configuration rules were not run. NOT_EVALUATED is an analysis label, not a scanner assessment status."
+ACTUAL LIVE AWS VALIDATION EVIDENCE,EC2-001,EC2,AWS::EC2::Instance,not_evaluated_absent_resources,,,,not_evaluated,"EC2 DescribeInstances in eu-west-2 succeeded and the instance count was 0. Instance rules were not run. NOT_EVALUATED is an analysis label, not a scanner assessment status."
+ACTUAL LIVE AWS VALIDATION EVIDENCE,EC2-002,EC2,AWS::EC2::Volume,not_evaluated_absent_resources,,,,not_evaluated,"EC2 DescribeInstances in eu-west-2 succeeded and the instance count was 0. Instance rules were not run. NOT_EVALUATED is an analysis label, not a scanner assessment status."
+ACTUAL LIVE AWS VALIDATION EVIDENCE,EC2-003,EC2,AWS::EC2::Instance,not_evaluated_absent_resources,,,,not_evaluated,"EC2 DescribeInstances in eu-west-2 succeeded and the instance count was 0. Instance rules were not run. NOT_EVALUATED is an analysis label, not a scanner assessment status."
+ACTUAL LIVE AWS VALIDATION EVIDENCE,VPC-001,VPC,AWS::EC2::SecurityGroup,evaluated,PASS,none,default-security-group,applicable,Scanner finding recorded in the live evidence.
+ACTUAL LIVE AWS VALIDATION EVIDENCE,VPC-002,VPC,AWS::EC2::SecurityGroup,evaluated,PASS,none,default-security-group,applicable,Scanner finding recorded in the live evidence.
+ACTUAL LIVE AWS VALIDATION EVIDENCE,VPC-003,VPC,AWS::EC2::SecurityGroup,evaluated,PASS,none,default-security-group,applicable,Scanner finding recorded in the live evidence.
+ACTUAL LIVE AWS VALIDATION EVIDENCE,CT-001,CloudTrail,AWS::CloudTrail::Trail,evaluated,FAIL,control_gap,account,applicable,Scanner finding recorded in the live evidence.
+ACTUAL LIVE AWS VALIDATION EVIDENCE,CT-002,CloudTrail,AWS::CloudTrail::Trail,evaluated,FAIL,control_gap,account,applicable,Scanner finding recorded in the live evidence.
+ACTUAL LIVE AWS VALIDATION EVIDENCE,CT-003,CloudTrail,AWS::CloudTrail::Trail,evaluated,NOT_APPLICABLE,none,account,not_applicable,Scanner finding recorded in the live evidence.

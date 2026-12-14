@@ -1,0 +1,11 @@
+case_id,rule_id,resource_id,finding_class,priority_score,priority_band,exposure
+EXP-IAM-B,IAM-002,fixture-no-mfa,permission_indicator,63,High,none
+EXP-IAM-B,IAM-001,fixture-no-mfa,misconfiguration,53,High,none
+EXP-IAM-B,IAM-003,fixture-no-mfa/synthetic-key-old,misconfiguration,33,Medium,none
+EXP-IAM-D,IAM-002,fixture-inline-star,permission_indicator,63,High,none
+EXP-IAM-E,IAM-002,fixture-group-iam,permission_indicator,63,High,none
+EXP-IAM-F,IAM-003,fixture-deny-star/synthetic-key-over-90,misconfiguration,33,Medium,none
+EXP-IAM-G,IAM-002,fixture-attached-star,permission_indicator,63,High,none
+EXP-IAM-G,IAM-003,fixture-attached-star/synthetic-key-old,misconfiguration,33,Medium,none
+EXP-IAM-N,IAM-001,fixture-notaction,misconfiguration,53,High,none
+EXP-IAM-Q,IAM-003,fixture-threshold-30/synthetic-key-over-30,misconfiguration,33,Medium,none

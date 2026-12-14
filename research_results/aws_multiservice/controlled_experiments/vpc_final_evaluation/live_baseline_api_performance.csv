@@ -1,0 +1,5 @@
+source_directory,call_index,service,operation,outcome,error_class,elapsed_ms
+vpc_runs/EXP-VPC-A/20261207T231209Z,1,sts,get_caller_identity,success,,310.199
+vpc_runs/EXP-VPC-A/20261207T231209Z,2,ec2,describe_security_groups,success,,355.693
+vpc_runs/EXP-VPC-A/20261207T231209Z,3,ec2,describe_vpcs,success,,123.855
+vpc_runs/EXP-VPC-A/20261207T231209Z,4,ec2,describe_network_interfaces,success,,63.434

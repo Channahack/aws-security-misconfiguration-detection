@@ -1,0 +1,11 @@
+category,cohort,assessments,binary,excluded,coverage,pooled
+machine_learning,held_out_profiles,200,200,0,1.000,no
+offline_rules,IAM,58,30,28,0.517241,no
+offline_rules,VPC,12,12,0,1.000,no
+offline_rules,EC2,82,58,24,0.707317,no
+offline_rules,CloudTrail,69,39,30,0.565217,no
+live_rules,IAM,3,2,1,0.666667,no
+live_rules,S3,9,9,0,1.000,no
+live_rules,VPC,3,3,0,1.000,no
+live_rules,EC2,3,3,0,1.000,no
+live_rules,CloudTrail,3,2,1,0.666667,no

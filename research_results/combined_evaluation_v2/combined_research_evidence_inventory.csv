@@ -1,0 +1,9 @@
+category,item,role
+A_machine_learning,02_iam_dataset.csv,"1,000 synthetic profiles"
+A_machine_learning,01_IAM_Data_Exploration.ipynb,original study
+A_machine_learning,research_results/combined_evaluation/IAM_MODEL_COMPARISON.csv,preserved model comparison
+B_offline_rules,iam_preparation offline tables,19 IAM fixtures
+B_offline_rules,"vpc, ec2 and cloudtrail final evaluations",service fixture cohorts
+C_live_rules,iam_runs/iam_live_result.json,EXP-IAM-LIVE
+C_live_rules,"S3, VPC, EC2 and CloudTrail live tables",authorised reads
+historical,research_results/combined_evaluation/,"version 1, unchanged"

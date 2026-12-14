@@ -1,0 +1,196 @@
+{
+  "label": "INDEPENDENT S3 GROUND TRUTH. Not scanner output and not a synthetic fixture.",
+  "bucket_name": "dissertation-security-lab-20261207",
+  "region": "eu-west-2",
+  "positive_class": "FAIL",
+  "negative_class": "PASS",
+  "repeated_observation_note": "The nine planned rule assessments are repeated observations of one bucket across three configuration states, not nine independent resources.",
+  "local_screenshots": [
+    {
+      "path": "research_results/aws_multiservice/evidence/S3/EXP_S3_A_04_Empty_Bucket.png",
+      "experiment_id": "EXP-S3-A",
+      "observed_in_this_file": [
+        "Bucket name dissertation-security-lab-20261207",
+        "Console URL region eu-west-2",
+        "Objects (0)",
+        "The object table contains no rows"
+      ],
+      "not_shown_in_this_file": [
+        "Block Public Access",
+        "bucket policy",
+        "object ownership",
+        "ACL state",
+        "default encryption",
+        "versioning",
+        "Object Lock",
+        "static website hosting",
+        "transfer acceleration",
+        "tags"
+      ]
+    },
+    {
+      "path": "research_results/aws_multiservice/evidence/S3/EXP_S3_B_01_Versioning_Enabled.png",
+      "experiment_id": "EXP-S3-B",
+      "observed_in_this_file": [
+        "Console confirmation: Successfully edited Bucket Versioning",
+        "Bucket name dissertation-security-lab-20261207",
+        "AWS Region Europe (London) eu-west-2",
+        "Creation time December 7, 2026, 00:25:53 UTC+00:00",
+        "Bucket Versioning Enabled",
+        "Multi-factor authentication (MFA) delete Disabled",
+        "ABAC status Disabled",
+        "User-defined tag count 3"
+      ],
+      "not_shown_in_this_file": [
+        "Block Public Access",
+        "bucket policy",
+        "object ownership",
+        "ACL grants",
+        "default encryption",
+        "Object Lock",
+        "stored object count",
+        "static website hosting",
+        "transfer acceleration",
+        "tag keys and tag values"
+      ]
+    },
+    {
+      "path": "research_results/aws_multiservice/evidence/S3/EXP_S3_C_01_Versioning_Suspended.png",
+      "experiment_id": "EXP-S3-C",
+      "observed_in_this_file": [
+        "Console confirmation: Successfully edited Bucket Versioning",
+        "Bucket name dissertation-security-lab-20261207",
+        "AWS Region Europe (London) eu-west-2",
+        "Creation time December 7, 2026, 00:25:53 UTC+00:00",
+        "Bucket Versioning Suspended",
+        "Multi-factor authentication (MFA) delete Disabled",
+        "ABAC status Disabled"
+      ],
+      "not_shown_in_this_file": [
+        "Block Public Access",
+        "bucket policy",
+        "object ownership",
+        "ACL grants",
+        "default encryption",
+        "Object Lock",
+        "stored object count",
+        "static website hosting",
+        "transfer acceleration",
+        "tags"
+      ]
+    }
+  ],
+  "experiments": {
+    "EXP-S3-A": {
+      "observation_status": "observed",
+      "versioning": "Disabled",
+      "expected": {
+        "S3-001": "PASS",
+        "S3-002": "PASS",
+        "S3-003": "FAIL"
+      },
+      "operator_verified_configuration": {
+        "source": "Operator-verified AWS Management Console review supplied with Task 3C. This object is not a scanner result.",
+        "bucket_name": "dissertation-security-lab-20261207",
+        "region": "eu-west-2",
+        "creation_time_utc": "2026-12-07T00:25:53Z",
+        "bucket_type": "General purpose",
+        "block_all_public_access": "Enabled",
+        "bucket_policy": "None",
+        "object_ownership": "Bucket owner enforced",
+        "acls": "Disabled",
+        "public_acl_permissions": "None",
+        "default_encryption": "SSE-S3",
+        "versioning": "Disabled",
+        "object_lock": "Disabled",
+        "stored_objects": 0,
+        "static_website_hosting": "Disabled",
+        "transfer_acceleration": "Disabled",
+        "tags": {
+          "Project": "Dissertation",
+          "Environment": "Research",
+          "Experiment": "S3-Versioning"
+        }
+      },
+      "expected_outcome_basis": "Protocol labels for the operator-verified configuration. S3-001 PASS because all public-access blocks are enabled, no bucket policy is present, and no public ACL grant is present. S3-002 PASS because default encryption is SSE-S3. S3-003 FAIL because versioning is Disabled, which is a control gap rather than an exploitable vulnerability."
+    },
+    "EXP-S3-B": {
+      "observation_status": "observed",
+      "observation_date": "2026-12-07",
+      "versioning": "Enabled",
+      "expected": {
+        "S3-001": "PASS",
+        "S3-002": "PASS",
+        "S3-003": "PASS"
+      },
+      "independently_observed": {
+        "source": "research_results/aws_multiservice/evidence/S3/EXP_S3_B_01_Versioning_Enabled.png",
+        "console_confirmation": "Successfully edited Bucket Versioning",
+        "bucket_name": "dissertation-security-lab-20261207",
+        "region": "eu-west-2",
+        "creation_time_displayed": "December 7, 2026, 00:25:53 UTC+00:00",
+        "versioning": "Enabled",
+        "mfa_delete": "Disabled",
+        "abac_status": "Disabled",
+        "user_defined_tag_count": 3,
+        "tag_values_read_from_screenshot": false
+      },
+      "unchanged_configuration_assumption": {
+        "source": "Carried forward from the Experiment A operator-verified configuration. EXP_S3_B_01_Versioning_Enabled.png does not show these settings, so they are not a new observation.",
+        "applies_to_expected_outcomes": ["S3-001", "S3-002"],
+        "block_all_public_access": "Enabled",
+        "bucket_policy": "None",
+        "object_ownership": "Bucket owner enforced",
+        "acls": "Disabled",
+        "public_acl_permissions": "None",
+        "default_encryption": "SSE-S3",
+        "object_lock": "Disabled",
+        "stored_objects": 0,
+        "static_website_hosting": "Disabled",
+        "transfer_acceleration": "Disabled"
+      },
+      "expected_outcome_basis": "S3-003 PASS is based on the observed versioning state Enabled. S3-001 PASS and S3-002 PASS assume the Experiment A public-access and encryption configuration is unchanged. That assumption is not independently reverified by the Experiment B screenshot."
+    },
+    "EXP-S3-C": {
+      "observation_status": "observed",
+      "observation_date": "2026-12-07",
+      "versioning": "Suspended",
+      "expected": {
+        "S3-001": "PASS",
+        "S3-002": "PASS",
+        "S3-003": "FAIL"
+      },
+      "expected_s3_003_finding": {
+        "finding_class": "control_gap",
+        "priority_score": 18,
+        "priority_band": "Low",
+        "basis": "Unchanged existing rule and scoring formula. Suspended versioning is an S3-003 control gap. The score is resource_data 10 plus impact_s3_versioning 8. The control_gap cap of 49 is not reached, and 18 falls in the existing Low band of 10-24. PASS assessments are not scored. This expected finding matches the Experiment A S3-003 result and is not a new formula."
+      },
+      "independently_observed": {
+        "source": "research_results/aws_multiservice/evidence/S3/EXP_S3_C_01_Versioning_Suspended.png",
+        "console_confirmation": "Successfully edited Bucket Versioning",
+        "bucket_name": "dissertation-security-lab-20261207",
+        "region": "eu-west-2",
+        "creation_time_displayed": "December 7, 2026, 00:25:53 UTC+00:00",
+        "versioning": "Suspended",
+        "mfa_delete": "Disabled",
+        "abac_status": "Disabled"
+      },
+      "unchanged_configuration_assumption": {
+        "source": "Carried forward from the Experiment B ground-truth record. EXP_S3_C_01_Versioning_Suspended.png does not show public access or encryption, so these are not a new observation. Experiment B itself carried these settings forward from Experiment A and did not independently verify them.",
+        "applies_to_expected_outcomes": ["S3-001", "S3-002"],
+        "block_all_public_access": "Enabled",
+        "bucket_policy": "None",
+        "object_ownership": "Bucket owner enforced",
+        "acls": "Disabled",
+        "public_acl_permissions": "None",
+        "default_encryption": "SSE-S3",
+        "object_lock": "Disabled",
+        "stored_objects": 0,
+        "static_website_hosting": "Disabled",
+        "transfer_acceleration": "Disabled"
+      },
+      "expected_outcome_basis": "S3-003 FAIL is based on the observed versioning state Suspended and is expected as a control_gap with priority score 18 and band Low. S3-001 PASS and S3-002 PASS assume the Experiment B public-access and encryption record is unchanged. That assumption is not independently reverified by the Experiment C screenshot."
+    }
+  }
+}

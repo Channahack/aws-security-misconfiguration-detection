@@ -1,0 +1,6 @@
+evidence_class,measure,n,mean,median,minimum,maximum,range,sample_sd
+offline_fixtures,end_to_end_local,4,0.044,0.043,0.033,0.057,0.024,0.010
+offline_fixtures,fixture_construction,4,0.002,0.001,0.001,0.003,0.002,0.001
+offline_fixtures,rule_evaluation,4,0.017,0.018,0.012,0.022,0.010,0.005
+offline_fixtures,risk_scoring,4,0.022,0.022,0.018,0.026,0.008,0.003
+live_baseline,end_to_end,1,1012.274,1012.274,1012.274,1012.274,0.000,

@@ -1,0 +1,12 @@
+case_id,rule_id,resource_id,finding_class,priority_score,priority_band,exposure
+EXP-EC2-B,EC2-001,i-expec2b,misconfiguration,33,Medium,none
+EXP-EC2-F,EC2-002,vol-ec2labunencrypted,misconfiguration,30,Medium,none
+EXP-EC2-G,EC2-002,vol-ec2labcleartext,misconfiguration,30,Medium,none
+EXP-EC2-L,EC2-003,i-expec2l,contextual_indicator,23,Low,contextual_public_ip
+EXP-EC2-M,EC2-003,i-expec2m,contextual_indicator,23,Low,contextual_public_ipv6
+EXP-EC2-N,EC2-003,i-expec2n,contextual_indicator,23,Low,contextual_public_ip
+EXP-EC2-O,EC2-001,i-expec2o,misconfiguration,33,Medium,none
+EXP-EC2-O,EC2-002,vol-ec2labcombined,misconfiguration,30,Medium,none
+EXP-EC2-O,EC2-003,i-expec2o,contextual_indicator,23,Low,contextual_public_ip
+EXP-EC2-U,EC2-003,i-expec2u,contextual_indicator,23,Low,contextual_public_ipv6
+EXP-EC2-X,EC2-003,i-expec2x,contextual_indicator,23,Low,contextual_public_ipv6

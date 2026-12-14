@@ -1,0 +1,18 @@
+{
+  "operator_approved": false,
+  "aws_calls": 0,
+  "live_end_to_end_ms": "1012.274",
+  "offline_true_positives": 5,
+  "offline_true_negatives": 7,
+  "offline_false_positives": 0,
+  "offline_false_negatives": 0,
+  "live_true_positives": 0,
+  "live_true_negatives": 3,
+  "live_recall": null,
+  "fixture_directory_ignored_by_live_aggregator": true,
+  "protected_hashes_match": true,
+  "s3_hashes_match": true,
+  "live_baseline_hashes_match": true,
+  "weights_changed": false,
+  "rules_changed": false
+}

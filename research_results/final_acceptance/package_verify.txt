@@ -1,0 +1,7 @@
+zip_sha256 2664c01bc5915b0d016e56d9b2c01a5cc1b6d8a5163275db3e5b404e00551235
+zip_bytes 32549476
+health ok
+pytest_exit 1
+absolute_path_mentions documentation/verify_layout.py
+stage C:\Users\basav\AppData\Local\Temp\dissertation_stage_bstdksng
+extract C:\Users\basav\AppData\Local\Temp\dissertation_extract_ls4xe39q

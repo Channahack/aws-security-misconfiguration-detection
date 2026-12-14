@@ -1,0 +1,35 @@
+{
+  "evidence_label": "CONTROLLED S3 EXPERIMENT EVIDENCE. Not initial live-validation evidence. Not a synthetic fixture.",
+  "experiment_id": "EXP-S3-A",
+  "bucket_name": "dissertation-security-lab-20261207",
+  "observed_region": "eu-west-2",
+  "observed_versioning": "Disabled",
+  "expected_versioning": "Disabled",
+  "valid_for_accuracy": true,
+  "invalid_reason": "",
+  "public_access_block": {
+    "BlockPublicAcls": true,
+    "IgnorePublicAcls": true,
+    "BlockPublicPolicy": true,
+    "RestrictPublicBuckets": true
+  },
+  "public_access_block_absent": false,
+  "public_access_block_error": null,
+  "policy_absent": true,
+  "policy_is_public": false,
+  "policy_error": null,
+  "acl_collected": true,
+  "acl_error": null,
+  "encryption_algorithm": "AES256",
+  "encryption_absent": false,
+  "encryption_error": null,
+  "versioning_collected": true,
+  "versioning_error": null,
+  "identity_error": null,
+  "account_public_access_block": {
+    "collected": true,
+    "absent": true,
+    "configuration": null,
+    "error": null
+  }
+}

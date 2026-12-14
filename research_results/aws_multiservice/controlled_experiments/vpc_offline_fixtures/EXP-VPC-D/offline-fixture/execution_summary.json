@@ -1,0 +1,23 @@
+{
+  "evidence_label": "OFFLINE VPC FIXTURE EVIDENCE. Not a live AWS read. Not S3 experiment evidence. Not the preserved EXP-VPC-A baseline.",
+  "experiment_id": "EXP-VPC-D",
+  "evidence_class": "offline_configuration_fixture",
+  "live_aws_evidence": false,
+  "aws_call_count": 0,
+  "installed_on_aws": false,
+  "security_group_id": "sg-02abcab7b91af7dd5",
+  "security_group_name": "dissertation-vpc-security-lab",
+  "vpc_id": "vpc-07a1eb52264a86536",
+  "region": "eu-west-2",
+  "inbound_state_expected": "all_traffic_world",
+  "inbound_state_observed": "all_traffic_world",
+  "outbound_rule_count": 0,
+  "valid_for_accuracy": true,
+  "invalid_reason": "",
+  "fixture_construction_ms": 0.001,
+  "rule_evaluation_ms": 0.015,
+  "risk_scoring_ms": 0.022,
+  "end_to_end_local_ms": 0.04,
+  "timer_note": "One untimed warm-up call of evaluate_network and apply_severity is excluded. The recorded interval covers fixture construction, rule evaluation and risk scoring. File writing and AWS calls are outside this interval. There were no AWS calls.",
+  "metrics_calculated": false
+}
